@@ -1,0 +1,1010 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Minh Khuê — Về họa sĩ / About the Artist</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FDFBF7',
+        'surface-container-low': '#F2F0ED',
+        'surface-container': '#E4E2DE',
+        'on-surface': '#1C1C1C',
+        'on-surface-variant': '#5E5E5C',
+        'primary': '#1C1C1C',
+        'primary-hover': '#313030',
+        'on-primary': '#FDFBF7',
+        'accent': '#B8A28C',
+        'on-accent': '#26190A',
+        'outline': '#B8A28C',
+        'outline-variant': '#E4E2DE',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '40px',
+        'section': '96px',
+        'section-lg': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'artwork-hover': '350ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'artwork-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'artwork-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .gallery-canvas-bg {
+      background-color: #FDFBF7;
+      background-image:
+        linear-gradient(rgba(253, 251, 247, 0.55), rgba(253, 251, 247, 0.55)),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrDOOk5aBmqF955SkzOOr_TRACi_zw9XwftrPfMWKox1rtTi6LYXmeBxGDe9MjdITY9vFarghvewTWZIH9Dlq-ruqWdLWLxqKUZISYugmrQm1l_h_wpywYpOZ5lpqQQGoszClSDvXrkr6PfJe7rittQ8iaqsueeiU8zFW630XLCieoVhB58N-znO0s1HTX0EgJ_BCkp6HNjyr4yK3FuTOveLTC-dLtiKntTqwBxqF3HKnqWEekeXoHkLkafAbHs');
+      background-size: 360px 360px;
+      background-repeat: repeat;
+      background-position: top left;
+    }
+    .title-painterly-accent {
+      position: relative;
+      display: inline-block;
+    }
+    .title-painterly-accent::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 1px;
+      margin-top: 10px;
+      background: linear-gradient(90deg, #B8A28C 0%, rgba(184, 162, 140, 0.15) 100%);
+    }
+    .gallery-modal-backdrop {
+      opacity: 0;
+      backdrop-filter: blur(0px);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), backdrop-filter 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-modal-backdrop.is-open {
+      opacity: 1;
+      backdrop-filter: blur(3px);
+    }
+    .gallery-modal-card {
+      will-change: transform, opacity, filter;
+      transform-origin: center center;
+    }
+    .gallery-modal-card.is-animating {
+      transition: transform 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), filter 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary {
+      position: relative;
+      overflow: hidden;
+      outline: 1px solid #B8A28C;
+      outline-offset: 4px;
+      transition: border-color 300ms ease-out, outline-offset 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 114%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #6E5438 0%, #846646 58%, #5D462E 100%);
+      clip-path: polygon(0 0, 93% 0, 100% 15%, 91% 33%, 99% 52%, 92% 72%, 100% 88%, 94% 100%, 0 100%);
+      transform: translateX(-104%);
+      transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary:hover::before,
+    .btn-atelier-primary:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-primary:hover {
+      border-color: #B8A28C;
+      outline-offset: 2px;
+    }
+    .btn-atelier-primary > * {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-link {
+      position: relative;
+      overflow: hidden;
+      padding: 8px 16px;
+      transition: color 300ms ease-out;
+    }
+    .btn-atelier-link .btn-border-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+      overflow: visible;
+    }
+    .btn-atelier-link .btn-border-path {
+      fill: none;
+      stroke: #B8A28C;
+      stroke-width: 1.25;
+      vector-effect: non-scaling-stroke;
+    }
+    .btn-atelier-link > *:not(.btn-border-svg) {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-icon {
+      position: relative;
+      overflow: hidden;
+      transition: border-color 300ms ease-out;
+    }
+    .btn-atelier-icon::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 120%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #DFD2BE 0%, #EADFCF 60%, #D3C3AB 100%);
+      clip-path: polygon(0 0, 90% 0, 100% 20%, 88% 44%, 100% 66%, 90% 85%, 98% 100%, 0 100%);
+      transform: translateX(-106%);
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-icon:hover::before,
+    .btn-atelier-icon:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-icon > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Desktop luxurious editorial nav underline */
+    .nav-atelier-link {
+      position: relative;
+      padding-bottom: 6px;
+    }
+    .nav-atelier-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent 0%, #8F4124 18%, #C25A34 50%, #8F4124 82%, transparent 100%);
+      transform: scaleX(0);
+      transform-origin: center;
+      opacity: 0;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+    }
+    .nav-atelier-link:hover::after,
+    .nav-atelier-link:focus-visible::after {
+      transform: scaleX(1);
+      opacity: 1;
+    }
+    .nav-atelier-link.is-active::after {
+      transform: scaleX(1);
+      opacity: 1;
+      height: 2px;
+      background: linear-gradient(90deg, #B8A28C 0%, #8F4124 50%, #B8A28C 100%);
+    }
+
+    /* Bespoke mobile burger button */
+    .burger-lines {
+      position: relative;
+      width: 18px;
+      height: 12px;
+      display: inline-block;
+    }
+    .burger-lines span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 1.25px;
+      background-color: #2B2623;
+      transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease, width 300ms ease, background-color 280ms ease;
+      transform-origin: center;
+    }
+    .burger-lines span:nth-child(1) { top: 0; }
+    .burger-lines span:nth-child(2) { top: 5.5px; width: 72%; right: 0; left: auto; }
+    .burger-lines span:nth-child(3) { bottom: 0; }
+    #mobile-menu-toggle:hover .burger-lines span:nth-child(2) {
+      width: 100%;
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open {
+      border-color: #B8A28C;
+      background-color: #F4EFE6;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(1) {
+      transform: translateY(5.5px) rotate(45deg);
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(3) {
+      transform: translateY(-5.25px) rotate(-45deg);
+      background-color: #8F4124;
+    }
+
+    /* Editorial mobile salon drawer */
+    .mobile-drawer {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 420ms;
+    }
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+    }
+    .mobile-nav-item {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease;
+    }
+    .mobile-drawer.is-open .mobile-nav-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(1) { transition-delay: 70ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(2) { transition-delay: 120ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(3) { transition-delay: 170ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(4) { transition-delay: 220ms; }
+
+    /* Architectural Page Top button */
+    .btn-page-top {
+      opacity: 0.88;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 320ms cubic-bezier(0.22, 1, 0.36, 1), background-color 280ms ease, border-color 280ms ease;
+    }
+    .btn-page-top.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .btn-page-top:hover {
+      background-color: #F4EFE6;
+      border-color: #8F4124;
+    }
+    @keyframes pageTopFloat {
+      0%, 100% {
+        transform: translateY(1.5px);
+      }
+      50% {
+        transform: translateY(-2.5px);
+      }
+    }
+    .page-top-arrow {
+      animation: pageTopFloat 2.6s ease-in-out infinite;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), color 280ms ease;
+      will-change: transform;
+    }
+    .btn-page-top:hover .page-top-arrow {
+      animation-play-state: paused;
+      transform: translateY(-3px);
+      color: #8F4124;
+    }
+  </style>
+</head>
+<body class="gallery-canvas-bg text-on-surface font-body antialiased selection:bg-surface-container selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Minimalist Header (Centered Logo, 2 Menu Items Left + 2 Menu Items Right) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 md:h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:gap-gutter-xl">
+        <!-- Left: 2 Menu Items (Desktop) -->
+        <nav aria-label="Left Navigation" class="hidden md:flex items-center justify-end gap-gutter-xl">
+          <a href="../exhibitions/ExhibitionEvents.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+          </a>
+          <a href="../works/WorksCatalog.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+          </a>
+        </nav>
+
+        <!-- Center: Artist / Gallery Logo -->
+        <a href="../homepage/GalleryHomepage.html" class="font-headline text-headline-sm uppercase tracking-normal md:tracking-widest text-on-surface md:justify-self-center whitespace-nowrap">
+          <span data-design-text-token="headline-sm">Atelier Minh Khuê</span>
+        </a>
+
+        <!-- Right: 2 Menu Items + Language Switcher & Mobile Menu Toggle -->
+        <div class="flex items-center justify-end md:justify-between gap-gutter-lg">
+          <nav aria-label="Right Navigation" class="hidden md:flex items-center gap-gutter-xl">
+            <a href="#top" aria-current="page" class="nav-atelier-link is-active font-label text-label-sm uppercase text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+            </a>
+            <a href="../contact/ContactAtelier.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+            </a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Language switcher">
+            <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">VI</span>
+            </button>
+            <span class="text-on-surface-variant" aria-hidden="true">|</span>
+            <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 text-on-surface border border-outline-variant bg-surface/80 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+
+            <!-- Editorial Mobile Salon Drawer -->
+      <div id="mobile-menu" class="mobile-drawer fixed inset-x-0 top-16 bottom-0 z-30 md:hidden gallery-canvas-bg border-t border-accent overflow-y-auto px-gutter-lg py-gutter-xl flex flex-col justify-between">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Mục lục phòng tranh" data-en="Gallery Index">Mục lục phòng tranh</span>
+            <span class="font-display italic text-body-md text-on-surface-variant">Milan · Hà Nội</span>
+          </div>
+          <nav aria-label="Mobile Navigation" class="flex flex-col">
+          <a href="../exhibitions/ExhibitionEvents.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">01</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sự kiện &amp; Triển lãm" data-en="Exhibitions &amp; Events">Sự kiện &amp; Triển lãm</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="../works/WorksCatalog.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">02</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Danh mục &amp; Ấn bản" data-en="Selected Catalog">Danh mục &amp; Ấn bản</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="#top" aria-current="page" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-primary">03</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Tiểu sử &amp; Xưởng vẽ" data-en="Biography &amp; Studio">Tiểu sử &amp; Xưởng vẽ</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="inline-block w-1.5 h-1.5 bg-primary rotate-45" aria-hidden="true"></span>
+            </span>
+          </a>
+          <a href="../contact/ContactAtelier.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">04</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Thưởng lãm riêng tư" data-en="Private Viewings">Thưởng lãm riêng tư</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          </nav>
+        </div>
+        <div class="pt-gutter-xl border-t border-outline-variant flex flex-col gap-gutter-xs text-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Atelier Minh Khuê</span>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">contact@atelierminhkhue.com</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Editorial Artist Portrait & Biography -->
+      <section class="pt-gutter-xl md:pt-section pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center border-b border-outline-variant pb-section">
+          <!-- Left: Editorial Portrait -->
+          <div class="lg:col-span-5">
+            <div class="border border-accent p-gutter-xs bg-surface max-w-md mx-auto lg:max-w-none">
+              <div class="overflow-hidden aspect-[3/4] bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCugRkAE3hy5y0huBBB7HBe8Myd9oFe8blJ0TCViGGtCl8SVBCz2tQkUBRuL3b35msY3y9gZnQR51s6sZs9_YNj7KQqPtvrg-BouHDW028DZ_YYixjEe54__KJ-MJSFcQPNS3syuGyW-M2ckK27lqAzQUfPYoA-y5VQHSMW36ndlqqXCgRLo-bQ4cL__pDJrNraQ_cq3cXQ7lRM2yDIpCVIbsYFYm1NkqlcfBIls_diXtkNa0d8fAUF5_Yt8mz4wMftan7l" alt="Chân dung họa sĩ Trần Minh Khuê" class="w-full h-full object-cover block">
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Artist Statement & Biography -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Trần Minh Khuê · Hà Nội &amp; Milan" data-en="Trần Minh Khuê · Hanoi &amp; Milan">Trần Minh Khuê · Hà Nội &amp; Milan</span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance title-painterly-accent" data-i18n data-vi="Họa sĩ &amp; Thực hành hội họa" data-en="The Artist &amp; Her Practice">Họa sĩ &amp; Thực hành hội họa</h1>
+            </div>
+
+            <blockquote data-design-text-token="headline-md" class="font-headline italic text-headline-md text-on-surface text-pretty border-l border-accent pl-gutter-lg" data-i18n data-vi="“Ánh sáng không chỉ chiếu rọi bề mặt vật thể; nó lắng đọng lại trong từng thớ vải lanh như ký ức của thời gian.”" data-en="“Light does not merely illuminate form; it settles into the weave of raw linen like the quiet memory of time.”">“Ánh sáng không chỉ chiếu rọi bề mặt vật thể; nó lắng đọng lại trong từng thớ vải lanh như ký ức của thời gian.”</blockquote>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty" data-i18n data-vi="Sinh năm 1988 tại Hà Nội, Trần Minh Khuê theo học hội họa giá vẽ trước khi hoàn tất chương trình cao học tại Học viện Mỹ thuật Brera (Milan). Hai thập kỷ sống giữa nhịp thở phương Đông và kiến trúc cổ điển châu Âu đã định hình nên ngôn ngữ sơn dầu điềm tĩnh, giàu chất liệu của cô." data-en="Born in Hanoi in 1988, Trần Minh Khuê trained in classical easel painting before completing her graduate studies at the Brera Academy of Fine Arts in Milan. Living between eastern daylight and European stone architecture shaped her poised, tactile oil painting vocabulary.">Sinh năm 1988 tại Hà Nội, Trần Minh Khuê theo học hội họa giá vẽ trước khi hoàn tất chương trình cao học tại Học viện Mỹ thuật Brera (Milan). Hai thập kỷ sống giữa nhịp thở phương Đông và kiến trúc cổ điển châu Âu đã định hình nên ngôn ngữ sơn dầu điềm tĩnh, giàu chất liệu của cô.</p>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty" data-i18n data-vi="Thay vì dùng toan pha sẵn công nghiệp, cô tự nghiền bột khoáng thiên nhiên kết hợp dầu lanh ép lạnh, vẽ nhiều lớp láng mỏng đan xen mảng đắp nổi trên vải lanh Bỉ thô. Mỗi bức tranh là một cuộc đối thoại lặng lẽ giữa con người, cảnh sắc đời thường và chiều sâu không gian." data-en="Working with hand-ground mineral earth pigments, cold-pressed linseed oil, and unprimed Belgian linen, she layers translucent glazes beside sculptural impasto passages—capturing fleeting human presence and quiet everyday architecture.">Thay vì dùng toan pha sẵn công nghiệp, cô tự nghiền bột khoáng thiên nhiên kết hợp dầu lanh ép lạnh, vẽ nhiều lớp láng mỏng đan xen mảng đắp nổi trên vải lanh Bỉ thô. Mỗi bức tranh là một cuộc đối thoại lặng lẽ giữa con người, cảnh sắc đời thường và chiều sâu không gian.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs w-full">
+              <button id="open-studio-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-atelier-primary w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-6 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Liên hệ xưởng vẽ" data-en="Studio Inquiry">Liên hệ xưởng vẽ</span>
+              </button>
+
+              <a href="../exhibitions/ExhibitionEvents.html" class="btn-atelier-link w-full inline-flex items-center justify-center gap-gutter-sm text-on-surface px-6 py-3.5 font-label text-label-lg uppercase hover:text-on-surface-variant">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem triển lãm" data-en="View Exhibitions">Xem triển lãm</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Two Studios, One Practice (Xưởng vẽ & Chất liệu) -->
+      <section class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance title-painterly-accent" data-i18n data-vi="Giữa hai xưởng vẽ &amp; chất liệu" data-en="Two Studios &amp; Material Craft">Giữa hai xưởng vẽ &amp; chất liệu</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-md text-pretty" data-i18n data-vi="Nhịp sống sáng tác luân chuyển giữa ánh sáng phương Bắc tại Milan và sắc nắng nhiệt đới Hà Nội." data-en="A painting rhythm shared between Milan’s cool northern studio light and Hanoi’s warm morning courtyards.">Nhịp sống sáng tác luân chuyển giữa ánh sáng phương Bắc tại Milan và sắc nắng nhiệt đới Hà Nội.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Large Studio Feature (7 cols) -->
+          <article class="lg:col-span-7 flex flex-col gap-gutter-md h-full">
+            <div class="border border-accent p-gutter-xs bg-surface flex-1 flex">
+              <div class="overflow-hidden bg-surface-container-low w-full aspect-[16/10] lg:aspect-auto">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtkADFDrQAHXezH-5POZuA9EGOAc-UEAE36ZkU2J6R53M6mXmIjU24lzfiKKZrwp0xMlU0DCD7_38LdxAehETI0Jz0utfP29NZ98MTN4wzl5zRwlx4syxb5B_4loOfTBsaOlumvRmkv-pofdNkxIl-AAlF9UEnGWWnGjsia9hlPojPJ_6Bg55f8BuxL6USrXVDGd4vN5fDofLX2Pun5UU0017fHkMVAeyx1poNmpRuniyLHI3qJH9M5eYO3X3PWQ" alt="Họa sĩ Trần Minh Khuê hướng dẫn học trò thử nghiệm sắc độ đất nung tại xưởng vẽ Brera, Milan" class="w-full h-full object-cover object-[68%_center] block">
+              </div>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Xưởng vẽ Brera, Milan" data-en="Brera Studio, Milan">Xưởng vẽ Brera, Milan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty" data-i18n data-vi="Nơi hoàn thiện các bức sơn dầu khổ lớn, thử nghiệm sắc độ đất nung, hoàng thổ và ánh sáng phương Bắc." data-en="Where large-scale oil canvases take shape through hand-mixed umber, ochre, and northern window light.">Nơi hoàn thiện các bức sơn dầu khổ lớn, thử nghiệm sắc độ đất nung, hoàng thổ và ánh sáng phương Bắc.</p>
+            </header>
+          </article>
+
+          <!-- Right Column: Hanoi Sketching + Raw Materials (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-xl justify-between h-full">
+            <article class="flex flex-col gap-gutter-md">
+              <div class="overflow-hidden bg-surface-container-low aspect-[4/3] border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQnsnjFzrfovX9PrmY5iDZHYv95h6hICllzzZgwePlVENcd_0CtaaqNQLBx78AKvMsvoJbNezGh-ZtLzztN0Nn7qz7isli7k0J6IO2vd5rNCUhyy0ett1lGM6CVTzDnk1gowCzVpJ9mcAGQ8Vhik9MHprB0G_x9FBomYzSN6fRVX7Wd_oBGVFSIydyuzdrbKKPs-4CAjJoNvvLW2ZZjAg9kAoUbGswk6i8UWIq_5peR0ok8AtHk_Lx04nlOj4dqnE" alt="Họa sĩ ký họa buổi sớm từ ban công quán cà phê nhìn xuống phố Hà Nội" class="w-full h-full object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Ký họa buổi sớm tại Hà Nội" data-en="Morning Studies in Hanoi">Ký họa buổi sớm tại Hà Nội</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty" data-i18n data-vi="Những trang phác thảo trực họa bằng than chì ghi lại nhịp sinh hoạt bình dị trước khi lên toan lớn." data-en="Plein-air charcoal studies capturing quiet street rhythms and morning light before studio translation.">Những trang phác thảo trực họa bằng than chì ghi lại nhịp sinh hoạt bình dị trước khi lên toan lớn.</p>
+              </header>
+            </article>
+
+            <article class="flex flex-col gap-gutter-md">
+              <div class="overflow-hidden bg-surface-container-low aspect-[4/3] border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZLP2xaGJHWLk6hvIXf1L4YHOZYz6DAlwBKN3ZOITT59kUTVmSrZhTHT4uFNo7fGtapElS4yrw3vpwm79qPm00H-sPt73NXmPnlnrJ4MXu1s_5KBwoS53CdiU3mn6AxYTG2CMxzc92WCdQURyMRmJAy2Fckp-nZcHG1ju3rGJ8j_0Wk5Ji_Kz_JW_7n9WnsydirivUJauNYQR-v2yknU9OQtcWQQ62oT7h4gATbappj0zCK4Vb49AmQkY3YAOq7z08gw" alt="Bột khoáng thiên nhiên, dầu lanh và vải lanh Bỉ tại xưởng vẽ" class="w-full h-full object-cover block">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Khoáng thô &amp; Vải lanh Bỉ" data-en="Mineral Pigments &amp; Belgian Linen">Khoáng thô &amp; Vải lanh Bỉ</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty" data-i18n data-vi="Bột màu tự nhiên giữ nguyên độ lì mộc mạc, giúp bề mặt tranh biến đổi tinh tế theo ánh sáng trong ngày." data-en="Unvarnished earth pigments preserve a matte, breathing surface that shifts subtly with daylight.">Bột màu tự nhiên giữ nguyên độ lì mộc mạc, giúp bề mặt tranh biến đổi tinh tế theo ánh sáng trong ngày.</p>
+              </header>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Curriculum Vitae: Education, Residencies & Collections -->
+      <section class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance title-painterly-accent" data-i18n data-vi="Hành trình &amp; Bộ sưu tập" data-en="Curriculum &amp; Collections">Hành trình &amp; Bộ sưu tập</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <!-- Column 1: Education & Residencies -->
+          <div class="flex flex-col border-t border-accent">
+            <div class="py-gutter-md border-b border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Đào tạo &amp; Lưu trú sáng tác" data-en="Education &amp; Residencies">Đào tạo &amp; Lưu trú sáng tác</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2016 – 2018</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Accademia di Belle Arti di Brera</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Cao học Hội họa &amp; Vật liệu cổ điển · Milan, Ý" data-en="MFA in Painting &amp; Classical Materials · Milan, Italy">Cao học Hội họa &amp; Vật liệu cổ điển · Milan, Ý</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2014</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Cité Internationale des Arts</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Chương trình lưu trú họa sĩ trẻ · Paris, Pháp" data-en="Artist Residency Fellowship · Paris, France">Chương trình lưu trú họa sĩ trẻ · Paris, Pháp</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2007 – 2012</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Đại học Mỹ thuật Việt Nam" data-en="Vietnam University of Fine Arts">Đại học Mỹ thuật Việt Nam</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Cử nhân Khoa Hội họa · Hà Nội, Việt Nam" data-en="BFA in Oil Painting · Hanoi, Vietnam">Cử nhân Khoa Hội họa · Hà Nội, Việt Nam</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Collections & Publications -->
+          <div class="flex flex-col border-t border-accent">
+            <div class="py-gutter-md border-b border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Bộ sưu tập &amp; Ấn phẩm" data-en="Collections &amp; Monographs">Bộ sưu tập &amp; Ấn phẩm</span>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2025</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Chuyên khảo: Ánh Sáng Trên Toan Lanh" data-en="Monograph: Light on Raw Linen">Chuyên khảo: Ánh Sáng Trên Toan Lanh</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Ấn bản giới hạn 300 cuốn song ngữ Việt – Anh · Milan" data-en="Limited bilingual edition of 300 copies · Milan">Ấn bản giới hạn 300 cuốn song ngữ Việt – Anh · Milan</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2021 – 2025</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Bộ sưu tập tư nhân quốc tế" data-en="Private International Collections">Bộ sưu tập tư nhân quốc tế</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Milan, Paris, Zurich, Singapore &amp; Hà Nội</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-12 gap-gutter-md py-gutter-lg border-b border-outline-variant items-baseline">
+              <span data-design-text-token="body-sm" class="col-span-3 font-body text-body-sm text-on-surface-variant tabular-nums">2019</span>
+              <div class="col-span-9 flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Fondazione Arte Contemporanea</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Giải thưởng Tác phẩm Chất liệu Tự nhiên · Lombardia" data-en="Natural Pigment &amp; Material Prize · Lombardy">Giải thưởng Tác phẩm Chất liệu Tự nhiên · Lombardia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Studio Visit & Private Contact CTA -->
+      <section id="studio-contact" class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-4xl mx-auto text-center">
+        <div class="flex flex-col items-center gap-gutter-xl">
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Hẹn gặp xưởng vẽ" data-en="Studio Appointments">Hẹn gặp xưởng vẽ</span>
+            <h2 data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-i18n data-vi="Đặt lịch thăm xưởng hoặc trao đổi riêng" data-en="Arrange a studio visit or private dialogue">Đặt lịch thăm xưởng hoặc trao đổi riêng</h2>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-gutter-xl">
+            <button id="open-studio-cta-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-10 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+              <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" data-i18n data-vi="Gửi lời nhắn" data-en="Send Message">Gửi lời nhắn</span>
+            </button>
+
+            <a href="../homepage/GalleryHomepage.html" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant">
+              <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" data-i18n data-vi="Về trang chủ" data-en="Return to Salon">Về trang chủ</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. Minimalist Footer with Thin Bronze Top Rule -->
+    <footer class="border-t border-accent bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center text-center md:text-left">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="© 2026 Trần Minh Khuê. Bảo lưu mọi quyền." data-en="© 2026 Trần Minh Khuê. All rights reserved.">© 2026 Trần Minh Khuê. Bảo lưu mọi quyền.</p>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="https://instagram.com/atelierminhkhue" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">Instagram · @atelierminhkhue</span>
+          </a>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">contact@atelierminhkhue.com</span>
+          </a>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-end gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Footer language switcher">
+          <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">VI</span>
+          </button>
+          <span class="text-on-surface-variant" aria-hidden="true">|</span>
+          <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">EN</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Studio Visit & Inquiry Modal -->
+  <div id="studio-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-md gallery-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
+    <div id="studio-modal-card" class="bg-surface border border-accent max-w-lg w-full p-gutter-lg md:p-gutter-xl relative flex flex-col gap-gutter-lg gallery-modal-card">
+      <button id="close-studio-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close studio inquiry dialog" class="btn-atelier-icon absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 text-on-surface border border-transparent hover:border-accent cursor-pointer">
+        <span class="material-symbols-outlined text-on-surface">close</span>
+      </button>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-on-surface-variant">Atelier Minh Khuê · Milan &amp; Hà Nội</span>
+        <h3 id="studio-modal-title" class="font-headline text-headline-md text-on-surface" data-i18n data-vi="Liên hệ xưởng vẽ" data-en="Studio Visit &amp; Inquiry">Liên hệ xưởng vẽ</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-i18n data-vi="Để lại thông tin nếu quý khách muốn đặt lịch thăm xưởng tại Milan hoặc Hà Nội, hoặc trao đổi về tác phẩm đặt riêng." data-en="Leave a note to arrange a private studio visit in Milan or Hanoi, or to discuss a commissioned work.">Để lại thông tin nếu quý khách muốn đặt lịch thăm xưởng tại Milan hoặc Hà Nội, hoặc trao đổi về tác phẩm đặt riêng.</p>
+      </div>
+
+      <form id="studio-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Họ và tên" data-en="Full Name">Họ và tên</span>
+          <input type="text" required class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Email" data-en="Email">Email</span>
+          <input type="email" required class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lời nhắn / Thành phố" data-en="Message / Preferred Studio">Lời nhắn / Thành phố</span>
+          <textarea rows="3" required class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none"></textarea>
+        </label>
+        <button type="submit" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-8 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+          <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+          <span data-design-text-token="label-lg" data-i18n data-vi="Gửi lời nhắn" data-en="Send Inquiry">Gửi lời nhắn</span>
+        </button>
+      </form>
+      <p id="studio-confirmation" class="hidden font-body text-body-md text-on-surface border-t border-outline-variant pt-gutter-md" data-i18n data-vi="Cảm ơn quý khách. Xưởng vẽ sẽ phản hồi trong vòng 24 giờ." data-en="Thank you. The studio will respond within 24 hours.">Cảm ơn quý khách. Xưởng vẽ sẽ phản hồi trong vòng 24 giờ.</p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var currentLang = 'vi';
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var val = el.getAttribute('data-' + lang);
+          if (val !== null) {
+            el.textContent = val;
+          }
+        }
+        var buttons = document.querySelectorAll('[data-lang-btn]');
+        for (var j = 0; j < buttons.length; j++) {
+          var btn = buttons[j];
+          var isActive = btn.getAttribute('data-lang-btn') === lang;
+          if (isActive) {
+            btn.classList.remove('text-on-surface-variant', 'border-transparent');
+            btn.classList.add('text-on-surface', 'border-accent');
+          } else {
+            btn.classList.remove('text-on-surface', 'border-accent');
+            btn.classList.add('text-on-surface-variant', 'border-transparent');
+          }
+        }
+      }
+
+      var langButtons = document.querySelectorAll('[data-lang-btn]');
+      for (var i = 0; i < langButtons.length; i++) {
+        langButtons[i].addEventListener('click', function () {
+          applyLanguage(this.getAttribute('data-lang-btn'));
+        });
+      }
+
+            // Mobile menu toggle (animated editorial drawer & burger morph)
+      var mobileToggle = document.getElementById("mobile-menu-toggle");
+      var mobileMenu = document.getElementById("mobile-menu");
+      function setMobileMenuOpen(open) {
+        if (!mobileToggle || !mobileMenu) return;
+        mobileMenu.classList.toggle("is-open", open);
+        mobileToggle.classList.toggle("is-open", open);
+        mobileToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener("click", function () {
+          var willOpen = !mobileMenu.classList.contains("is-open");
+          setMobileMenuOpen(willOpen);
+        });
+        var mobileLinks = document.querySelectorAll(".mobile-nav-link");
+        for (var k = 0; k < mobileLinks.length; k++) {
+          mobileLinks[k].addEventListener("click", function () {
+            setMobileMenuOpen(false);
+          });
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && mobileMenu.classList.contains("is-open")) {
+            setMobileMenuOpen(false);
+          }
+        });
+      }
+
+      // Page Top button visibility & smooth scroll
+      var pageTopBtn = document.getElementById("page-top-btn");
+      if (pageTopBtn) {
+        function updatePageTopBtn() {
+          if (window.scrollY > 320) {
+            pageTopBtn.classList.add("is-visible");
+          } else {
+            pageTopBtn.classList.remove("is-visible");
+          }
+        }
+        window.addEventListener("scroll", updatePageTopBtn, { passive: true });
+        updatePageTopBtn();
+        var scrollAnimId = null;
+        function smoothScrollToTop() {
+          if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+          var startY = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          if (startY <= 0) return;
+          var rootEl = document.documentElement;
+          var prevBehavior = rootEl.style.scrollBehavior;
+          rootEl.style.scrollBehavior = "auto";
+          var duration = Math.min(900, Math.max(480, startY * 0.42));
+          var startTime = null;
+          function easeInOutCubic(t) {
+            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          }
+          function cancelOnUserInput() {
+            if (scrollAnimId) {
+              cancelAnimationFrame(scrollAnimId);
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+            }
+            window.removeEventListener("wheel", cancelOnUserInput);
+            window.removeEventListener("touchstart", cancelOnUserInput);
+          }
+          window.addEventListener("wheel", cancelOnUserInput, { passive: true, once: true });
+          window.addEventListener("touchstart", cancelOnUserInput, { passive: true, once: true });
+          function step(timestamp) {
+            if (startTime === null) startTime = timestamp;
+            var elapsed = timestamp - startTime;
+            var progress = Math.min(1, elapsed / duration);
+            var nextY = Math.round(startY * (1 - easeInOutCubic(progress)));
+            window.scrollTo(0, nextY);
+            if (progress < 1) {
+              scrollAnimId = requestAnimationFrame(step);
+            } else {
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+              window.removeEventListener("wheel", cancelOnUserInput);
+              window.removeEventListener("touchstart", cancelOnUserInput);
+            }
+          }
+          scrollAnimId = requestAnimationFrame(step);
+        }
+        pageTopBtn.addEventListener("click", smoothScrollToTop);
+      }
+
+      // Studio Inquiry Modal
+      var studioModal = document.getElementById('studio-modal');
+      var studioModalCard = document.getElementById('studio-modal-card');
+      var closeStudioModal = document.getElementById('close-studio-modal');
+      var studioForm = document.getElementById('studio-form');
+      var studioConfirm = document.getElementById('studio-confirmation');
+      var studioCloseTimer = null;
+
+      function openStudioModal() {
+        if (!studioModal || !studioModalCard) return;
+        if (studioCloseTimer) {
+          clearTimeout(studioCloseTimer);
+          studioCloseTimer = null;
+        }
+        studioConfirm.classList.add('hidden');
+        studioForm.classList.remove('hidden');
+        studioModalCard.classList.remove('is-animating');
+        studioModal.classList.remove('is-open');
+        studioModal.classList.remove('hidden');
+        studioModalCard.style.transform = 'translate3d(0, 12px, 0) scale(0.96)';
+        studioModalCard.style.opacity = '0';
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            studioModalCard.classList.add('is-animating');
+            studioModal.classList.add('is-open');
+            studioModalCard.style.transform = 'translate3d(0, 0, 0) scale(1)';
+            studioModalCard.style.opacity = '1';
+          });
+        });
+      }
+
+      function closeStudio() {
+        if (!studioModal || !studioModalCard || studioModal.classList.contains('hidden')) return;
+        studioModal.classList.remove('is-open');
+        studioModalCard.classList.add('is-animating');
+        studioModalCard.style.transform = 'translate3d(0, 10px, 0) scale(0.96)';
+        studioModalCard.style.opacity = '0';
+        studioCloseTimer = setTimeout(function () {
+          studioModal.classList.add('hidden');
+          studioModalCard.classList.remove('is-animating');
+          studioModalCard.style.transform = '';
+          studioModalCard.style.opacity = '';
+          studioCloseTimer = null;
+        }, 520);
+      }
+
+      var studioTriggers = [document.getElementById('open-studio-btn'), document.getElementById('open-studio-cta-btn')];
+      for (var t = 0; t < studioTriggers.length; t++) {
+        if (studioTriggers[t]) {
+          studioTriggers[t].addEventListener('click', openStudioModal);
+        }
+      }
+      if (closeStudioModal && studioModal) {
+        closeStudioModal.addEventListener('click', closeStudio);
+        studioModal.addEventListener('click', function (e) {
+          if (e.target === studioModal) closeStudio();
+        });
+      }
+      if (studioForm && studioConfirm) {
+        studioForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          studioForm.classList.add('hidden');
+          studioConfirm.classList.remove('hidden');
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeStudio();
+      });
+
+      // Counter-clockwise border draw on hover & smooth counter-clockwise return on leave
+      function initCounterClockwiseBorders() {
+        var btns = document.querySelectorAll('.btn-atelier-link');
+        var ns = 'http://www.w3.org/2000/svg';
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        function easeInOutCubic(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+
+        for (var i = 0; i < btns.length; i++) {
+          (function (btn) {
+            var svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('class', 'btn-border-svg');
+            svg.setAttribute('aria-hidden', 'true');
+            var path = document.createElementNS(ns, 'path');
+            path.setAttribute('class', 'btn-border-path');
+            svg.appendChild(path);
+            btn.appendChild(svg);
+
+            var w = 0, h = 0, P = 0;
+            var curStart = 0, curEnd = 0;
+            var rafId = null;
+
+            function renderStroke() {
+              if (!P) return;
+              var len = Math.max(0, curEnd - curStart);
+              path.style.strokeDasharray = len.toFixed(2) + ' ' + (2 * P).toFixed(2);
+              path.style.strokeDashoffset = (-curStart).toFixed(2);
+            }
+
+            function measure(resetToRest) {
+              var rect = btn.getBoundingClientRect();
+              if (!rect.width || !rect.height) return;
+              w = Math.max(2, rect.width - 1);
+              h = Math.max(2, rect.height - 1);
+              P = 2 * (w + h);
+              svg.setAttribute('viewBox', '0 0 ' + rect.width.toFixed(1) + ' ' + rect.height.toFixed(1));
+              var x0 = '0.5', y0 = '0.5';
+              var x1 = (rect.width - 0.5).toFixed(1);
+              var y1 = (rect.height - 0.5).toFixed(1);
+              var lap = ' L ' + x1 + ' ' + y1 + ' L ' + x1 + ' ' + y0 + ' L ' + x0 + ' ' + y0 + ' L ' + x0 + ' ' + y1;
+              path.setAttribute('d', 'M ' + x0 + ' ' + y1 + lap + lap);
+              if (resetToRest) {
+                curStart = 0;
+                curEnd = w;
+                renderStroke();
+              }
+            }
+
+            function animateTo(targetStart, targetEnd, duration, easeFn, normalizeAfter) {
+              if (rafId) {
+                cancelAnimationFrame(rafId);
+                rafId = null;
+              }
+              var fromStart = curStart;
+              var fromEnd = curEnd;
+              var t0 = performance.now();
+              function step(now) {
+                var raw = Math.min(1, (now - t0) / duration);
+                var p = easeFn(raw);
+                curStart = fromStart + (targetStart - fromStart) * p;
+                curEnd = fromEnd + (targetEnd - fromEnd) * p;
+                renderStroke();
+                if (raw < 1) {
+                  rafId = requestAnimationFrame(step);
+                } else {
+                  rafId = null;
+                  if (normalizeAfter) {
+                    curStart = 0;
+                    curEnd = w;
+                    renderStroke();
+                  }
+                }
+              }
+              rafId = requestAnimationFrame(step);
+            }
+
+            measure(true);
+            if (window.ResizeObserver) {
+              new ResizeObserver(function () { measure(!rafId && curStart === 0 && curEnd <= w + 1); }).observe(btn);
+            }
+
+            btn.addEventListener('mouseenter', function () {
+              measure(false);
+              if (curStart >= P) {
+                curStart -= P;
+                curEnd -= P;
+              }
+              if (curStart > 0) {
+                animateTo(0, P, 520, easeOutCubic, false);
+              } else {
+                animateTo(0, P, 540, easeOutCubic, false);
+              }
+            });
+
+            btn.addEventListener('mouseleave', function () {
+              if (!P) return;
+              animateTo(P, P + w, 620, easeInOutCubic, true);
+            });
+          })(btns[i]);
+        }
+      }
+      initCounterClockwiseBorders();
+    })();
+  </script>
+
+  <!-- Floating Architectural Page Top Button -->
+  <button id="page-top-btn" type="button" aria-label="Lên đầu trang / Back to top" class="btn-page-top fixed bottom-6 right-6 md:bottom-8 md:right-8 z-30 w-11 h-11 bg-surface/95 border border-accent text-on-surface inline-flex flex-col items-center justify-center cursor-pointer shadow-sm">
+    <span class="material-symbols-outlined page-top-arrow text-[20px] text-on-surface" aria-hidden="true">north</span>
+  </button>
+
+
+</body></html>

@@ -1,0 +1,1482 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Minh Khuê — Triển lãm &amp; Sự kiện / Exhibitions &amp; Events</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FDFBF7',
+        'surface-container-low': '#F2F0ED',
+        'surface-container': '#E4E2DE',
+        'on-surface': '#1C1C1C',
+        'on-surface-variant': '#5E5E5C',
+        'primary': '#1C1C1C',
+        'primary-hover': '#313030',
+        'on-primary': '#FDFBF7',
+        'accent': '#B8A28C',
+        'on-accent': '#26190A',
+        'outline': '#B8A28C',
+        'outline-variant': '#E4E2DE',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '40px',
+        'section': '96px',
+        'section-lg': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'artwork-hover': '350ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'artwork-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'artwork-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .gallery-canvas-bg {
+      background-color: #FDFBF7;
+      background-image:
+        linear-gradient(rgba(253, 251, 247, 0.55), rgba(253, 251, 247, 0.55)),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrDOOk5aBmqF955SkzOOr_TRACi_zw9XwftrPfMWKox1rtTi6LYXmeBxGDe9MjdITY9vFarghvewTWZIH9Dlq-ruqWdLWLxqKUZISYugmrQm1l_h_wpywYpOZ5lpqQQGoszClSDvXrkr6PfJe7rittQ8iaqsueeiU8zFW630XLCieoVhB58N-znO0s1HTX0EgJ_BCkp6HNjyr4yK3FuTOveLTC-dLtiKntTqwBxqF3HKnqWEekeXoHkLkafAbHs');
+      background-size: 360px 360px;
+      background-repeat: repeat;
+      background-position: top left;
+    }
+    .title-painterly-accent {
+      position: relative;
+      display: inline-block;
+    }
+    .title-painterly-accent::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 1px;
+      margin-top: 10px;
+      background: linear-gradient(90deg, #B8A28C 0%, rgba(184, 162, 140, 0.15) 100%);
+    }
+    .title-painterly-accent-center::after {
+      margin-left: auto;
+      margin-right: auto;
+      width: 72px;
+      background: linear-gradient(90deg, rgba(184, 162, 140, 0.12) 0%, #B8A28C 50%, rgba(184, 162, 140, 0.12) 100%);
+    }
+    .gallery-modal-backdrop {
+      opacity: 0;
+      backdrop-filter: blur(0px);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), backdrop-filter 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-modal-backdrop.is-open {
+      opacity: 1;
+      backdrop-filter: blur(3px);
+    }
+    .gallery-modal-card {
+      will-change: transform, opacity, filter;
+      transform-origin: center center;
+    }
+    .gallery-modal-card.is-animating {
+      transition: transform 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), filter 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .exhibition-carousel-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+    .exhibition-carousel-slide {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 74%;
+      aspect-ratio: 4 / 3;
+      will-change: transform, opacity, filter;
+      transition:
+        transform 1300ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 1300ms cubic-bezier(0.22, 1, 0.36, 1),
+        filter 1300ms cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .exhibition-carousel-slide[data-pos="0"] {
+      z-index: 30;
+      opacity: 1;
+      filter: blur(0px);
+      transform: translate3d(-50%, -50%, 0) scale(1);
+      cursor: default;
+    }
+    .exhibition-carousel-slide[data-pos="-1"] {
+      z-index: 20;
+      opacity: 0.62;
+      filter: blur(2.2px);
+      transform: translate3d(calc(-50% - 22%), -50%, 0) scale(0.74);
+    }
+    .exhibition-carousel-slide[data-pos="1"] {
+      z-index: 20;
+      opacity: 0.62;
+      filter: blur(2.2px);
+      transform: translate3d(calc(-50% + 22%), -50%, 0) scale(0.74);
+    }
+    .exhibition-carousel-slide[data-pos="-2"] {
+      z-index: 10;
+      opacity: 0.34;
+      filter: blur(4px);
+      transform: translate3d(calc(-50% - 34%), -50%, 0) scale(0.60);
+    }
+    .exhibition-carousel-slide[data-pos="2"] {
+      z-index: 10;
+      opacity: 0.34;
+      filter: blur(4px);
+      transform: translate3d(calc(-50% + 34%), -50%, 0) scale(0.60);
+    }
+    .exhibition-carousel-slide.is-wrapping {
+      z-index: 5 !important;
+    }
+    .btn-atelier-primary {
+      position: relative;
+      overflow: hidden;
+      outline: 1px solid #B8A28C;
+      outline-offset: 4px;
+      transition: border-color 300ms ease-out, outline-offset 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 114%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #6E5438 0%, #846646 58%, #5D462E 100%);
+      clip-path: polygon(0 0, 93% 0, 100% 15%, 91% 33%, 99% 52%, 92% 72%, 100% 88%, 94% 100%, 0 100%);
+      transform: translateX(-104%);
+      transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary:hover::before,
+    .btn-atelier-primary:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-primary:hover {
+      border-color: #B8A28C;
+      outline-offset: 2px;
+    }
+    .btn-atelier-primary > * {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-link {
+      position: relative;
+      overflow: hidden;
+      padding: 8px 16px;
+      transition: color 300ms ease-out;
+    }
+    .btn-atelier-link .btn-border-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+      overflow: visible;
+    }
+    .btn-atelier-link .btn-border-path {
+      fill: none;
+      stroke: #B8A28C;
+      stroke-width: 1.25;
+      vector-effect: non-scaling-stroke;
+    }
+    .btn-atelier-link > *:not(.btn-border-svg) {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-icon {
+      position: relative;
+      overflow: hidden;
+      transition: border-color 300ms ease-out;
+    }
+    .btn-atelier-icon::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 120%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #DFD2BE 0%, #EADFCF 60%, #D3C3AB 100%);
+      clip-path: polygon(0 0, 90% 0, 100% 20%, 88% 44%, 100% 66%, 90% 85%, 98% 100%, 0 100%);
+      transform: translateX(-106%);
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-icon:hover::before,
+    .btn-atelier-icon:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-icon > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Desktop luxurious editorial nav underline */
+    .nav-atelier-link {
+      position: relative;
+      padding-bottom: 6px;
+    }
+    .nav-atelier-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent 0%, #8F4124 18%, #C25A34 50%, #8F4124 82%, transparent 100%);
+      transform: scaleX(0);
+      transform-origin: center;
+      opacity: 0;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+    }
+    .nav-atelier-link:hover::after,
+    .nav-atelier-link:focus-visible::after {
+      transform: scaleX(1);
+      opacity: 1;
+    }
+    .nav-atelier-link.is-active::after {
+      transform: scaleX(1);
+      opacity: 1;
+      height: 2px;
+      background: linear-gradient(90deg, #B8A28C 0%, #8F4124 50%, #B8A28C 100%);
+    }
+
+    /* Bespoke mobile burger button */
+    .burger-lines {
+      position: relative;
+      width: 18px;
+      height: 12px;
+      display: inline-block;
+    }
+    .burger-lines span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 1.25px;
+      background-color: #2B2623;
+      transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease, width 300ms ease, background-color 280ms ease;
+      transform-origin: center;
+    }
+    .burger-lines span:nth-child(1) { top: 0; }
+    .burger-lines span:nth-child(2) { top: 5.5px; width: 72%; right: 0; left: auto; }
+    .burger-lines span:nth-child(3) { bottom: 0; }
+    #mobile-menu-toggle:hover .burger-lines span:nth-child(2) {
+      width: 100%;
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open {
+      border-color: #B8A28C;
+      background-color: #F4EFE6;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(1) {
+      transform: translateY(5.5px) rotate(45deg);
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(3) {
+      transform: translateY(-5.25px) rotate(-45deg);
+      background-color: #8F4124;
+    }
+
+    /* Editorial mobile salon drawer */
+    .mobile-drawer {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 420ms;
+    }
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+    }
+    .mobile-nav-item {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease;
+    }
+    .mobile-drawer.is-open .mobile-nav-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(1) { transition-delay: 70ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(2) { transition-delay: 120ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(3) { transition-delay: 170ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(4) { transition-delay: 220ms; }
+
+    /* Architectural Page Top button */
+    .btn-page-top {
+      opacity: 0.88;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 320ms cubic-bezier(0.22, 1, 0.36, 1), background-color 280ms ease, border-color 280ms ease;
+    }
+    .btn-page-top.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .btn-page-top:hover {
+      background-color: #F4EFE6;
+      border-color: #8F4124;
+    }
+    @keyframes pageTopFloat {
+      0%, 100% {
+        transform: translateY(1.5px);
+      }
+      50% {
+        transform: translateY(-2.5px);
+      }
+    }
+    .page-top-arrow {
+      animation: pageTopFloat 2.6s ease-in-out infinite;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), color 280ms ease;
+      will-change: transform;
+    }
+    .btn-page-top:hover .page-top-arrow {
+      animation-play-state: paused;
+      transform: translateY(-3px);
+      color: #8F4124;
+    }
+  </style>
+</head>
+<body class="gallery-canvas-bg text-on-surface font-body antialiased selection:bg-surface-container selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Minimalist Header (Centered Logo, 2 Menu Items Left + 2 Menu Items Right) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 md:h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:gap-gutter-xl">
+        <!-- Left: 2 Menu Items (Desktop) -->
+        <nav aria-label="Left Navigation" class="hidden md:flex items-center justify-end gap-gutter-xl">
+          <a href="#top" aria-current="page" class="nav-atelier-link is-active font-label text-label-sm uppercase text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+          </a>
+          <a href="../works/WorksCatalog.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+          </a>
+        </nav>
+
+        <!-- Center: Artist / Gallery Logo -->
+        <a href="../homepage/GalleryHomepage.html" class="font-headline text-headline-sm uppercase tracking-normal md:tracking-widest text-on-surface md:justify-self-center whitespace-nowrap">
+          <span data-design-text-token="headline-sm">Atelier Minh Khuê</span>
+        </a>
+
+        <!-- Right: 2 Menu Items + Language Switcher & Mobile Menu Toggle -->
+        <div class="flex items-center justify-end md:justify-between gap-gutter-lg">
+          <nav aria-label="Right Navigation" class="hidden md:flex items-center gap-gutter-xl">
+            <a href="../about/AboutArtist.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+            </a>
+            <a href="../contact/ContactAtelier.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+            </a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Language switcher">
+            <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">VI</span>
+            </button>
+            <span class="text-on-surface-variant" aria-hidden="true">|</span>
+            <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 text-on-surface border border-outline-variant bg-surface/80 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+
+            <!-- Editorial Mobile Salon Drawer -->
+      <div id="mobile-menu" class="mobile-drawer fixed inset-x-0 top-16 bottom-0 z-30 md:hidden gallery-canvas-bg border-t border-accent overflow-y-auto px-gutter-lg py-gutter-xl flex flex-col justify-between">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Mục lục phòng tranh" data-en="Gallery Index">Mục lục phòng tranh</span>
+            <span class="font-display italic text-body-md text-on-surface-variant">Milan · Hà Nội</span>
+          </div>
+          <nav aria-label="Mobile Navigation" class="flex flex-col">
+          <a href="#top" aria-current="page" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-primary">01</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sự kiện &amp; Triển lãm" data-en="Exhibitions &amp; Events">Sự kiện &amp; Triển lãm</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="inline-block w-1.5 h-1.5 bg-primary rotate-45" aria-hidden="true"></span>
+            </span>
+          </a>
+          <a href="../works/WorksCatalog.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">02</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Danh mục &amp; Ấn bản" data-en="Selected Catalog">Danh mục &amp; Ấn bản</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="../about/AboutArtist.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">03</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Tiểu sử &amp; Xưởng vẽ" data-en="Biography &amp; Studio">Tiểu sử &amp; Xưởng vẽ</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="../contact/ContactAtelier.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">04</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Thưởng lãm riêng tư" data-en="Private Viewings">Thưởng lãm riêng tư</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          </nav>
+        </div>
+        <div class="pt-gutter-xl border-t border-outline-variant flex flex-col gap-gutter-xs text-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Atelier Minh Khuê</span>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">contact@atelierminhkhue.com</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Editorial Page Header + Current Featured Solo Exhibition -->
+      <section class="pt-gutter-xl md:pt-section pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl md:gap-16">
+        <header class="flex flex-col items-center text-center gap-gutter-md max-w-2xl mx-auto">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance title-painterly-accent title-painterly-accent-center" data-i18n data-vi="Triển lãm &amp; Sự kiện" data-en="Exhibitions &amp; Events">Triển lãm &amp; Sự kiện</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty" data-i18n data-vi="Lịch trình các cuộc trưng bày cá nhân, buổi trò chuyện chuyên đề và không gian thưởng lãm riêng tư tại Milan và Hà Nội." data-en="A curated calendar of solo presentations, artist dialogues, and private salon viewings across Milan and Hanoi.">Lịch trình các cuộc trưng bày cá nhân, buổi trò chuyện chuyên đề và không gian thưởng lãm riêng tư tại Milan và Hà Nội.</p>
+        </header>
+
+        <!-- Featured Current Exhibition -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center border-b border-outline-variant pb-section">
+          <div class="lg:col-span-7">
+            <div id="exhibition-carousel" class="exhibition-carousel-stage" aria-label="Exhibition highlights gallery">
+              <div class="exhibition-carousel-slide border border-accent p-gutter-xs bg-surface" data-slide-idx="0" data-pos="0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBn7DNySG3AeD_CfxZN0f3QTd4VJW0Msu_AcJniwf-HqWILiPqguqzfQ0-aEqtv9JyPmcbAvrfwELKeMVPeRGmLhVahyXkfb-0ysBqCpC_7WoFgDy2wCsxAtqTRoJqjjvP6YAlDUq5wgKBLsPgy4R9o9TBR7uKwTkHMDuDOXf0T4ysLNMkXShQne4K1PA0tpnQnUEQGKjVj_VPKCUhkabiY7NOcaUpuHFZrv3-GAbJ9ZLSXqFNvou49iAgXlfoakZvA" alt="Không gian phòng trưng bày chính tại Milan" class="w-full h-full object-cover block">
+              </div>
+              <div class="exhibition-carousel-slide border border-accent p-gutter-xs bg-surface" data-slide-idx="1" data-pos="1">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSCxvaz09WBGAroosmPUyrxDB4zJKiqimW0xSMwdK9kHQ5q1q1GK-ktdQRrXB2XRc0G__hxHKtXcXcf0ZYI1N1uBw6JFd6XWxUKKuWLQ1x1PuqAS73TlWeC-_Dc1h9JOUlygRdPUfg2hChIZS3RjngPVp1dp3FXTa6Q_HbLzMMViF2UTZQvbrls8RtF17wU_4SYwgy6k-BqcQgYCpXEQpmyCef_mb_QtADnyXS_rq30iU5z3KMZC7rO1Fu3FH22SIBqQ" alt="Khách thưởng lãm trong sảnh triển lãm ban ngày" class="w-full h-full object-cover block">
+              </div>
+              <div class="exhibition-carousel-slide border border-accent p-gutter-xs bg-surface" data-slide-idx="2" data-pos="2">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3n5z-Ckf1ypHV9t5DeWHQ8OF6OsWkVIG0CHlIYgAhwo2G3QW2FMBbAaDOsX2JBCjir_qBTQ1x_PNYIzgkLFvKmekh9i8o_9hifClD6roQoa5IXXbcQYSLgn1LGNhfq9XwYVqsl6g9TGgOC3mMk8_y5AR532nBfIjbR2Gcy9MEvTV37OLAOx_57ptgwvWfyuv--Ci84G2qkRIbU-eNoYABCdfhieldi_X6Jj2cEDn_9ITLZPs7mdHi0Bw6RHxONqE16exQUQ" alt="Đêm khai mạc triển lãm riêng tư" class="w-full h-full object-cover block">
+              </div>
+              <div class="exhibition-carousel-slide border border-accent p-gutter-xs bg-surface" data-slide-idx="3" data-pos="-2">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaAVsdAp5O8byIhdvuwUoIYLw26DuXfXCA-YpiIm7geadmjUp_OunOMzWPHqFyQskWXLnjjMkpDSxit4ibLrJLr5YkoacAKr3zDnt1bAzPoIz1GDoM7GGab_Vf6IJvTLmGvtHLQyp5IHLEEjhraWKoXsaZQEn189yW8ftjggq4E81zutYjF2XyljnLi2sqP8NiKAtz9p47yP054XSp_JObQHvG92n5t1szG77fGbp7eiJYnACZPm0vo_HJxVoZQC5iVLJvag" alt="Góc tường trưng bày hai tác phẩm khổ lớn" class="w-full h-full object-cover block">
+              </div>
+              <div class="exhibition-carousel-slide border border-accent p-gutter-xs bg-surface" data-slide-idx="4" data-pos="-1">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1YTH6GTCHGLXO2NldO9go1ULvFFeNXfIrKdDRNbp0h3nvUGM4h64E56PhC6FXHgFVtMwVjVwKSIj5KkE1xGR3VpcJwg9VnC1paas7OQOFCnd-lZ1y_BcYSC89l6jtwrn796KrUp_GDT6qOoLBJ62PUu1RlpYzGbJ16-y7RqAE5NswMF4Y70vd3A46ogcW1vXR9EvFFHEEhCDa_Cc_YV300nHuf9_PmmGRditti8vXemepMC47IIf4OHR-Qq45LO_DCvmBWXiX" alt="Phòng trưng bày thứ hai tại Galleria di Brera, Milan" class="w-full h-full object-cover block">
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sắp diễn ra · Triển lãm cá nhân" data-en="Upcoming · Solo Exhibition">Sắp diễn ra · Triển lãm cá nhân</span>
+
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-i18n data-vi="Ánh Sáng Tĩnh Lặng: Giữa Hà Nội &amp; Milan" data-en="Quietude of Light: Between Hanoi &amp; Milan">Ánh Sáng Tĩnh Lặng: Giữa Hà Nội &amp; Milan</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs border-t border-outline-variant pt-gutter-md">
+              <p id="featured-exhibition-dates" data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">09.01.2027 – 09.03.2027</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Galleria di Brera Privata · Via Solferino 18, Milan" data-en="Galleria di Brera Privata · Via Solferino 18, Milan">Galleria di Brera Privata · Via Solferino 18, Milan</p>
+            </div>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty" data-i18n data-vi="Trưng bày mười hai bức sơn dầu khổ lớn và trung bình trên vải lanh thô, đối thoại giữa ánh nắng Bắc Bộ và kiến trúc tĩnh lặng vùng Lombardy." data-en="Presenting twelve large- and medium-format oil paintings on raw linen, tracing a quiet dialogue between northern Vietnamese daylight and Lombardy architecture.">Trưng bày mười hai bức sơn dầu khổ lớn và trung bình trên vải lanh thô, đối thoại giữa ánh nắng Bắc Bộ và kiến trúc tĩnh lặng vùng Lombardy.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs w-full">
+              <button id="featured-ticket-btn" type="button" data-open-rsvp="Ánh Sáng Tĩnh Lặng — Milan" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-atelier-primary w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-6 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Đặt vé" data-en="Book Tickets">Đặt vé</span>
+              </button>
+
+              <button id="open-location-btn" type="button" class="btn-atelier-link w-full inline-flex items-center justify-center gap-gutter-sm text-on-surface px-6 py-3.5 font-label text-label-lg uppercase hover:text-on-surface cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem vị trí" data-en="View Location">Xem vị trí</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Upcoming Exhibitions & Salon Events (Filterable) -->
+      <section class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <h2 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance title-painterly-accent" data-i18n data-vi="Chương trình sắp tới" data-en="Upcoming Programme">Chương trình sắp tới</h2>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-gutter-lg border-b border-outline-variant pb-gutter-xs" role="tablist" aria-label="Event category filter">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="event-filter-btn font-label text-label-sm uppercase text-on-surface border-b border-accent pb-1 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Tất cả" data-en="All">Tất cả</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="exhibition" class="event-filter-btn font-label text-label-sm uppercase text-on-surface-variant border-b border-transparent pb-1 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Triển lãm" data-en="Exhibitions">Triển lãm</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="salon" class="event-filter-btn font-label text-label-sm uppercase text-on-surface-variant border-b border-transparent pb-1 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Trò chuyện &amp; Salon" data-en="Talks &amp; Salons">Trò chuyện &amp; Salon</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+          <!-- Event 1: Salon / Artist Talk -->
+          <article data-event-category="salon" class="event-card flex flex-col justify-between gap-gutter-lg border border-outline-variant bg-surface p-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4XieOhhLvLrVaeLuyIU1pgu2cJ9p6QUVBWU2TT8YjDIyB4TmgLWo_7Im0NshT-tGw3jv3zB82YH3wF6vTTVBJprNo6tvaxD4u5HZ4u2Wq0a2zLrBmj8BhJUDVxhfhHx3T0DTOIFNo3-aezyrj8EX2iDfcj8beQwO7A37kvkCgfZ8k786osZ9K9tplujn5cJXlXZV8x_yCT8CDK0RJy0vISHkiL0bwXPlVsFgH00ZZsC90veTElhXo_ONkBQ" alt="Salon trò chuyện chuyên đề tại Milan" class="w-full h-full object-cover block transition-transform duration-artwork-hover ease-artwork-hover hover:scale-[1.01]">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Trò chuyện chuyên đề" data-en="Artist Talk">Trò chuyện chuyên đề</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface tabular-nums">08.11.2026</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Khoáng Thô Trên Vải Lanh" data-en="Pigments on Raw Linen">Khoáng Thô Trên Vải Lanh</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="18:00 · Galleria di Brera Privata, Milan · Giới hạn 25 khách mời." data-en="18:00 · Galleria di Brera Privata, Milan · Limited to 25 guests.">18:00 · Galleria di Brera Privata, Milan · Giới hạn 25 khách mời.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant">
+              <button type="button" data-open-rsvp="Khoáng Thô Trên Vải Lanh — Milan (08.11.2026)" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Đăng ký tham dự" data-en="Reserve Seat">Đăng ký tham dự</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Event 2: Collector Evening -->
+          <article data-event-category="salon" class="event-card flex flex-col justify-between gap-gutter-lg border border-outline-variant bg-surface p-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeCbLfso62_x8npHC7XuRMuS-8ql8qIiSyY4cs-6w2Cj9Vh4zQiJpowVxayNlqWKglr32EZ5HXQIWD1N6WrTN9ZZeOZabVrhNAeNjeOpR7iolLMdt9YsV99XA_5RWN9KD81IMHHceRd_moc352YFBSBHYHEDtCiFBjNW4YTCfwjWZFP9ACKPfGAHqK5hkcHTuNLNeZu3joFHyURRZYaIL3ypQB7MK5zBr31huXqfiGxoGepCw4x7e7q9aeHTgTQAk" alt="Đêm thưởng lãm riêng tư và ký tặng ấn phẩm" class="w-full h-full object-cover block transition-transform duration-artwork-hover ease-artwork-hover hover:scale-[1.01]">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Salon riêng tư" data-en="Private Salon">Salon riêng tư</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface tabular-nums">29.11.2026</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Đêm Thưởng Lãm Riêng Tư" data-en="Private Collector Evening">Đêm Thưởng Lãm Riêng Tư</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="19:30 · Via Solferino 18, Milan · Ký tặng ấn phẩm lưu niệm." data-en="19:30 · Via Solferino 18, Milan · Signed edition monograph launch.">19:30 · Via Solferino 18, Milan · Ký tặng ấn phẩm lưu niệm.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant">
+              <button type="button" data-open-rsvp="Đêm Thưởng Lãm Riêng Tư — Milan (29.11.2026)" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Nhận thư mời" data-en="Request Invitation">Nhận thư mời</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Event 3: Upcoming Hanoi Solo Exhibition -->
+          <article data-event-category="exhibition" class="event-card flex flex-col justify-between gap-gutter-lg border border-outline-variant bg-surface p-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVzVFDXD54Ahr_5gDr9MjF-9Vpv68xmExFT24lfwUNafiLEoG79F0ioYipm_6AMiDau4fqgxOC6iOAZ3feVDjKgjKxxohk3Z8n2g0xgNyBjm7bQqpEBtQNty4hDsz5Wgh_WiabZAE4yElLgvc55jLfAPX_X0u9SIIx4Ehp16MJQEG7SBSLCyrJ3desZXDf21I7Q3bUPF23OF-hKlI3y9u4lfQ2bIGBbjd__amgcK2hLZA43kc9dITM3Sg_RpWs-GdJ1Uc" alt="Chuẩn bị triển lãm Nhịp Thở Đồng Bằng tại Hà Nội" class="w-full h-full object-cover block transition-transform duration-artwork-hover ease-artwork-hover hover:scale-[1.01]">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sắp khai mạc · Hà Nội" data-en="Upcoming · Hanoi">Sắp khai mạc · Hà Nội</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface tabular-nums">12.01.2027</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Nhịp Thở Đồng Bằng" data-en="Breath of the Delta">Nhịp Thở Đồng Bằng</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-balance" data-i18n data-vi="12.01 – 28.02.2027 · Galerie Hoàng Thành, Hà Nội." data-en="12.01 – 28.02.2027 · Galerie Hoàng Thành, Hanoi.">12.01 – 28.02.2027 · Galerie Hoàng Thành, Hà Nội.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline-variant">
+              <button type="button" data-open-rsvp="Nhịp Thở Đồng Bằng — Hà Nội (12.01 – 28.02.2027)" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Đăng ký xem trước" data-en="Preview Access">Đăng ký xem trước</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 4. Past Exhibitions Archive (Lưu trữ triển lãm) -->
+      <section class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <h2 data-design-text-token="headline-lg" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance title-painterly-accent" data-i18n data-vi="Lưu trữ triển lãm" data-en="Exhibition Archive">Lưu trữ triển lãm</h2>
+
+        <div class="flex flex-col border-t border-accent">
+          <!-- Archive Row 1 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg py-gutter-lg border-b border-outline-variant items-center">
+            <span data-design-text-token="body-sm" class="md:col-span-2 font-body text-body-sm text-on-surface-variant tabular-nums">2025</span>
+            <h3 data-design-text-token="headline-sm" class="md:col-span-3 font-headline text-headline-sm text-on-surface" data-i18n data-vi="Sắc Độ Im Lặng" data-en="Tones of Silence">Sắc Độ Im Lặng</h3>
+            <p data-design-text-token="body-md" class="md:col-span-4 font-body text-body-md text-on-surface-variant">Fondazione Brera, Milan</p>
+            <span data-design-text-token="label-sm" class="md:col-span-1 font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Cá nhân" data-en="Solo">Cá nhân</span>
+            <div class="md:col-span-2 md:text-right">
+              <button type="button" data-open-archive="archive-2025" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem" data-en="View">Xem</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Archive Row 2 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg py-gutter-lg border-b border-outline-variant items-center">
+            <span data-design-text-token="body-sm" class="md:col-span-2 font-body text-body-sm text-on-surface-variant tabular-nums">2023</span>
+            <h3 data-design-text-token="headline-sm" class="md:col-span-3 font-headline text-headline-sm text-on-surface" data-i18n data-vi="Mùa Vàng Trên Toan" data-en="Golden Season on Canvas">Mùa Vàng Trên Toan</h3>
+            <p data-design-text-token="body-md" class="md:col-span-4 font-body text-body-md text-on-surface-variant">Manzi Art Space, Hà Nội</p>
+            <span data-design-text-token="label-sm" class="md:col-span-1 font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Cá nhân" data-en="Solo">Cá nhân</span>
+            <div class="md:col-span-2 md:text-right">
+              <button type="button" data-open-archive="archive-2023" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem" data-en="View">Xem</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Archive Row 3 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg py-gutter-lg border-b border-outline-variant items-center">
+            <span data-design-text-token="body-sm" class="md:col-span-2 font-body text-body-sm text-on-surface-variant tabular-nums">2020</span>
+            <h3 data-design-text-token="headline-sm" class="md:col-span-3 font-headline text-headline-sm text-on-surface">Dialogue Across Light</h3>
+            <p data-design-text-token="body-md" class="md:col-span-4 font-body text-body-md text-on-surface-variant">Galerie Saint-Germain, Paris</p>
+            <span data-design-text-token="label-sm" class="md:col-span-1 font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Nhóm" data-en="Group">Nhóm</span>
+            <div class="md:col-span-2 md:text-right">
+              <button type="button" data-open-archive="archive-2020" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem" data-en="View">Xem</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Archive Row 4 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg py-gutter-lg border-b border-outline-variant items-center">
+            <span data-design-text-token="body-sm" class="md:col-span-2 font-body text-body-sm text-on-surface-variant tabular-nums">2018</span>
+            <h3 data-design-text-token="headline-sm" class="md:col-span-3 font-headline text-headline-sm text-on-surface" data-i18n data-vi="Đất &amp; Nước" data-en="Earth &amp; Water">Đất &amp; Nước</h3>
+            <p data-design-text-token="body-md" class="md:col-span-4 font-body text-body-md text-on-surface-variant">VCCA, Hà Nội</p>
+            <span data-design-text-token="label-sm" class="md:col-span-1 font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Nhóm" data-en="Group">Nhóm</span>
+            <div class="md:col-span-2 md:text-right">
+              <button type="button" data-open-archive="archive-2018" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant cursor-pointer">
+                <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" data-i18n data-vi="Xem" data-en="View">Xem</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Private Contact CTA Section (Liên hệ cá nhân) -->
+      <section id="rsvp-cta" class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-4xl mx-auto text-center">
+        <div class="flex flex-col items-center gap-gutter-xl">
+          <div class="flex flex-col items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Liên hệ cá nhân" data-en="Private Contact">Liên hệ cá nhân</span>
+            <h2 data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-i18n data-vi="Liên hệ tranh hoặc triển lãm riêng" data-en="Inquire for works or private exhibition">Liên hệ tranh hoặc triển lãm riêng</h2>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-gutter-xl">
+            <button type="button" data-open-rsvp="Liên hệ cá nhân — Tranh hoặc triển lãm riêng / Private Inquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-10 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+              <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" data-i18n data-vi="Liên hệ" data-en="Inquire">Liên hệ</span>
+            </button>
+
+            <a href="../homepage/GalleryHomepage.html" class="btn-atelier-link inline-flex items-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant">
+              <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" data-i18n data-vi="Về trang chủ" data-en="Return to Salon">Về trang chủ</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. Minimalist Footer with Thin Bronze Top Rule -->
+    <footer class="border-t border-accent bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center text-center md:text-left">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="© 2026 Trần Minh Khuê. Bảo lưu mọi quyền." data-en="© 2026 Trần Minh Khuê. All rights reserved.">© 2026 Trần Minh Khuê. Bảo lưu mọi quyền.</p>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="https://instagram.com/atelierminhkhue" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">Instagram · @atelierminhkhue</span>
+          </a>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">contact@atelierminhkhue.com</span>
+          </a>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-end gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Footer language switcher">
+          <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">VI</span>
+          </button>
+          <span class="text-on-surface-variant" aria-hidden="true">|</span>
+          <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">EN</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Exhibition RSVP / Private Viewing Modal -->
+  <div id="rsvp-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-md gallery-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rsvp-title">
+    <div id="rsvp-modal-card" class="bg-surface border border-accent max-w-lg w-full p-gutter-lg md:p-gutter-xl relative flex flex-col gap-gutter-lg gallery-modal-card">
+      <button id="close-rsvp-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close RSVP dialog" class="btn-atelier-icon absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 text-on-surface border border-transparent hover:border-accent cursor-pointer">
+        <span class="material-symbols-outlined text-on-surface">close</span>
+      </button>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span id="rsvp-event-label" class="font-label text-label-sm uppercase text-on-surface-variant">Atelier Minh Khuê · Salon</span>
+        <h3 id="rsvp-title" class="font-headline text-headline-md text-on-surface" data-i18n data-vi="Đăng ký tham dự &amp; Xem riêng" data-en="Exhibition RSVP &amp; Private Viewing">Đăng ký tham dự &amp; Xem riêng</h3>
+        <p class="font-body text-body-md text-on-surface-variant" data-i18n data-vi="Vui lòng để lại thông tin để phòng tranh xác nhận lịch hẹn và gửi thư mời chính thức." data-en="Please share your details so the gallery can confirm your appointment and send a formal invitation.">Vui lòng để lại thông tin để phòng tranh xác nhận lịch hẹn và gửi thư mời chính thức.</p>
+      </div>
+
+      <form id="rsvp-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Họ và tên" data-en="Full Name">Họ và tên</span>
+          <input type="text" required class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Email" data-en="Email">Email</span>
+          <input type="email" required class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ngày dự kiến / Ghi chú" data-en="Preferred Date / Notes">Ngày dự kiến / Ghi chú</span>
+          <textarea rows="3" class="bg-surface border border-outline-variant focus:border-accent focus:ring-0 font-body text-body-md text-on-surface px-gutter-md py-gutter-sm rounded-none"></textarea>
+        </label>
+        <button type="submit" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-8 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent cursor-pointer">
+          <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+          <span data-design-text-token="label-lg" data-i18n data-vi="Xác nhận đăng ký" data-en="Confirm RSVP">Xác nhận đăng ký</span>
+        </button>
+      </form>
+      <p id="rsvp-confirmation" class="hidden font-body text-body-md text-on-surface border-t border-outline-variant pt-gutter-md" data-i18n data-vi="Thư đăng ký đã được ghi nhận. Phòng tranh sẽ gửi xác nhận trong vòng 24 giờ." data-en="Your request has been received. The gallery will confirm within 24 hours.">Thư đăng ký đã được ghi nhận. Phòng tranh sẽ gửi xác nhận trong vòng 24 giờ.</p>
+    </div>
+  </div>
+
+  <!-- Exhibition Location Modal -->
+  <div id="location-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-md gallery-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="location-title">
+    <div id="location-modal-card" class="bg-surface border border-accent max-w-lg w-full p-gutter-lg md:p-gutter-xl relative flex flex-col gap-gutter-lg gallery-modal-card">
+      <button id="close-location-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close location dialog" class="btn-atelier-icon absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 text-on-surface border border-transparent hover:border-accent cursor-pointer">
+        <span class="material-symbols-outlined text-on-surface">close</span>
+      </button>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Địa điểm tổ chức" data-en="Exhibition Venue">Địa điểm tổ chức</span>
+        <h3 id="location-title" class="font-headline text-headline-md text-on-surface">Galleria di Brera Privata</h3>
+        <p class="font-body text-body-md text-on-surface" data-i18n data-vi="Via Solferino 18, 20121 Milano MI, Ý" data-en="Via Solferino 18, 20121 Milano MI, Italy">Via Solferino 18, 20121 Milano MI, Ý</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm border-t border-outline-variant pt-gutter-md">
+        <p class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Giờ mở cửa: Thứ Ba – Chủ Nhật · 10:00 – 19:00" data-en="Opening Hours: Tuesday – Sunday · 10:00 – 19:00">Giờ mở cửa: Thứ Ba – Chủ Nhật · 10:00 – 19:00</p>
+        <p class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Ga gần nhất: Moscova (M2) · Lanza (M2)" data-en="Nearest Metro: Moscova (M2) · Lanza (M2)">Ga gần nhất: Moscova (M2) · Lanza (M2)</p>
+      </div>
+
+      <a href="https://maps.google.com/?q=Via+Solferino+18+Milano" target="_blank" rel="noopener noreferrer" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-8 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent">
+        <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+        <span data-design-text-token="label-lg" data-i18n data-vi="Mở bản đồ chỉ đường" data-en="Open in Maps">Mở bản đồ chỉ đường</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Archive Bento Grid Gallery Modal -->
+  <div id="archive-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-gutter-md md:p-gutter-xl gallery-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="archive-modal-title">
+    <div id="archive-modal-card" class="bg-surface border border-accent max-w-6xl w-full p-gutter-lg md:p-gutter-xl relative flex flex-col gap-gutter-lg gallery-modal-card">
+      <button id="close-archive-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close archive gallery" class="btn-atelier-icon absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 text-on-surface border border-transparent hover:border-accent cursor-pointer z-10">
+        <span class="material-symbols-outlined text-on-surface">close</span>
+      </button>
+
+      <div class="flex flex-col gap-gutter-xs pr-10">
+        <span id="archive-modal-meta" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">2025 · Fondazione Brera, Milan</span>
+        <h3 id="archive-modal-title" class="font-headline italic text-headline-md text-on-surface">Sắc Độ Im Lặng</h3>
+        <p id="archive-modal-desc" class="font-body text-body-sm text-on-surface-variant">Tư liệu hình ảnh không gian trưng bày và buổi khai mạc triển lãm.</p>
+      </div>
+
+      <!-- 6-Photo Exhibition Scene Bento Grid -->
+      <div id="archive-bento-grid" class="grid grid-cols-2 md:grid-cols-12 gap-gutter-md">
+        <div class="col-span-2 md:col-span-6 md:row-span-2 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[4/3] md:aspect-auto md:min-h-[340px]">
+          <img id="archive-img-0" src="https://lh3.googleusercontent.com/aida/ALJJyrC9JA1OoQlegx_v17i0L4c211g3lKeW0OHqXD2psEEM2KENzgJXwYL7NC_X3jl1mIWs7sv-2ShorNr-3f2-Mv2PjzvN95RmjzSys0LjppfAZEFA0dMn59Mk-zwbSvEKgfNs09-mIz99YTBX_5rfKi22FumjC-O6-dhsoi-1zKTHlSIMkFgygVE5xvM8c_1mY7Vy2G3_dS7qBQToU25iVBLfaq3JIwjbCImKTLrm8AEUtys" alt class="w-full h-full object-cover block">
+        </div>
+        <div class="col-span-1 md:col-span-3 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[4/3]">
+          <img id="archive-img-1" src="https://lh3.googleusercontent.com/aida/ALJJyrAGUXBRI6fPf4uRtubpha6-64V8gmdQttq3PYOdfGyzwnwNK0-By0WfujJjZL54rRkQ-ZW9NtWriLDxq-P9a3R9NPg-_tCi_elECXlrl4AvbMElY12e94-s6sHPTMmGPvr6aBnRj7377ygq8X2BVFHqIBTK_NsPgGtheV1fWSCYlnXouCSMCtxzRvaoEGOVQvfKAyzLOZ89hHxVqtgCdC-rIEK9pJTvSF0mj3xuVvgq2ZQ" alt class="w-full h-full object-cover block">
+        </div>
+        <div class="col-span-1 md:col-span-3 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[4/3]">
+          <img id="archive-img-2" src="https://lh3.googleusercontent.com/aida/ALJJyrAWGSGl3HflRgYSyow0UQ0EQqrev4UXQI2r98SfbNtVJzr4QZBYEZvH6q6CC6BjuRUq1AoMSULS2XIGmVUxFfaj9GI7pp1RBOjkHK3QV78lpD0E-5ZTX2nbH4fLXeDZ7uw_9pU-LrCkPz8SsnpvLvCW4J5g6hH-x8jBJNZrLZ3mnt0eZmVAI7NHhin3JwGiQBHskkW2pAbg5zk6MzZaLX1WGLj5XVFC3pmO-ufMFyhUJig" alt class="w-full h-full object-cover block">
+        </div>
+        <div class="col-span-2 md:col-span-6 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[16/9]">
+          <img id="archive-img-3" src="https://lh3.googleusercontent.com/aida/ALJJyrBKlFmEy14xIDu6If9WMtkdhGrcN6_YfpEfrptOgMa96XdhNHjv_hn3BR_oR0V8_z6JSqbIjS86QNQE5wjVkJvATkS-O_BDcbj-0oYlrh0sDNku6q5uzelc-TVSn-O2Su2xtQQfSpm4UvNEXWpgTLiyICINIuMeqH9ZSez-s8SkiGzL7SfhNEzYGEJp9lDl_UbUdBvce70nXGPTJU0CgA0pb4-OrsSl_RUK36K3-GtMheg" alt class="w-full h-full object-cover block">
+        </div>
+        <div class="col-span-1 md:col-span-5 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[16/10]">
+          <img id="archive-img-4" src="https://lh3.googleusercontent.com/aida/ALJJyrA3GOXt1tBCcZEyoujD8GXGwBXDRjKdzD-ol4RlGgP1gPSzlO1ikGDb28usnbAgDtZbigh_2IAZg0edys8DCFUimlw3fw6JY9t8dyJjnbIlbDdJLfykectXB4wqKf8BENFTYtgBY75-WDyyrdceEg7oyf7SG7BdLQh9djRjqfalQeC4YLHoMBKlR3Fy5pmxej0YPma3LEhYUSG_-SnpuefMwj6hx_isNomO3KlECRqrBA" alt class="w-full h-full object-cover block">
+        </div>
+        <div class="col-span-1 md:col-span-7 overflow-hidden bg-surface-container-low border border-outline-variant aspect-[16/10]">
+          <img id="archive-img-5" src="https://lh3.googleusercontent.com/aida/ALJJyrAJ7Xh2xDWoTYlFxuzGjhbo1OduYSQAj7iaUmuhL9PkZVNl-UqHhPuUobn_UGbFefKVfC22ic2UeEIpaWVPol_43nO3BH0hOHv4BAaqMOzgefMmzNY-3E4kLc7sTtzQhFq696En3vpaPRaC2p9KA4paXWD22jwq2OXyUerJ-Mu1cWRxB6OuUueeBAAAtQrD_MdyD_7GTIg3tUb8SWTaJz7OfVULxgMch0TU6KwkMUkg2uc" alt class="w-full h-full object-cover block">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="5b11fe754d0bf042===../../images/arc25_1.jpg|||f324dc7a4c667498===../../images/arc25_2.jpg|||32a404263743a5fe===../../images/arc25_3.jpg|||fa749f0a7a1c8495===../../images/arc25_4.jpg|||dd8fbea1b6e8407a===../../images/arc25_5.jpg|||173284249378f60d===../../images/arc25_6.jpg|||a3e79f3af2e5bc55===../../images/arc23_1.jpg|||e686a4720acb543a===../../images/arc23_2.jpg|||95096b4057063cf6===../../images/arc23_3.jpg|||92f7a777689063f3===../../images/arc23_4.jpg|||9206c99268ab0514===../../images/arc23_5.jpg|||212f98238d5394d0===../../images/arc23_6.jpg|||f063db9520e5046a===../../images/arc20_1.jpg|||79e4c321c778b988===../../images/arc20_2.jpg|||1a6356dc4d3a26e7===../../images/arc20_3.jpg|||200a8e792b24dba1===../../images/arc20_4.jpg|||1415e4cbfbb02d45===../../images/arc20_5.jpg|||706969ef7e1e6d03===../../images/arc20_6.jpg|||a92e4eebf918cc2a===../../images/arc18_1.jpg|||1de5c208f6b36921===../../images/arc18_2.jpg|||403f636e91f8e9c4===../../images/arc18_3.jpg|||82ff3bd6df041549===../../images/arc18_4.jpg|||5c8fd4827c655862===../../images/arc18_5.jpg|||1fe60b6a3c635095===../../images/arc18_6.jpg">
+    (function () {
+      var currentLang = 'vi';
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var val = el.getAttribute('data-' + lang);
+          if (val !== null) {
+            el.textContent = val;
+          }
+        }
+        var buttons = document.querySelectorAll('[data-lang-btn]');
+        for (var j = 0; j < buttons.length; j++) {
+          var btn = buttons[j];
+          var isActive = btn.getAttribute('data-lang-btn') === lang;
+          if (isActive) {
+            btn.classList.remove('text-on-surface-variant', 'border-transparent');
+            btn.classList.add('text-on-surface', 'border-accent');
+          } else {
+            btn.classList.remove('text-on-surface', 'border-accent');
+            btn.classList.add('text-on-surface-variant', 'border-transparent');
+          }
+        }
+      }
+
+      var langButtons = document.querySelectorAll('[data-lang-btn]');
+      for (var i = 0; i < langButtons.length; i++) {
+        langButtons[i].addEventListener('click', function () {
+          applyLanguage(this.getAttribute('data-lang-btn'));
+        });
+      }
+
+            // Mobile menu toggle (animated editorial drawer & burger morph)
+      var mobileToggle = document.getElementById("mobile-menu-toggle");
+      var mobileMenu = document.getElementById("mobile-menu");
+      function setMobileMenuOpen(open) {
+        if (!mobileToggle || !mobileMenu) return;
+        mobileMenu.classList.toggle("is-open", open);
+        mobileToggle.classList.toggle("is-open", open);
+        mobileToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener("click", function () {
+          var willOpen = !mobileMenu.classList.contains("is-open");
+          setMobileMenuOpen(willOpen);
+        });
+        var mobileLinks = document.querySelectorAll(".mobile-nav-link");
+        for (var k = 0; k < mobileLinks.length; k++) {
+          mobileLinks[k].addEventListener("click", function () {
+            setMobileMenuOpen(false);
+          });
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && mobileMenu.classList.contains("is-open")) {
+            setMobileMenuOpen(false);
+          }
+        });
+      }
+
+      // Page Top button visibility & smooth scroll
+      var pageTopBtn = document.getElementById("page-top-btn");
+      if (pageTopBtn) {
+        function updatePageTopBtn() {
+          if (window.scrollY > 320) {
+            pageTopBtn.classList.add("is-visible");
+          } else {
+            pageTopBtn.classList.remove("is-visible");
+          }
+        }
+        window.addEventListener("scroll", updatePageTopBtn, { passive: true });
+        updatePageTopBtn();
+        var scrollAnimId = null;
+        function smoothScrollToTop() {
+          if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+          var startY = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          if (startY <= 0) return;
+          var rootEl = document.documentElement;
+          var prevBehavior = rootEl.style.scrollBehavior;
+          rootEl.style.scrollBehavior = "auto";
+          var duration = Math.min(900, Math.max(480, startY * 0.42));
+          var startTime = null;
+          function easeInOutCubic(t) {
+            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          }
+          function cancelOnUserInput() {
+            if (scrollAnimId) {
+              cancelAnimationFrame(scrollAnimId);
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+            }
+            window.removeEventListener("wheel", cancelOnUserInput);
+            window.removeEventListener("touchstart", cancelOnUserInput);
+          }
+          window.addEventListener("wheel", cancelOnUserInput, { passive: true, once: true });
+          window.addEventListener("touchstart", cancelOnUserInput, { passive: true, once: true });
+          function step(timestamp) {
+            if (startTime === null) startTime = timestamp;
+            var elapsed = timestamp - startTime;
+            var progress = Math.min(1, elapsed / duration);
+            var nextY = Math.round(startY * (1 - easeInOutCubic(progress)));
+            window.scrollTo(0, nextY);
+            if (progress < 1) {
+              scrollAnimId = requestAnimationFrame(step);
+            } else {
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+              window.removeEventListener("wheel", cancelOnUserInput);
+              window.removeEventListener("touchstart", cancelOnUserInput);
+            }
+          }
+          scrollAnimId = requestAnimationFrame(step);
+        }
+        pageTopBtn.addEventListener("click", smoothScrollToTop);
+      }
+
+      // Event category filter tabs
+      var filterButtons = document.querySelectorAll('.event-filter-btn');
+      var eventCards = document.querySelectorAll('.event-card');
+      for (var f = 0; f < filterButtons.length; f++) {
+        filterButtons[f].addEventListener('click', function () {
+          var selected = this.getAttribute('data-filter');
+          for (var b = 0; b < filterButtons.length; b++) {
+            var isCur = filterButtons[b] === this;
+            filterButtons[b].setAttribute('aria-selected', isCur ? 'true' : 'false');
+            if (isCur) {
+              filterButtons[b].classList.remove('text-on-surface-variant', 'border-transparent');
+              filterButtons[b].classList.add('text-on-surface', 'border-accent');
+            } else {
+              filterButtons[b].classList.remove('text-on-surface', 'border-accent');
+              filterButtons[b].classList.add('text-on-surface-variant', 'border-transparent');
+            }
+          }
+          for (var c = 0; c < eventCards.length; c++) {
+            var cat = eventCards[c].getAttribute('data-event-category');
+            if (selected === 'all' || cat === selected) {
+              eventCards[c].classList.remove('hidden');
+            } else {
+              eventCards[c].classList.add('hidden');
+            }
+          }
+        });
+      }
+
+      // Smooth RSVP modal
+      var rsvpModal = document.getElementById('rsvp-modal');
+      var rsvpModalCard = document.getElementById('rsvp-modal-card');
+      var rsvpEventLabel = document.getElementById('rsvp-event-label');
+      var closeRsvpModal = document.getElementById('close-rsvp-modal');
+      var rsvpForm = document.getElementById('rsvp-form');
+      var rsvpConfirm = document.getElementById('rsvp-confirmation');
+      var rsvpCloseTimer = null;
+
+      function openRsvp(eventLabel) {
+        if (!rsvpModal || !rsvpModalCard) return;
+        if (rsvpCloseTimer) {
+          clearTimeout(rsvpCloseTimer);
+          rsvpCloseTimer = null;
+        }
+        if (rsvpEventLabel && eventLabel) {
+          rsvpEventLabel.textContent = eventLabel;
+        }
+        rsvpConfirm.classList.add('hidden');
+        rsvpForm.classList.remove('hidden');
+        rsvpModalCard.classList.remove('is-animating');
+        rsvpModal.classList.remove('is-open');
+        rsvpModal.classList.remove('hidden');
+        rsvpModalCard.style.transform = 'translate3d(0, 12px, 0) scale(0.96)';
+        rsvpModalCard.style.opacity = '0';
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            rsvpModalCard.classList.add('is-animating');
+            rsvpModal.classList.add('is-open');
+            rsvpModalCard.style.transform = 'translate3d(0, 0, 0) scale(1)';
+            rsvpModalCard.style.opacity = '1';
+          });
+        });
+      }
+
+      function closeRsvp() {
+        if (!rsvpModal || !rsvpModalCard || rsvpModal.classList.contains('hidden')) return;
+        rsvpModal.classList.remove('is-open');
+        rsvpModalCard.classList.add('is-animating');
+        rsvpModalCard.style.transform = 'translate3d(0, 10px, 0) scale(0.96)';
+        rsvpModalCard.style.opacity = '0';
+        rsvpCloseTimer = setTimeout(function () {
+          rsvpModal.classList.add('hidden');
+          rsvpModalCard.classList.remove('is-animating');
+          rsvpModalCard.style.transform = '';
+          rsvpModalCard.style.opacity = '';
+          rsvpCloseTimer = null;
+        }, 520);
+      }
+
+      var rsvpTriggers = document.querySelectorAll('[data-open-rsvp]');
+      for (var r = 0; r < rsvpTriggers.length; r++) {
+        rsvpTriggers[r].addEventListener('click', function () {
+          openRsvp(this.getAttribute('data-open-rsvp'));
+        });
+      }
+      if (closeRsvpModal && rsvpModal) {
+        closeRsvpModal.addEventListener('click', closeRsvp);
+        rsvpModal.addEventListener('click', function (e) {
+          if (e.target === rsvpModal) closeRsvp();
+        });
+      }
+      if (rsvpForm && rsvpConfirm) {
+        rsvpForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          rsvpForm.classList.add('hidden');
+          rsvpConfirm.classList.remove('hidden');
+        });
+      }
+
+      // Dynamic featured exhibition date: always 1 month after current date
+      function formatDotDate(d) {
+        var dd = String(d.getDate()).padStart(2, '0');
+        var mm = String(d.getMonth() + 1).padStart(2, '0');
+        var yyyy = d.getFullYear();
+        return dd + '.' + mm + '.' + yyyy;
+      }
+      function setFeaturedExhibitionDates() {
+        var dateEl = document.getElementById('featured-exhibition-dates');
+        var ticketBtn = document.getElementById('featured-ticket-btn');
+        var now = new Date();
+        var start = new Date(now.getFullYear(), now.getMonth() + 1, now.getDate());
+        var end = new Date(start.getFullYear(), start.getMonth() + 2, start.getDate());
+        var rangeText = formatDotDate(start) + ' – ' + formatDotDate(end);
+        if (dateEl) dateEl.textContent = rangeText;
+        if (ticketBtn) ticketBtn.setAttribute('data-open-rsvp', 'Ánh Sáng Tĩnh Lặng — Milan (' + rangeText + ')');
+      }
+      setFeaturedExhibitionDates();
+
+      // Smooth Location modal
+      var locationBtn = document.getElementById('open-location-btn');
+      var locationModal = document.getElementById('location-modal');
+      var locationModalCard = document.getElementById('location-modal-card');
+      var closeLocationModal = document.getElementById('close-location-modal');
+      var locationCloseTimer = null;
+
+      function openLocation() {
+        if (!locationModal || !locationModalCard) return;
+        if (locationCloseTimer) {
+          clearTimeout(locationCloseTimer);
+          locationCloseTimer = null;
+        }
+        locationModalCard.classList.remove('is-animating');
+        locationModal.classList.remove('is-open');
+        locationModal.classList.remove('hidden');
+        locationModalCard.style.transform = 'translate3d(0, 12px, 0) scale(0.96)';
+        locationModalCard.style.opacity = '0';
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            locationModalCard.classList.add('is-animating');
+            locationModal.classList.add('is-open');
+            locationModalCard.style.transform = 'translate3d(0, 0, 0) scale(1)';
+            locationModalCard.style.opacity = '1';
+          });
+        });
+      }
+
+      function closeLocation() {
+        if (!locationModal || !locationModalCard || locationModal.classList.contains('hidden')) return;
+        locationModal.classList.remove('is-open');
+        locationModalCard.classList.add('is-animating');
+        locationModalCard.style.transform = 'translate3d(0, 10px, 0) scale(0.96)';
+        locationModalCard.style.opacity = '0';
+        locationCloseTimer = setTimeout(function () {
+          locationModal.classList.add('hidden');
+          locationModalCard.classList.remove('is-animating');
+          locationModalCard.style.transform = '';
+          locationModalCard.style.opacity = '';
+          locationCloseTimer = null;
+        }, 520);
+      }
+
+      if (locationBtn && locationModal) locationBtn.addEventListener('click', openLocation);
+      if (closeLocationModal && locationModal) {
+        closeLocationModal.addEventListener('click', closeLocation);
+        locationModal.addEventListener('click', function (e) {
+          if (e.target === locationModal) closeLocation();
+        });
+      }
+
+      // Archive Bento Grid Modal
+      var archiveData = {
+        'archive-2025': {
+          meta: '2025 · Fondazione Brera, Milan',
+          vi: { title: 'Sắc Độ Im Lặng', desc: 'Tư liệu không gian trưng bày và đêm khai mạc triển lãm cá nhân tại Milan.' },
+          en: { title: 'Tones of Silence', desc: 'Installation views and opening evening scenes from the solo presentation in Milan.' },
+          images: [
+            'https://lh3.googleusercontent.com/aida/ALJJyrC9JA1OoQlegx_v17i0L4c211g3lKeW0OHqXD2psEEM2KENzgJXwYL7NC_X3jl1mIWs7sv-2ShorNr-3f2-Mv2PjzvN95RmjzSys0LjppfAZEFA0dMn59Mk-zwbSvEKgfNs09-mIz99YTBX_5rfKi22FumjC-O6-dhsoi-1zKTHlSIMkFgygVE5xvM8c_1mY7Vy2G3_dS7qBQToU25iVBLfaq3JIwjbCImKTLrm8AEUtys',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAGUXBRI6fPf4uRtubpha6-64V8gmdQttq3PYOdfGyzwnwNK0-By0WfujJjZL54rRkQ-ZW9NtWriLDxq-P9a3R9NPg-_tCi_elECXlrl4AvbMElY12e94-s6sHPTMmGPvr6aBnRj7377ygq8X2BVFHqIBTK_NsPgGtheV1fWSCYlnXouCSMCtxzRvaoEGOVQvfKAyzLOZ89hHxVqtgCdC-rIEK9pJTvSF0mj3xuVvgq2ZQ',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAWGSGl3HflRgYSyow0UQ0EQqrev4UXQI2r98SfbNtVJzr4QZBYEZvH6q6CC6BjuRUq1AoMSULS2XIGmVUxFfaj9GI7pp1RBOjkHK3QV78lpD0E-5ZTX2nbH4fLXeDZ7uw_9pU-LrCkPz8SsnpvLvCW4J5g6hH-x8jBJNZrLZ3mnt0eZmVAI7NHhin3JwGiQBHskkW2pAbg5zk6MzZaLX1WGLj5XVFC3pmO-ufMFyhUJig',
+            'https://lh3.googleusercontent.com/aida/ALJJyrBKlFmEy14xIDu6If9WMtkdhGrcN6_YfpEfrptOgMa96XdhNHjv_hn3BR_oR0V8_z6JSqbIjS86QNQE5wjVkJvATkS-O_BDcbj-0oYlrh0sDNku6q5uzelc-TVSn-O2Su2xtQQfSpm4UvNEXWpgTLiyICINIuMeqH9ZSez-s8SkiGzL7SfhNEzYGEJp9lDl_UbUdBvce70nXGPTJU0CgA0pb4-OrsSl_RUK36K3-GtMheg',
+            'https://lh3.googleusercontent.com/aida/ALJJyrA3GOXt1tBCcZEyoujD8GXGwBXDRjKdzD-ol4RlGgP1gPSzlO1ikGDb28usnbAgDtZbigh_2IAZg0edys8DCFUimlw3fw6JY9t8dyJjnbIlbDdJLfykectXB4wqKf8BENFTYtgBY75-WDyyrdceEg7oyf7SG7BdLQh9djRjqfalQeC4YLHoMBKlR3Fy5pmxej0YPma3LEhYUSG_-SnpuefMwj6hx_isNomO3KlECRqrBA',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAJ7Xh2xDWoTYlFxuzGjhbo1OduYSQAj7iaUmuhL9PkZVNl-UqHhPuUobn_UGbFefKVfC22ic2UeEIpaWVPol_43nO3BH0hOHv4BAaqMOzgefMmzNY-3E4kLc7sTtzQhFq696En3vpaPRaC2p9KA4paXWD22jwq2OXyUerJ-Mu1cWRxB6OuUueeBAAAtQrD_MdyD_7GTIg3tUb8SWTaJz7OfVULxgMch0TU6KwkMUkg2uc'
+          ]
+        },
+        'archive-2023': {
+          meta: '2023 · Manzi Art Space, Hà Nội',
+          vi: { title: 'Mùa Vàng Trên Toan', desc: 'Hình ảnh phòng tranh, góc trưng bày tác phẩm và buổi trò chuyện cùng công chúng tại Hà Nội.' },
+          en: { title: 'Golden Season on Canvas', desc: 'Exhibition rooms, curatorial wall views, and artist talk moments in Hanoi.' },
+          images: [
+            'https://lh3.googleusercontent.com/aida/ALJJyrB9e1WyYxjIjxPXgyOQJtrCy7NsefimrHl1mSoN7yRaWRtEaFlEO1GCBpFu5_XLu0_4F2m2LXsVkz3g8gLjcrt05245kgrPNwu-6H8vo8qSddU2w3MPmDiEpthQk1H72MV60LuUFL-w7fnuX3rbnvmyqLu4bo1m0YpwSsn1QfCDJs7MLle4j4EkeMEx3rzwv04tfVYPMNhv-ZZBptmVMoNSZK5sE7GxI95J4e5qZwz2Zw',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAi6r8pfwdUV1y8_RBwiRkpyJRwYPy0XPVSNyuF8g4c-EItkOpPEBZJOPnyZX88xHnI0joW-6qdEwtUHeuvxJFBRk5eSbQ92_9GEbMmO_1ZGSHrPbskiyD4baAynIWVAW1ABzDB-tt3aG-IDSwFhTAXzVg1_gVvdS-lvPGa2BNJUUOKBK1UbgU8jC-p1FgwZXUijPjBsEA1LgRvChX1Ytu1iVjajZU-IpfNaWp2b1iLSA',
+            'https://lh3.googleusercontent.com/aida/ALJJyrD8jWDjMfBo8jtRccHwaLxwgYdJwqdgtD6NttaP-QpLHQyNJtq90jHswJjukGAuZnAMm6TbaCugiTlJiWCMQngBrW9b1PKcLtvwKko3jCq9AGi4-Bi6NLDVRF_gbkKcbYv6MdGF_ERaHgo4T-_Q8nrI6XPsC_1jHfLrFGedKTBbmuMigYNMM7OyHdU93TZ7yNU0MFpX1LZRoVTvVCu8DMrERkqtmY4MXGYCT83LdNumEG4',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAI13_d67CfhuD01GL5DPkTQYS7yhO4QLtAVzji4XBhTqv_r3M9XwCYJy9cD2sUXIy-uu-wJOvoE4rOD2s6FeB27MLDcpWSyk3WjwH9jQh4WY_P83IlkXAMTKjuMdbKmwfS2lNq_HhHjAsfhnG1ElJfDZHaJdJFJKLuLmpg3fGQx1zbieWzi0QekoUP1V1CRK3Slyey3l24AwM1bfqUQYF4AxgII7S_bTHsTClHkE-Cteg',
+            'https://lh3.googleusercontent.com/aida/ALJJyrDD6TNxnVYwWkw5sBvuvGUdyqyqa5XDGgNsW1M7CUITFDNYTJpmIhnCvOccEYdo4e0QEmTNp1PewpKG42vMTUg1J6jDnFKV9eyEuaGMr1LBjzKYI7TTNrajj9dGD6Ixgx-QvThigTJSHkl50zeBsqOsL95YErPYLer2yOtKiL1zfGtQ4qswbXvsnws7XRVP9kjpYfhjZ7b4ARZOM4X2UHuOmacCLv2-3oejLiVO8fZk3xc',
+            'https://lh3.googleusercontent.com/aida/ALJJyrD42JNjS1VoSL5JpaMcBFakLNvOGuXIQL1_fOACCcUTccdG-cX-HmfHRHc1OMxKYs1vx8hA-h_7lcyaKza0RDAkn6-0k9lmiCaCw0hJKm5kGGpheGazzhNYlYapCvdxa2DaDQBrfUfF2EW3LWF1XLjhK8bAVef1E9aQC4WQcL4tcfp54k4qRM6QUGxIyCZRHKPME7MqY6613mmsscTXjqyTdZ0zcD1bf4Wear9vJvuyAEI'
+          ]
+        },
+        'archive-2020': {
+          meta: '2020 · Galerie Saint-Germain, Paris',
+          vi: { title: 'Dialogue Across Light', desc: 'Khung cảnh phòng trưng bày tại Saint-Germain và các buổi gặp gỡ nhà sưu tập.' },
+          en: { title: 'Dialogue Across Light', desc: 'Gallery rooms in Saint-Germain and private collector walkthroughs.' },
+          images: [
+            'https://lh3.googleusercontent.com/aida/ALJJyrCxdHvGclA0XLnUVSfMwzvOVgjMU06EXpSBR0dGyk2FOGAEBJ0AnEY9D6WdmB7UrYLGr1TUBuXodwo5GxEyBG636yr0rkwdR8nQusYEID_2W4w5dKB2RShr1tpU6SGf9CX1UZQxl_pJihAqKxUbSmiXKlwHZmVQtHRauQwgQ8Wk50VMWu0D759rg8zlaZiFQDIsCV6S_OuEqtRG4j0uvJu7kdQL61NpfCPVSllFY14ITA',
+            'https://lh3.googleusercontent.com/aida/ALJJyrDj1xpS6D7j_LuCdBJs5xxX6g5ldc8aHNQzf57kIS-9oX1lerfic1nXpzWrQJK0ATHbiUjQk2vw9ZdCRC1qbBozf4AopZdVWPb2kkBSQG6Yn4ErA1LPk3G2urJzmmVPrqe-GBmaDoX_LFggjfWKmGovbgPk_nDxOafmQVnvuKMJlHhZxY-FX744bPYc9LTgmXfARM_LlB4NtoRe1QwGmfTYZzDkzhTNwCfm0UbxGeB_yWc',
+            'https://lh3.googleusercontent.com/aida/ALJJyrDn-flDlSDGwjJ50dEk_1KR96rXvYqfl761yWXbFqp2berIe28-APh2kgi2bCEa4FXQNnhgl3rhVaT2ln301UCqGDSsKYxhAzOB8gKTH196Yyb1cr7cWdbzlvvRqS1_HhySfdlNxmcrb2prNMK6EnyKI24vduERVPGzG94qCdTl6dCwxVWzefZWT-CAfUICsVo-ALhzPqApBbojx-_nSXopJ-i_9N5YOv76bODpJ1vJ0BM',
+            'https://lh3.googleusercontent.com/aida/ALJJyrBVC-2ZsVnWMLfxmx0sQoEWpOfJn-BN-bimBxw5hKsYkZsrSay48_tVRuR1gowL8Z1fl2qwWiBLFMNl_5HhYlj6qAlyDOZheVj0Cfx9GpxHxwHeyFCFboIOK4JWHvSeQ6wOrndE_e2-NkGE1OOSeECWNrDDJ1jVmjlq_Cn76au_rnZ60ELaWUrRPxLQ2vx2BJsSSnOhy2hVa5DgKCExv7gASATeH6chW3s9CNbLCotGnw',
+            'https://lh3.googleusercontent.com/aida/ALJJyrBuBaTJ-GZDOSiu_o96tBq3oJvsZJ84lOKlGlp4iLUPTLz9LSosfALu4ULwBeUF3pT6sJp9C3PdEHJldvgQWSLBiZ6EDLDhwytSj--C3ljZXiIXxe5uR-dE4spuXdlHoVnyt_FLtZ3cusuRsJs34RdK2cWfO8E7M9R4-OukHK1WB7_KK1dRXaCZQanU9FicZI2LQwQSCzyTmpNWVlxxW2HLnZ7TO68_qrtijqmjvF6N7OA',
+            'https://lh3.googleusercontent.com/aida/ALJJyrDrOq_VbiJikVDr_N3ZXey0B64JA0TyEPHarG-6K7eT9a088ODE8Zcbt8kbUL6JwOzfHys7mh9kI8ty1ixh_AM2GuXzhZHWK_ZfKBpLA1wHzHA8kPurabXmd41Ees7hUy2ovP18y5syHQGR7VPtddr8SJHQ3h6uMsPzF7SdGD3pGX39WZFgwioodMD7mD4d98m0UYb93WX7eWZiZL0eOyoDoAPTEMqoO5FqvFARUHJKGA0'
+          ]
+        },
+        'archive-2018': {
+          meta: '2018 · VCCA, Hà Nội',
+          vi: { title: 'Đất & Nước', desc: 'Ghi hình không gian triển lãm nhóm và các tác phẩm sắp đặt ánh sáng tại Hà Nội.' },
+          en: { title: 'Earth & Water', desc: 'Group exhibition installation photography and gallery lighting views in Hanoi.' },
+          images: [
+            'https://lh3.googleusercontent.com/aida/ALJJyrBWrcQnT9BJE3N5Qg4TEkt4Y3TdqiopXoYkgJykWgSKeozl5Jvk6zETTgmb5kw9bLOJJ2hFbtSGItREiILohtnTG5ESQj73J0QSuW5pXvXdlGMSjlUUPGHmCs0A0HMMHRJTeVr17surTPKpmG6dmtz6GIdn3CjmrgqV-ZF9Uc0G1EMU5HJvH7n0YovHlkMuSdDBcjfaEYAG-Db2L8HF846w6DFaxoA5nPLrJzUI6QxsHw',
+            'https://lh3.googleusercontent.com/aida/ALJJyrAlYceBrAE0c4FCp3peBYgxSZUjjFU8dJYYjq5Trzum6XiUzDI4xlrmCbKL1ReZFLLfdENbZR5nt8Dc2H7vZc-No6xKg7anvU-biyg4fiBxn68Qk1vBaZLfB4F1lIEEXb8bKxN_yXnLtKLZwAYNIsYdy82IsK4uBilKrG5PYP6r7JL3tnUjbLxEH7QgvXsVEOB14rk6p1nOiXpR4Sf8LkT0M-a9hDCvQDUHQMOMBjg1G5Y',
+            'https://lh3.googleusercontent.com/aida/ALJJyrDwuc6jQNDwWIclF3cQGC_u7RhJxeMsNh_-VwNjh_12E8SkkbhEhTNxIxd7ThQ-vrW-LMmLc2HOpGOZPxOyrgQG6bub36cjtvJ_yDPVBFnz_6iAc229wDCHhjc1jCE5omIM_7tyIFwZ5mTukCggjgW6SJl_14whbgxZVSnCdlcxAhMh7oQE_aFGPMIiqSCmUls06phjNXcBk6r8rCFw3gMtAmMXmDRY36m5DrzeY94rAg',
+            'https://lh3.googleusercontent.com/aida/ALJJyrALGBN3MusjogcDSs8CPyfibjUXj_fkgyP6OEbzqOeYu0biFsdsxWk-Lwoju1WCsEWYwQ3sU3HTYth4q_OC_p83j6cuiXnNODnSiuPVCWzFO2aUjMAsDsJIV4AxT4RObgq7HAs0QKtV2wkR19wy60vLaldsOcbnzaElTzztaGenb_1nIv4R_vhobi3mHjlfZ-4OqXApO12L1Vaowv-Rr3cEduv4Whx3X0MBsVyAfCZOTv8',
+            'https://lh3.googleusercontent.com/aida/ALJJyrCFIq6wsmRvNKDAZJLdDUs6vCFIvft6Z3HIbPR9DCVvBsnZ0wCgQ32iS5LYtCQGsEqBc8G0LTwI6iIWA5wdoHvWmVWIfYLkdkGq4fhX7ROO0JpeZKZmRjxQwWOjWO1eGFf0bOHSJA_GKAxIv1NNCW_gQ9QqHrIQBsQHYq3Fmy24HDUpubmkSzVdaeoeQoatARNsntVCRwmFZMWJ40Q4rccniOO4Ku_6fmEJTFGF5yHLWI4',
+            'https://lh3.googleusercontent.com/aida/ALJJyrCGTbSKoVbNAVa4xr1y0nPl5Q6aWYUS3eEaGoyL0w8T823JzKFbvlcv4iMiuMUqTPZObuGcA5t3b9m9SdmZPih9Qkxart2NRnbu4TUDmlLl0XONyBrJOCMGpTYPEEihEvVGj8NtkRuarIpzf9Xg_gzlTQF2KFnfeizHgiV0xDkqDXAZAVEZDmysH8pYvZsvfsRUUqeclQSP7NDq8MK84yBMJ_Z2qUbeODgMuB6ii5BsYQ'
+          ]
+        }
+      };
+
+      var archiveModal = document.getElementById('archive-modal');
+      var archiveModalCard = document.getElementById('archive-modal-card');
+      var closeArchiveModal = document.getElementById('close-archive-modal');
+      var archiveMeta = document.getElementById('archive-modal-meta');
+      var archiveTitle = document.getElementById('archive-modal-title');
+      var archiveDesc = document.getElementById('archive-modal-desc');
+      var archiveCloseTimer = null;
+
+      function openArchive(key) {
+        var entry = archiveData[key];
+        if (!entry || !archiveModal || !archiveModalCard) return;
+        if (archiveCloseTimer) {
+          clearTimeout(archiveCloseTimer);
+          archiveCloseTimer = null;
+        }
+        var copy = entry[currentLang] || entry.vi;
+        if (archiveMeta) archiveMeta.textContent = entry.meta;
+        if (archiveTitle) archiveTitle.textContent = copy.title;
+        if (archiveDesc) archiveDesc.textContent = copy.desc;
+        for (var idx = 0; idx < 6; idx++) {
+          var imgEl = document.getElementById('archive-img-' + idx);
+          if (imgEl && entry.images[idx]) {
+            imgEl.src = entry.images[idx];
+            imgEl.alt = copy.title + ' — ' + (idx + 1);
+          }
+        }
+        archiveModalCard.classList.remove('is-animating');
+        archiveModal.classList.remove('is-open');
+        archiveModal.classList.remove('hidden');
+        archiveModalCard.style.transform = 'translate3d(0, 12px, 0) scale(0.96)';
+        archiveModalCard.style.opacity = '0';
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            archiveModalCard.classList.add('is-animating');
+            archiveModal.classList.add('is-open');
+            archiveModalCard.style.transform = 'translate3d(0, 0, 0) scale(1)';
+            archiveModalCard.style.opacity = '1';
+          });
+        });
+      }
+
+      function closeArchive() {
+        if (!archiveModal || !archiveModalCard || archiveModal.classList.contains('hidden')) return;
+        archiveModal.classList.remove('is-open');
+        archiveModalCard.classList.add('is-animating');
+        archiveModalCard.style.transform = 'translate3d(0, 10px, 0) scale(0.96)';
+        archiveModalCard.style.opacity = '0';
+        archiveCloseTimer = setTimeout(function () {
+          archiveModal.classList.add('hidden');
+          archiveModalCard.classList.remove('is-animating');
+          archiveModalCard.style.transform = '';
+          archiveModalCard.style.opacity = '';
+          archiveCloseTimer = null;
+        }, 520);
+      }
+
+      var archiveTriggers = document.querySelectorAll('[data-open-archive]');
+      for (var a = 0; a < archiveTriggers.length; a++) {
+        archiveTriggers[a].addEventListener('click', function () {
+          openArchive(this.getAttribute('data-open-archive'));
+        });
+      }
+      if (closeArchiveModal && archiveModal) {
+        closeArchiveModal.addEventListener('click', closeArchive);
+        archiveModal.addEventListener('click', function (e) {
+          if (e.target === archiveModal) closeArchive();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeRsvp();
+          closeLocation();
+          closeArchive();
+        }
+      });
+
+      // 5-Image Symmetric Exhibition Coverflow Carousel
+      var carouselStage = document.getElementById('exhibition-carousel');
+      var carouselSlides = carouselStage ? carouselStage.querySelectorAll('.exhibition-carousel-slide') : [];
+      var carouselCount = carouselSlides.length;
+      var activeCarouselIdx = 0;
+      var carouselTimer = null;
+
+      function updateCarouselPositions(nextIdx) {
+        if (!carouselCount) return;
+        activeCarouselIdx = ((nextIdx % carouselCount) + carouselCount) % carouselCount;
+        for (var i = 0; i < carouselCount; i++) {
+          var slide = carouselSlides[i];
+          var prevPos = parseInt(slide.getAttribute('data-pos') || '0', 10);
+          var rawDiff = (i - activeCarouselIdx + carouselCount) % carouselCount;
+          var newPos = rawDiff <= 2 ? rawDiff : rawDiff - carouselCount;
+
+          if (Math.abs(newPos - prevPos) > 2) {
+            slide.classList.add('is-wrapping');
+            (function (el) {
+              setTimeout(function () {
+                el.classList.remove('is-wrapping');
+              }, 1300);
+            })(slide);
+          }
+          slide.setAttribute('data-pos', String(newPos));
+        }
+      }
+
+      function startCarouselAuto() {
+        if (carouselTimer || !carouselCount) return;
+        carouselTimer = setInterval(function () {
+          updateCarouselPositions(activeCarouselIdx + 1);
+        }, 4800);
+      }
+
+      function resetCarouselAuto() {
+        if (carouselTimer) {
+          clearInterval(carouselTimer);
+          carouselTimer = null;
+        }
+        startCarouselAuto();
+      }
+
+      if (carouselCount) {
+        for (var s = 0; s < carouselCount; s++) {
+          carouselSlides[s].addEventListener('click', function () {
+            var idx = parseInt(this.getAttribute('data-slide-idx') || '0', 10);
+            if (idx !== activeCarouselIdx) {
+              updateCarouselPositions(idx);
+              resetCarouselAuto();
+            }
+          });
+        }
+        carouselStage.addEventListener('mouseenter', function () {
+          if (carouselTimer) {
+            clearInterval(carouselTimer);
+            carouselTimer = null;
+          }
+        });
+        carouselStage.addEventListener('mouseleave', startCarouselAuto);
+        startCarouselAuto();
+      }
+
+      // Counter-clockwise border draw on hover & smooth counter-clockwise return on leave
+      function initCounterClockwiseBorders() {
+        var btns = document.querySelectorAll('.btn-atelier-link');
+        var ns = 'http://www.w3.org/2000/svg';
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        function easeInOutCubic(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+
+        for (var i = 0; i < btns.length; i++) {
+          (function (btn) {
+            var svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('class', 'btn-border-svg');
+            svg.setAttribute('aria-hidden', 'true');
+            var path = document.createElementNS(ns, 'path');
+            path.setAttribute('class', 'btn-border-path');
+            svg.appendChild(path);
+            btn.appendChild(svg);
+
+            var w = 0, h = 0, P = 0;
+            var curStart = 0, curEnd = 0;
+            var rafId = null;
+
+            function renderStroke() {
+              if (!P) return;
+              var len = Math.max(0, curEnd - curStart);
+              path.style.strokeDasharray = len.toFixed(2) + ' ' + (2 * P).toFixed(2);
+              path.style.strokeDashoffset = (-curStart).toFixed(2);
+            }
+
+            function measure(resetToRest) {
+              var rect = btn.getBoundingClientRect();
+              if (!rect.width || !rect.height) return;
+              w = Math.max(2, rect.width - 1);
+              h = Math.max(2, rect.height - 1);
+              P = 2 * (w + h);
+              svg.setAttribute('viewBox', '0 0 ' + rect.width.toFixed(1) + ' ' + rect.height.toFixed(1));
+              var x0 = '0.5', y0 = '0.5';
+              var x1 = (rect.width - 0.5).toFixed(1);
+              var y1 = (rect.height - 0.5).toFixed(1);
+              var lap = ' L ' + x1 + ' ' + y1 + ' L ' + x1 + ' ' + y0 + ' L ' + x0 + ' ' + y0 + ' L ' + x0 + ' ' + y1;
+              path.setAttribute('d', 'M ' + x0 + ' ' + y1 + lap + lap);
+              if (resetToRest) {
+                curStart = 0;
+                curEnd = w;
+                renderStroke();
+              }
+            }
+
+            function animateTo(targetStart, targetEnd, duration, easeFn, normalizeAfter) {
+              if (rafId) {
+                cancelAnimationFrame(rafId);
+                rafId = null;
+              }
+              var fromStart = curStart;
+              var fromEnd = curEnd;
+              var t0 = performance.now();
+              function step(now) {
+                var raw = Math.min(1, (now - t0) / duration);
+                var p = easeFn(raw);
+                curStart = fromStart + (targetStart - fromStart) * p;
+                curEnd = fromEnd + (targetEnd - fromEnd) * p;
+                renderStroke();
+                if (raw < 1) {
+                  rafId = requestAnimationFrame(step);
+                } else {
+                  rafId = null;
+                  if (normalizeAfter) {
+                    curStart = 0;
+                    curEnd = w;
+                    renderStroke();
+                  }
+                }
+              }
+              rafId = requestAnimationFrame(step);
+            }
+
+            measure(true);
+            if (window.ResizeObserver) {
+              new ResizeObserver(function () { measure(!rafId && curStart === 0 && curEnd <= w + 1); }).observe(btn);
+            }
+
+            btn.addEventListener('mouseenter', function () {
+              measure(false);
+              if (curStart >= P) {
+                curStart -= P;
+                curEnd -= P;
+              }
+              if (curStart > 0) {
+                animateTo(0, P, 520, easeOutCubic, false);
+              } else {
+                animateTo(0, P, 540, easeOutCubic, false);
+              }
+            });
+
+            btn.addEventListener('mouseleave', function () {
+              if (!P) return;
+              animateTo(P, P + w, 620, easeInOutCubic, true);
+            });
+          })(btns[i]);
+        }
+      }
+      initCounterClockwiseBorders();
+    })();
+  </script>
+
+  <!-- Floating Architectural Page Top Button -->
+  <button id="page-top-btn" type="button" aria-label="Lên đầu trang / Back to top" class="btn-page-top fixed bottom-6 right-6 md:bottom-8 md:right-8 z-30 w-11 h-11 bg-surface/95 border border-accent text-on-surface inline-flex flex-col items-center justify-center cursor-pointer shadow-sm">
+    <span class="material-symbols-outlined page-top-arrow text-[20px] text-on-surface" aria-hidden="true">north</span>
+  </button>
+
+
+</body></html>

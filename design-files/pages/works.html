@@ -1,0 +1,2018 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Minh Khuê — Tác phẩm / Works Catalog</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#FDFBF7',
+        'surface-container-low': '#F2F0ED',
+        'surface-container': '#E4E2DE',
+        'on-surface': '#1C1C1C',
+        'on-surface-variant': '#5E5E5C',
+        'primary': '#1C1C1C',
+        'primary-hover': '#313030',
+        'on-primary': '#FDFBF7',
+        'accent': '#B8A28C',
+        'on-accent': '#26190A',
+        'outline': '#B8A28C',
+        'outline-variant': '#E4E2DE',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '40px',
+        'section': '96px',
+        'section-lg': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'artwork-hover': '350ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'artwork-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'artwork-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    .gallery-canvas-bg {
+      background-color: #FDFBF7;
+      background-image:
+        linear-gradient(rgba(253, 251, 247, 0.55), rgba(253, 251, 247, 0.55)),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrDOOk5aBmqF955SkzOOr_TRACi_zw9XwftrPfMWKox1rtTi6LYXmeBxGDe9MjdITY9vFarghvewTWZIH9Dlq-ruqWdLWLxqKUZISYugmrQm1l_h_wpywYpOZ5lpqQQGoszClSDvXrkr6PfJe7rittQ8iaqsueeiU8zFW630XLCieoVhB58N-znO0s1HTX0EgJ_BCkp6HNjyr4yK3FuTOveLTC-dLtiKntTqwBxqF3HKnqWEekeXoHkLkafAbHs');
+      background-size: 360px 360px;
+      background-repeat: repeat;
+      background-position: top left;
+    }
+    .title-painterly-accent {
+      position: relative;
+      display: inline-block;
+    }
+    .title-painterly-accent::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 1px;
+      margin-top: 10px;
+      background: linear-gradient(90deg, #B8A28C 0%, rgba(184, 162, 140, 0.15) 100%);
+    }
+    .title-painterly-accent-center::after {
+      margin-left: auto;
+      margin-right: auto;
+      width: 72px;
+      background: linear-gradient(90deg, rgba(184, 162, 140, 0.12) 0%, #B8A28C 50%, rgba(184, 162, 140, 0.12) 100%);
+    }
+    .cat-tab {
+      border-radius: 6px;
+      transition: background-color 220ms ease-out, border-color 220ms ease-out, color 220ms ease-out, box-shadow 220ms ease-out;
+    }
+    .cat-tab.is-active {
+      background-color: #A85428;
+      border-color: #A85428;
+      color: #FDFBF7;
+      box-shadow: 0 4px 12px -4px rgba(168, 84, 40, 0.35);
+    }
+    .artwork-card-img {
+      transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .artwork-card:hover .artwork-card-img {
+      transform: scale(1.015);
+    }
+    .gallery-modal-backdrop {
+      opacity: 0;
+      backdrop-filter: blur(0px);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), backdrop-filter 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-modal-backdrop.is-open {
+      opacity: 1;
+      backdrop-filter: blur(3px);
+    }
+    .gallery-modal-card {
+      will-change: transform, opacity, filter;
+      transform-origin: center center;
+    }
+    .gallery-modal-card.is-animating {
+      transition: transform 580ms cubic-bezier(0.22, 1, 0.36, 1), opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), filter 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-modal-details {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1) 140ms, transform 420ms cubic-bezier(0.22, 1, 0.36, 1) 140ms;
+    }
+    .gallery-modal-backdrop.is-open .gallery-modal-details {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .modal-museum-frame {
+      position: relative;
+      box-shadow: 0 10px 28px -12px rgba(28, 28, 28, 0.14);
+    }
+    .btn-atelier-primary {
+      position: relative;
+      overflow: hidden;
+      outline: 1px solid #B8A28C;
+      outline-offset: 4px;
+      transition: border-color 300ms ease-out, outline-offset 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 114%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #6E5438 0%, #846646 58%, #5D462E 100%);
+      clip-path: polygon(0 0, 93% 0, 100% 15%, 91% 33%, 99% 52%, 92% 72%, 100% 88%, 94% 100%, 0 100%);
+      transform: translateX(-104%);
+      transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-primary:hover::before,
+    .btn-atelier-primary:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-primary:hover {
+      border-color: #B8A28C;
+      outline-offset: 2px;
+    }
+    .btn-atelier-primary > * {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-link {
+      position: relative;
+      overflow: hidden;
+      padding: 8px 16px;
+      transition: color 300ms ease-out;
+    }
+    .btn-atelier-link .btn-border-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+      overflow: visible;
+    }
+    .btn-atelier-link .btn-border-path {
+      fill: none;
+      stroke: #B8A28C;
+      stroke-width: 1.25;
+      vector-effect: non-scaling-stroke;
+    }
+    .btn-atelier-link > *:not(.btn-border-svg) {
+      position: relative;
+      z-index: 1;
+    }
+    .btn-atelier-icon {
+      position: relative;
+      overflow: hidden;
+      transition: border-color 300ms ease-out;
+    }
+    .btn-atelier-icon::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 120%;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(95deg, #DFD2BE 0%, #EADFCF 60%, #D3C3AB 100%);
+      clip-path: polygon(0 0, 90% 0, 100% 20%, 88% 44%, 100% 66%, 90% 85%, 98% 100%, 0 100%);
+      transform: translateX(-106%);
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-atelier-icon:hover::before,
+    .btn-atelier-icon:focus-visible::before {
+      transform: translateX(0%);
+    }
+    .btn-atelier-icon > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Desktop luxurious editorial nav underline */
+    .nav-atelier-link {
+      position: relative;
+      padding-bottom: 6px;
+    }
+    .nav-atelier-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent 0%, #8F4124 18%, #C25A34 50%, #8F4124 82%, transparent 100%);
+      transform: scaleX(0);
+      transform-origin: center;
+      opacity: 0;
+      transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms ease;
+    }
+    .nav-atelier-link:hover::after,
+    .nav-atelier-link:focus-visible::after {
+      transform: scaleX(1);
+      opacity: 1;
+    }
+    .nav-atelier-link.is-active::after {
+      transform: scaleX(1);
+      opacity: 1;
+      height: 2px;
+      background: linear-gradient(90deg, #B8A28C 0%, #8F4124 50%, #B8A28C 100%);
+    }
+
+    /* Bespoke mobile burger button */
+    .burger-lines {
+      position: relative;
+      width: 18px;
+      height: 12px;
+      display: inline-block;
+    }
+    .burger-lines span {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 1.25px;
+      background-color: #2B2623;
+      transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 240ms ease, width 300ms ease, background-color 280ms ease;
+      transform-origin: center;
+    }
+    .burger-lines span:nth-child(1) { top: 0; }
+    .burger-lines span:nth-child(2) { top: 5.5px; width: 72%; right: 0; left: auto; }
+    .burger-lines span:nth-child(3) { bottom: 0; }
+    #mobile-menu-toggle:hover .burger-lines span:nth-child(2) {
+      width: 100%;
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open {
+      border-color: #B8A28C;
+      background-color: #F4EFE6;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(1) {
+      transform: translateY(5.5px) rotate(45deg);
+      background-color: #8F4124;
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    #mobile-menu-toggle.is-open .burger-lines span:nth-child(3) {
+      transform: translateY(-5.25px) rotate(-45deg);
+      background-color: #8F4124;
+    }
+
+    /* Editorial mobile salon drawer */
+    .mobile-drawer {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 420ms;
+    }
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s;
+    }
+    .mobile-nav-item {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), border-color 280ms ease;
+    }
+    .mobile-drawer.is-open .mobile-nav-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(1) { transition-delay: 70ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(2) { transition-delay: 120ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(3) { transition-delay: 170ms; }
+    .mobile-drawer.is-open .mobile-nav-item:nth-child(4) { transition-delay: 220ms; }
+
+    /* Architectural Page Top button */
+    .btn-page-top {
+      opacity: 0.88;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+      transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1), transform 320ms cubic-bezier(0.22, 1, 0.36, 1), background-color 280ms ease, border-color 280ms ease;
+    }
+    .btn-page-top.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .btn-page-top:hover {
+      background-color: #F4EFE6;
+      border-color: #8F4124;
+    }
+    @keyframes pageTopFloat {
+      0%, 100% {
+        transform: translateY(1.5px);
+      }
+      50% {
+        transform: translateY(-2.5px);
+      }
+    }
+    .page-top-arrow {
+      animation: pageTopFloat 2.6s ease-in-out infinite;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), color 280ms ease;
+      will-change: transform;
+    }
+    .btn-page-top:hover .page-top-arrow {
+      animation-play-state: paused;
+      transform: translateY(-3px);
+      color: #8F4124;
+    }
+  </style>
+</head>
+<body class="gallery-canvas-bg text-on-surface font-body antialiased selection:bg-surface-container selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. Sticky Minimalist Header (Centered Logo, 2 Menu Items Left + 2 Menu Items Right) -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-16 md:h-20 flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:gap-gutter-xl">
+        <!-- Left: 2 Menu Items (Desktop) -->
+        <nav aria-label="Left Navigation" class="hidden md:flex items-center justify-end gap-gutter-xl">
+          <a href="../exhibitions/ExhibitionEvents.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+          </a>
+          <a href="#top" aria-current="page" class="nav-atelier-link is-active font-label text-label-sm uppercase text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-sm" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+          </a>
+        </nav>
+
+        <!-- Center: Artist / Gallery Logo -->
+        <a href="../homepage/GalleryHomepage.html" class="font-headline text-headline-sm uppercase tracking-normal md:tracking-widest text-on-surface md:justify-self-center whitespace-nowrap">
+          <span data-design-text-token="headline-sm">Atelier Minh Khuê</span>
+        </a>
+
+        <!-- Right: 2 Menu Items + Language Switcher & Mobile Menu Toggle -->
+        <div class="flex items-center justify-end md:justify-between gap-gutter-lg">
+          <nav aria-label="Right Navigation" class="hidden md:flex items-center gap-gutter-xl">
+            <a href="../about/AboutArtist.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+            </a>
+            <a href="../contact/ContactAtelier.html" class="nav-atelier-link font-label text-label-sm uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+            </a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Language switcher">
+            <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">VI</span>
+            </button>
+            <span class="text-on-surface-variant" aria-hidden="true">|</span>
+            <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 text-on-surface border border-outline-variant bg-surface/80 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="burger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+
+            <!-- Editorial Mobile Salon Drawer -->
+      <div id="mobile-menu" class="mobile-drawer fixed inset-x-0 top-16 bottom-0 z-30 md:hidden gallery-canvas-bg border-t border-accent overflow-y-auto px-gutter-lg py-gutter-xl flex flex-col justify-between">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Mục lục phòng tranh" data-en="Gallery Index">Mục lục phòng tranh</span>
+            <span class="font-display italic text-body-md text-on-surface-variant">Milan · Hà Nội</span>
+          </div>
+          <nav aria-label="Mobile Navigation" class="flex flex-col">
+          <a href="../exhibitions/ExhibitionEvents.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">01</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Triển lãm" data-en="Salon">Triển lãm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sự kiện &amp; Triển lãm" data-en="Exhibitions &amp; Events">Sự kiện &amp; Triển lãm</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="#top" aria-current="page" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-primary">02</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Tác phẩm" data-en="Works">Tác phẩm</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Danh mục &amp; Ấn bản" data-en="Selected Catalog">Danh mục &amp; Ấn bản</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="inline-block w-1.5 h-1.5 bg-primary rotate-45" aria-hidden="true"></span>
+            </span>
+          </a>
+          <a href="../about/AboutArtist.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">03</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Về họa sĩ" data-en="About">Về họa sĩ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Tiểu sử &amp; Xưởng vẽ" data-en="Biography &amp; Studio">Tiểu sử &amp; Xưởng vẽ</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          <a href="../contact/ContactAtelier.html" class="mobile-nav-link mobile-nav-item group flex items-center justify-between py-4 border-b border-outline-variant hover:border-accent">
+            <div class="flex items-baseline gap-gutter-md">
+              <span class="font-display italic text-headline-sm text-on-surface-variant">04</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-wider text-on-surface" data-i18n data-vi="Liên hệ" data-en="Contact">Liên hệ</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Thưởng lãm riêng tư" data-en="Private Viewings">Thưởng lãm riêng tư</span>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+          </nav>
+        </div>
+        <div class="pt-gutter-xl border-t border-outline-variant flex flex-col gap-gutter-xs text-center">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Atelier Minh Khuê</span>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">contact@atelierminhkhue.com</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 2. Centered Editorial Page Header & Category Filter -->
+      <section class="pt-gutter-xl md:pt-section pb-gutter-xl px-gutter-lg md:px-page-margin max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <header class="flex flex-col items-center text-center gap-gutter-md max-w-2xl mx-auto">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance title-painterly-accent title-painterly-accent-center" data-i18n data-vi="Danh mục Tác phẩm" data-en="Selected Works &amp; Catalog">Danh mục Tác phẩm</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty" data-i18n data-vi="Tuyển tập các tác phẩm sơn dầu trên vải lanh, ký họa nghiên cứu và ấn bản giới hạn giai đoạn 2018–2025. Chọn từng tác phẩm để xem chi tiết khung tranh và quyền sở hữu." data-en="A curated catalog of oil paintings on linen, observational studies, and limited editions from 2018–2025. Select any work to inspect framing details and ownership rights.">Tuyển tập các tác phẩm sơn dầu trên vải lanh, ký họa nghiên cứu và ấn bản giới hạn giai đoạn 2018–2025. Chọn từng tác phẩm để xem chi tiết khung tranh và quyền sở hữu.</p>
+        </header>
+
+        <!-- Category Filter Bar -->
+        <div class="border-y border-outline-variant py-gutter-md flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm w-full" role="tablist" aria-label="Artwork Categories">
+            <button type="button" role="tab" aria-selected="true" data-cat-filter="all" class="cat-tab is-active w-full inline-flex items-center justify-center text-center font-label text-label-sm uppercase px-gutter-md py-3 border border-accent cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Tất cả tác phẩm (21)" data-en="All Works (21)">Tất cả tác phẩm (21)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat-filter="oil" class="cat-tab w-full inline-flex items-center justify-center text-center font-label text-label-sm uppercase px-gutter-md py-3 border border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Sơn dầu vải lanh (9)" data-en="Oil on Linen (9)">Sơn dầu vải lanh (9)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat-filter="study" class="cat-tab w-full inline-flex items-center justify-center text-center font-label text-label-sm uppercase px-gutter-md py-3 border border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Ký họa &amp; Nghiên cứu (6)" data-en="Studies &amp; Sketches (6)">Ký họa &amp; Nghiên cứu (6)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-cat-filter="edition" class="cat-tab w-full inline-flex items-center justify-center text-center font-label text-label-sm uppercase px-gutter-md py-3 border border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Ấn bản &amp; Lưu trữ (6)" data-en="Editions &amp; Archive (6)">Ấn bản &amp; Lưu trữ (6)</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Works Grid by Category -->
+      <section class="pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto">
+        <div id="works-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+          <!-- 1. Oil: Ánh Sáng Tĩnh Lặng -->
+          <article data-category="oil" data-open-artwork="w-01" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrArP1SkVMKu3BbF4uN-l-ts6JhFH8RJtBRGxtTliceYFigmnJJHgofq-MBYob-1bTObNEMzaTKi4HbBknEdiLVj2xEfjMsDtk6FMiz2DX988bSRiylrVradOFj54HgYA_eg6dDrTDUBEqtajhd3qbOr4eXFqMq62GPVRF4vD-VDwdmmdx-hqQq_xyOeLy7otnX0eiR9eIZIeovqsK-Yx41f-HrizUClN9zhrr3RcGa245EjRMEC-sj8" alt="Nắng Sớm Phố Cổ" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2025" data-en="Oil on Linen · 2025">Sơn dầu · 2025</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-25-01</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Nắng Sớm Phố Cổ" data-en="Morning Light on Old Street">Nắng Sớm Phố Cổ</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu và bột khoáng trên vải lanh · 160 × 200 cm" data-en="Oil and mineral pigment on linen · 160 × 200 cm">Sơn dầu và bột khoáng trên vải lanh · 160 × 200 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 2. Oil: Sân Trong Brera Sau Mưa -->
+          <article data-category="oil" data-open-artwork="w-02" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEoZyC0sMwQ99K9CD3RkkhUaNTLD6RvTr9yIhEan_-2LqO9a3fl0zT8wPb1MTtwydMDtj6Qx9x7MfU99N4MIuby5nFIpsFQBLgSWwMK8itel5xE4f8PD1Q60Rt-MfP8PbFMeHnrkqXZcZFuRekrUz21WQ11YS2GgqyTkecLPrjkNO6gxmykwtVUzz5lUzLHOVbNYJXny2Y9ZE-1TMl9VneAiecvfyvcCgwPwX3v99gJWy9LE9MREZydY9rLrAQ" alt="Sân Trong Brera Sau Mưa" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2025" data-en="Oil on Linen · 2025">Sơn dầu · 2025</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-25-02</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Sân Trong Brera Sau Mưa" data-en="Brera Courtyard After Rain">Sân Trong Brera Sau Mưa</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên vải lanh · 95 × 95 cm" data-en="Oil on linen · 95 × 95 cm">Sơn dầu trên vải lanh · 95 × 95 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 3. Oil: Chiều Muộn Quán Cà Phê Navigli -->
+          <article data-category="oil" data-open-artwork="w-03" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmUbPEqtgPvHr12MY4qs9cjbk_q2ZwBgV9snwU7LxzjBXb-JvsNPRTIUxGL4Ia77oAql5gy0NlJpqJITGY1ftqPjrcdM6Eom5l4A2ZtuUIKT9ubEjIBJrhk6qjqMJ2MkPprgvO4oVtywcH-KaLIjTD3jrieS3_6qFFdOArAwYPNIVeB3mgjWFbHM6dDGhOl5_1NotS7vDA5JyczLoIQPmelbDokXV2GqOjvajaq3op-70C-sMfB1EIlAU953e5NIIU" alt="Chiều Muộn Quán Cà Phê Navigli" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2025" data-en="Oil on Linen · 2025">Sơn dầu · 2025</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-25-03</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Chiều Muộn Quán Cà Phê Navigli" data-en="Late Afternoon at Navigli Café">Chiều Muộn Quán Cà Phê Navigli</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên toan khổ lớn · 180 × 115 cm" data-en="Oil on large-format canvas · 180 × 115 cm">Sơn dầu trên toan khổ lớn · 180 × 115 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 4. Oil: Mùa Vàng Mù Cang Chải -->
+          <article data-category="oil" data-open-artwork="w-04" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmlR8xSgvcPRkyK-pjJwey022LDbuvFIuLYYhUMS7wMR5yUDluCsVSzDomGduwD7uao-m5U_hkdRdiyVJ4uvtL6uxgemcOh_aUvRtN5TKkmkEeRvp_FerF5ti18UuUtYVESQG_qIf6nrVmOFbaNH_XDSqkKs8JkJFK6EUDnsdIN0vWjFn9ujeryE4T-4L-pJHfBL5AwHMPu3IM0-n_ZUbKfaWUkewzEaSKpFu4jaMjK6TR3HwWxrMewEnNsApomg" alt="Mùa Vàng Mù Cang Chải" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2024" data-en="Oil on Linen · 2024">Sơn dầu · 2024</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-24-04</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Mùa Vàng Mù Cang Chải" data-en="Golden Terraces of Mù Cang Chải">Mùa Vàng Mù Cang Chải</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu và bay vẽ trên toan · 100 × 135 cm" data-en="Palette-knife oil on canvas · 100 × 135 cm">Sơn dầu và bay vẽ trên toan · 100 × 135 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 5. Oil: Bên Cửa Sổ Chiều -->
+          <article data-category="oil" data-open-artwork="w-05" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJpj0rzMPWo8Do8MP23zM0cpVW2OjBlE2vLuf0fAn0PKO53sxvkXxQUB6dhquV-OW-yI4Lasle5F4JG4l2PNZfmilxVp3Lk6VCsj_gBNnR9-GOdBq3nxLvsgNnR4Il0ctDf4OvoeYsarBiOmEWvUA0IOhRQJROiptncSGDBdYmVy33l-TzPMAF0i899RHOiO3itO_ZO9NkXur7VEegIl6J0Py1f3TGuBjT41CjfLM8khSZ-OetMWGp7Z5X0Fz9jw" alt="Bên Cửa Sổ Chiều" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2024" data-en="Oil on Linen · 2024">Sơn dầu · 2024</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-24-05</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Bên Cửa Sổ Chiều" data-en="Seated by the Window">Bên Cửa Sổ Chiều</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên vải lanh · 80 × 105 cm" data-en="Oil on raw linen · 80 × 105 cm">Sơn dầu trên vải lanh · 80 × 105 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Đã có nhà sưu tập" data-en="Private Collection">Đã có nhà sưu tập</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 6. Oil: Gánh Hàng Hoa Hà Nội -->
+          <article data-category="oil" data-open-artwork="w-06" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrChGye0_lpSerfd0sWvnUvbjYxNIQa-2FVPuobrCAptmvAYhHWkU2UhsmauuPvlFv9WaM3wnIan8Ost-jqyjLqcq3OTmG6Lji_NwRIf74olEKFChkk7MSWeyxYHaWR6u3kxvZM0c14E7PXxPQS_B_k61FgjA2qBH3AEvZHbUTzen5P20GILUrDTTL8vPYrmJxq8N_TF1FAVGj2ljW5tkUykhbeZGWiluvhoRfqVP60dL3pqDHzGSVn9MqWqDg" alt="Gánh Hàng Hoa Hà Nội" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2025" data-en="Oil on Linen · 2025">Sơn dầu · 2025</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-25-06</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Gánh Hàng Hoa Hà Nội" data-en="Hanoi Flower Vendor">Gánh Hàng Hoa Hà Nội</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên toan · 70 × 95 cm" data-en="Oil on canvas · 70 × 95 cm">Sơn dầu trên toan · 70 × 95 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 7. Study: Nghiên Cứu Đường Chân Trời -->
+          <article data-category="study" data-open-artwork="w-07" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwvnz-CR8KLZY0ymYOnQNNjazgF4DKF14VFAMDxpy2xTqLEtEuTsrppvj7eTWfTHjuvE_h6pWeQZcTnUyC-6vUnte2V5F1suFTdlQcZoI4_tWfn51nNfE5mLalNGeZf7OgzZ1wqAo9FaVOtHJuOpNFqKtVZfTw2shuNArdIeK5pqenaaviQEx4oxOPQKAqVJQZ8BPbWv1rUxOBjOl-tSfxzYaWAubf-8ur8Hhjdm3gDRuzuCB6mIcerUztEvo" alt="Nghiên Cứu Đường Chân Trời" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2023" data-en="Study · 2023">Ký họa · 2023</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-23-07</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Nghiên Cứu Đường Chân Trời" data-en="Horizon Light Study">Nghiên Cứu Đường Chân Trời</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Than chì và màu nước trên giấy cotton · 42 × 58 cm" data-en="Graphite &amp; wash on cotton rag · 42 × 58 cm">Than chì và màu nước trên giấy cotton · 42 × 58 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 8. Study: Bóng Đổ Khu Brera -->
+          <article data-category="study" data-open-artwork="w-08" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtI8Ej_49xb2vX2JZKx4YyQiAA1eXz8OHyFY07wR9NmPXq2DQpRUoE1feHztF3gwA0XWdQ2LFQJPVxm3xGJYEH9HtsHbd_IlbpK4i9bvtPJNCXtMV0wut0bBMYcRbG7bkeHbRR7iO1ZbLddF0vkvoWS2AgDcaYPfVjnKy_AhQ7RJiD7rV31ADjOdUo6rMT-EtN09v5gtbjKxKmSAXROMz4gNRYE5PpI-uuF5DEibHJRK-Mz3OdZBdvuvXpGg" alt="Bóng Đổ Khu Brera" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2024" data-en="Study · 2024">Ký họa · 2024</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-24-08</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Bóng Đổ Khu Brera" data-en="Brera Architectural Shadow">Bóng Đổ Khu Brera</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Bút sắt và mực nâu trên giấy Fabriano · 38 × 50 cm" data-en="Ink &amp; sepia wash on Fabriano paper · 38 × 50 cm">Bút sắt và mực nâu trên giấy Fabriano · 38 × 50 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 9. Study: Sương Sớm Sông Hồng -->
+          <article data-category="study" data-open-artwork="w-09" tabindex="0" role="button" class="artwork-card group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIrJmOWG9QoCT1kjPE34eUYZxTqJbr8efxqvcHZlyCYwqS0o4b3phNZcZV0BoQyK3LuzbGbChJNmZUvuD9pUVVjeArVDh5l5d4ub96Eep5MojUQs5-zjvXnRBDJKwJDPrUnJUFQrRp_mMoEz1xN2ek37ui56fVo9KO2Qp277QrTejho3FC2ko-y3ngGcgtePVzba0L4LSYB6So9cucZ6PF7SfNQp4KWfLP_zA62n30iworWdWVWtlqAHE" alt="Sương Sớm Sông Hồng" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2023" data-en="Study · 2023">Ký họa · 2023</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-23-09</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Sương Sớm Sông Hồng" data-en="Morning Mist on the Red River">Sương Sớm Sông Hồng</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu mỏng trên giấy lanh · 45 × 60 cm" data-en="Thinned oil on linen paper · 45 × 60 cm">Sơn dầu mỏng trên giấy lanh · 45 × 60 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Đã có nhà sưu tập" data-en="Private Collection">Đã có nhà sưu tập</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 10. Edition: Tĩnh Vật Gốm & Vải Thô -->
+          <article data-category="edition" data-open-artwork="w-10" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7LVUmx75sl_TYP14Y80ymx2_I_LKPnWGe4NkQQpWv1-Ctjav47_jovNjGa_L3_YeC5l2tlaRSnoYA4Z6hHTxFie-3DTC0_oLYqboPNXU5FY67_HQIf8HTAVXbTZuSHd_VDvcyTVm71_4OzYiNJRMUEjfFiX5AfbNFy6jrpmtq6Et5eiB_CizmJwJe8dCByH27VEjN_VaT1VAlriIPleOOIQHCNoWgjiEwnV4iPhp2QjqrIPHd2CfAZTU" alt="Tĩnh Vật Gốm &amp; Vải Thô" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ấn bản · 2024" data-en="Edition · 2024">Ấn bản · 2024</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-ED-10</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Tĩnh Vật Gốm &amp; Vải Thô" data-en="Stoneware &amp; Raw Linen Still Life">Tĩnh Vật Gốm &amp; Vải Thô</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="In nghệ thuật Giclée trên giấy Hahnemühle · 60 × 75 cm" data-en="Archival Giclée on Hahnemühle rag · 60 × 75 cm">In nghệ thuật Giclée trên giấy Hahnemühle · 60 × 75 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Ấn bản giới hạn (12/25)" data-en="Limited Edition (12/25)">Ấn bản giới hạn (12/25)</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 11. Edition: Hoàng Hôn Vùng Lombardy -->
+          <article data-category="edition" data-open-artwork="w-11" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAy5trWD6-6mBxvG-W-9ZmG3JTH0-0BiXC9x_PnHL54IIBTa8cJNBHIa85INxRFTJGndEmF7muo65-ex1xUI9_n6R6pjXMj3SBQJMrfKCJP71E0sZUoT6B06v0BTnHqDaomST1fQ87vPzIuxX7NPhCRc_okW4otlZg9R3yEX337fw4o94x5GZTquxD2Tyhz6wW6zZHYdKHhg3IWyv4wOA2Zqd1Iy4Y-AeldK23O_Z3aoK9Ahvd6Te1s5OIGBOY" alt="Hoàng Hôn Vùng Lombardy" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ấn bản · 2024" data-en="Edition · 2024">Ấn bản · 2024</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-ED-11</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Hoàng Hôn Vùng Lombardy" data-en="Lombardy Cypress &amp; Poppies">Hoàng Hôn Vùng Lombardy</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Ấn bản lưu trữ có chữ ký tay · 70 × 52 cm" data-en="Hand-signed archival edition · 70 × 52 cm">Ấn bản lưu trữ có chữ ký tay · 70 × 52 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Ấn bản giới hạn (08/20)" data-en="Limited Edition (08/20)">Ấn bản giới hạn (08/20)</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 12. Edition: Đất Nung & Sắc Hoàng Thổ -->
+          <article data-category="edition" data-open-artwork="w-12" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrASeeWY1pSK-5iyGriYUkFGRUd4j0-7xtv85B0r0xdd-mCLW7sOYjCIb9YZKZRePKK_UdPgoYtV1rcZTph7jnV1E9R4mz_rajRGHcQ1jXD8yX_wLMZl4bLvC_Oz8_ofB0tdtdoZVB3J9BwZAljTV0vpI-wLiQEjq-9pmTvZRHt0qADlc7ZmKNDl75X9LIvtEqCNJ5Wtv74ssrtdbRljTq-srWd4UwriPKMKN2ETRzusF-y3cJruiPT_wFhjOjtqXtjWCQ" alt="Mái Ngói Hoàng Hôn Lombardy" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lưu trữ · 2022" data-en="Archive · 2022">Lưu trữ · 2022</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-AR-12</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Mái Ngói Hoàng Hôn Lombardy" data-en="Lombardy Terracotta Rooftops">Mái Ngói Hoàng Hôn Lombardy</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Ấn bản sưu tập bảo tàng · 50 × 65 cm" data-en="Museum archival print · 50 × 65 cm">Ấn bản sưu tập bảo tàng · 50 × 65 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lưu trữ phòng tranh" data-en="Gallery Archive">Lưu trữ phòng tranh</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 13. Oil (2021 · Award): Chợ Nổi Sáng Sớm -->
+          <article data-category="oil" data-open-artwork="w-13" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkofN5K-d898CVEjaaUiMQ_W1fjvYhY-0Vji-vR1BHRUJiVRM_J_XfGXwBESSHVpMG_16YfrFDQ33NuzFacXZmD5kbMwHCkGv8R2sGV0qMRv2aDLi3skBFwxLNEBf9qH8i1w02XtjGFB60oRCBGx_MwhcKCiFxdo4VbZumunkrbF03l6AZS8nEUt3UcLmChfS_meGjljryMDZooTR3BhinYag9vn-WCvBH8pqwXzcx5vx7FH3rxeH-gkn74Hx-1m0" alt="Chợ Nổi Sáng Sớm" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2021" data-en="Oil on Linen · 2021">Sơn dầu · 2021</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-21-13</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Chợ Nổi Sáng Sớm" data-en="Dawn River Market">Chợ Nổi Sáng Sớm</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên vải lanh · 140 × 180 cm" data-en="Oil on linen · 140 × 180 cm">Sơn dầu trên vải lanh · 140 × 180 cm</p>
+              <div class="inline-flex items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5">
+                <span class="material-symbols-outlined text-[15px] text-on-surface" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm" data-i18n data-vi="Giải Xuất sắc Triển lãm Mùa Thu Hà Nội 2021" data-en="Excellence Prize · Hanoi Autumn Salon 2021">Giải Xuất sắc Triển lãm Mùa Thu Hà Nội 2021</span>
+              </div>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Đã có nhà sưu tập" data-en="Private Collection">Đã có nhà sưu tập</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 14. Oil (2019 · Award): Hoàng Hôn Kênh Navigli -->
+          <article data-category="oil" data-open-artwork="w-14" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSRvL9bZaFh_qNfe1o6N1PFFhxdY47wU63MGF7ZBWCSxnRXhJohcCRHVsU_hig0s0JUrAJiDweDq7xanb8-BDAGNczkyuukSuClZkXT0DbpLAVtkNICq_0hrArd_5eT2ZiFFO7yMfR0igIZjU7vOwPumlVQTZC7d7gKQYLPZ4EjbqvMDaLScbJegL9hp2UxD0CyJCKRVGoqXaklQyN8TkqBH7d4Q10Z079pCx9dJcLWfbHcl3-h1FEFpoaEjlgEWHp" alt="Hoàng Hôn Kênh Navigli" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2019" data-en="Oil on Linen · 2019">Sơn dầu · 2019</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-19-14</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Hoàng Hôn Kênh Navigli" data-en="Milan Evening Along Navigli">Hoàng Hôn Kênh Navigli</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên vải lanh · 130 × 165 cm" data-en="Oil on linen · 130 × 165 cm">Sơn dầu trên vải lanh · 130 × 165 cm</p>
+              <div class="inline-flex items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5">
+                <span class="material-symbols-outlined text-[15px] text-on-surface" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm" data-i18n data-vi="Giải Nhì Salon de Mai Paris 2019" data-en="2nd Prize · Salon de Mai Paris 2019">Giải Nhì Salon de Mai Paris 2019</span>
+              </div>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Đã có nhà sưu tập" data-en="Private Collection">Đã có nhà sưu tập</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 15. Oil (2020): Thuyền Đánh Cá Sớm -->
+          <article data-category="oil" data-open-artwork="w-15" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGsPqFJZzBFLzUV_GsdH27Uu1IRCjQfBAvA6TJrMLO_yflGiFWy0OPNDcWh2eH0GzNFE36lqeE6O1H_E2hFHBABtaGHzM5njUYRsbPkkGAY8ETHoykaE3VQhoDSzRMN16TscvzHbV9GXm_pieXJloM9Mz-dY8GtgBNvyHSJCUs0lxsGNVLMTJgX0shXWZAWnjsE3-PKwklOm7IT5Y7HcWhuEcDKOhFi2sT4yYpLKsIqFdagQczx9H2Zls0-GL4cmQ" alt="Thuyền Đánh Cá Sớm" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Sơn dầu · 2020" data-en="Oil on Linen · 2020">Sơn dầu · 2020</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-20-15</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Thuyền Đánh Cá Sớm" data-en="Early Morning Fishermen">Thuyền Đánh Cá Sớm</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Sơn dầu trên toan · 90 × 120 cm" data-en="Oil on canvas · 90 × 120 cm">Sơn dầu trên toan · 90 × 120 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 16. Study (2020 · Award): Ký Họa Hồ Gươm & Cây Đa -->
+          <article data-category="study" data-open-artwork="w-16" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB44MMAM3OvrXLz-apFpE5WKpwDh9NeiTdM-xFcQGgMLKwAQMqwmURAVU297mdBrPGXqj_9xaH-p9006PPoU0IFbvALdRK363FaFlIAU66FiowV3Tda_rs7c12iFzqBZxeMZSmKnSa3Gs3_uGszVFlboOPkcMabjZa6dKLaACzE9soKjQzRKnTnAr-U4_Hh1l1VudESXpOb1cb-wkEkKxWiO1T2c2ujaitb8xIVLt79AiLcqacPcPdI433XNFl6xjMr" alt="Ký Họa Hồ Gươm &amp; Cây Đa" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2020" data-en="Study · 2020">Ký họa · 2020</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-20-16</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Ký Họa Hồ Gươm &amp; Cây Đa" data-en="Hanoi Banyan &amp; Lake Study">Ký Họa Hồ Gươm &amp; Cây Đa</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Than chì và chì sáp trên giấy Arches · 35 × 48 cm" data-en="Graphite &amp; charcoal on Arches paper · 35 × 48 cm">Than chì và chì sáp trên giấy Arches · 35 × 48 cm</p>
+              <div class="inline-flex items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5">
+                <span class="material-symbols-outlined text-[15px] text-on-surface" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm" data-i18n data-vi="Giải Nghệ thuật Trẻ Milan 2020" data-en="Milan Young Talent Award 2020">Giải Nghệ thuật Trẻ Milan 2020</span>
+              </div>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 17. Study (2019): Khúc Tĩnh Hoàng Thổ -->
+          <article data-category="study" data-open-artwork="w-17" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6--u1nLSAt-rul3_dQB_wDpBlH-zfcRfSlgwI6p07HixLMwKWtoMopr6xGNNSPModPn71w1aYf5fxTLbPFoDwD314tL58hiAK225zR3PFHASSKCZux6luAETgW7Pj3ZeKtf0cfEeHIweu8NDXf-yBF6YiaMBrgfOChj4bLKIDLvsdImD7Bw0t9Ka_tHsayiEnS6s25h0KvJ9dCEhO2MMru9qQ7hMpE5jYMDgEy17BgTwjpckMYfrUcVrQjs8" alt="Khúc Tĩnh Hoàng Thổ" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2019" data-en="Study · 2019">Ký họa · 2019</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-19-17</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Khúc Tĩnh Hoàng Thổ" data-en="Ochre Silence Study">Khúc Tĩnh Hoàng Thổ</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Bột khoáng và keo da trên giấy lanh · 40 × 52 cm" data-en="Mineral pigment &amp; tempera on linen · 40 × 52 cm">Bột khoáng và keo da trên giấy lanh · 40 × 52 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Tác phẩm gốc có sẵn" data-en="Original Available">Tác phẩm gốc có sẵn</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 18. Study (2018): Ký Họa Núi Đá Ninh Bình -->
+          <article data-category="study" data-open-artwork="w-18" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCA9aYQiu8BkSOD4EZ5x_aOaNQI6zV4PnXfAagH0Cr6sAuK4I-gQAxk3J36mlCzGklGvR0t40QovnBVYSwhbP_CKIke6VEaEfDog_YrBts4tVyTWNhhTZVbbaogby_8C_XQPvVd4irN-4OyBaFci2QekB5ZBiZuh4DvUPdsXq2RQPyZQsbmrDKTKCmmWRpi0TNDWWm0iPFQNgEwfWTK-kOB64TJpLmJ9B_TCBXb63gzqHC0ZX1RDcb_nbgxgA" alt="Ký Họa Núi Đá Ninh Bình" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ký họa · 2018" data-en="Study · 2018">Ký họa · 2018</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-18-18</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Ký Họa Núi Đá Ninh Bình" data-en="Ninh Bình Limestone Study">Ký Họa Núi Đá Ninh Bình</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Mực nho và màu nâu trên giấy dó · 32 × 44 cm" data-en="Sumi ink &amp; sepia wash on Dó paper · 32 × 44 cm">Mực nho và màu nâu trên giấy dó · 32 × 44 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lưu trữ phòng tranh" data-en="Gallery Archive">Lưu trữ phòng tranh</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 19. Edition (2018 · Award): Dạ Khúc Xanh Chàm -->
+          <article data-category="edition" data-open-artwork="w-19" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBp5qGm_xat8PrLLTdHF3ttqBAlE0-C-jFm8XRWVIQWTo4-dbT18gasyZyRQuNCwmvTwm_Ju4Ecch3YdEvNIWd5Ft_kcw3NP3-1ReYA1A2vPMshHQZih_5NGFvtrC-Z1sa548pyYS8ja5IXUeTqPGjqEjKVIq9pJM2y5DVcdxr2pWFPxGuriGmI_BLy7N1VlWrHb0VgQTaA_DDS7dhSfFiOsbpjP27pkgjfjboCVZ4HuX0haAdi0XZxhE8fY9Ct0A" alt="Dạ Khúc Xanh Chàm" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ấn bản · 2018" data-en="Edition · 2018">Ấn bản · 2018</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-ED-19</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Dạ Khúc Xanh Chàm" data-en="Indigo Nocturne Edition">Dạ Khúc Xanh Chàm</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="In khắc đá thạch bản trên giấy Somerset · 55 × 70 cm" data-en="Lithograph on Somerset rag · 55 × 70 cm">In khắc đá thạch bản trên giấy Somerset · 55 × 70 cm</p>
+              <div class="inline-flex items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5">
+                <span class="material-symbols-outlined text-[15px] text-on-surface" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm" data-i18n data-vi="Giải Lưu trú Bảo tàng Brera 2018" data-en="Brera Residency Distinction 2018">Giải Lưu trú Bảo tàng Brera 2018</span>
+              </div>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Ấn bản giới hạn (04/15)" data-en="Limited Edition (04/15)">Ấn bản giới hạn (04/15)</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 20. Edition (2020): Chân Dung Áo Dài Ngà -->
+          <article data-category="edition" data-open-artwork="w-20" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi32GW0W3ozzQliFzz55KKIRttpIiYDC-UOeRlwKQK6rY2xeLV6GWtazDjq36-TAyQrgtbs_ycBvv237Mg7mbR7tLuLZNWkY_p39xVFKihJmi8hap7ytnPzK6IBG1oSicDn7d09y9M2HZk1q8pvnVE06I6dTlGVktwWYBoQbgidKHuwCfUFng5PSbvNBezP6q6m8skcg3kRoXAubt1HioaH_UCEdfSesuGOE81iR1W_72F61VJi5OyLHo" alt="Chân Dung Áo Dài Ngà" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Ấn bản · 2020" data-en="Edition · 2020">Ấn bản · 2020</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-ED-20</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Chân Dung Áo Dài Ngà" data-en="Portrait in Ivory Silk">Chân Dung Áo Dài Ngà</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="In pigment lưu trữ từ nguyên tác chân dung · 50 × 65 cm" data-en="Archival pigment edition from oil portrait · 50 × 65 cm">In pigment lưu trữ từ nguyên tác chân dung · 50 × 65 cm</p>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface" data-i18n data-vi="Ấn bản giới hạn (09/20)" data-en="Limited Edition (09/20)">Ấn bản giới hạn (09/20)</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+          <!-- 21. Edition (2021 · Award): Ký Ức Phố Cổ Hà Nội -->
+          <article data-category="edition" data-open-artwork="w-21" tabindex="0" role="button" class="artwork-card hidden group flex flex-col justify-between border border-outline-variant bg-surface p-gutter-md hover:border-accent transition-colors duration-state-change ease-state-change cursor-pointer h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="border border-accent p-gutter-xs bg-surface">
+                <div class="overflow-hidden aspect-[4/3] bg-surface-container-low">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWrcQnT9BJE3N5Qg4TEkt4Y3TdqiopXoYkgJykWgSKeozl5Jvk6zETTgmb5kw9bLOJJ2hFbtSGItREiILohtnTG5ESQj73J0QSuW5pXvXdlGMSjlUUPGHmCs0A0HMMHRJTeVr17surTPKpmG6dmtz6GIdn3CjmrgqV-ZF9Uc0G1EMU5HJvH7n0YovHlkMuSdDBcjfaEYAG-Db2L8HF846w6DFaxoA5nPLrJzUI6QxsHw" alt="Ký Ức Phố Cổ Hà Nội" class="artwork-card-img w-full h-full object-cover block">
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lưu trữ · 2021" data-en="Archive · 2021">Lưu trữ · 2021</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-AR-21</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface" data-i18n data-vi="Ký Ức Phố Cổ Hà Nội" data-en="Hanoi Old Quarter Folio">Ký Ức Phố Cổ Hà Nội</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="Bộ ấn bản chuyên khảo · 48 × 62 cm" data-en="Monograph archival folio · 48 × 62 cm">Bộ ấn bản chuyên khảo · 48 × 62 cm</p>
+              <div class="inline-flex items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5">
+                <span class="material-symbols-outlined text-[15px] text-on-surface" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm" data-i18n data-vi="Giải Ấn phẩm Mỹ thuật Đông Dương 2021" data-en="Indochina Fine Arts Folio Prize 2021">Giải Ấn phẩm Mỹ thuật Đông Dương 2021</span>
+              </div>
+            </div>
+            <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Lưu trữ phòng tranh" data-en="Gallery Archive">Lưu trữ phòng tranh</span>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-on-surface transition-colors" aria-hidden="true">open_in_full</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Pagination Bar -->
+        <nav id="pagination-bar" aria-label="Catalog Pagination" class="mt-gutter-xl pt-gutter-lg border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p id="pagination-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Hiển thị 1–9 trong 21 tác phẩm</p>
+          <div id="pagination-controls" class="flex items-center gap-gutter-sm">
+            <button type="button" id="page-prev-btn" class="cat-tab inline-flex items-center gap-1.5 font-label text-label-sm uppercase px-gutter-md py-2.5 border border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface disabled:bg-surface-container-low disabled:pointer-events-none cursor-pointer">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-sm" data-i18n data-vi="Trước" data-en="Prev">Trước</span>
+            </button>
+            <div id="page-numbers" class="flex items-center gap-gutter-xs"></div>
+            <button type="button" id="page-next-btn" class="cat-tab inline-flex items-center gap-1.5 font-label text-label-sm uppercase px-gutter-md py-2.5 border border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface disabled:bg-surface-container-low disabled:pointer-events-none cursor-pointer">
+              <span data-design-text-token="label-sm" data-i18n data-vi="Tiếp" data-en="Next">Tiếp</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </nav>
+      </section>
+
+    </main>
+
+    <!-- 4. Minimalist Footer with Thin Bronze Top Rule -->
+    <footer class="border-t border-accent bg-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-center text-center md:text-left">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant" data-i18n data-vi="© 2026 Trần Minh Khuê. Bảo lưu mọi quyền." data-en="© 2026 Trần Minh Khuê. All rights reserved.">© 2026 Trần Minh Khuê. Bảo lưu mọi quyền.</p>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="https://instagram.com/atelierminhkhue" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">Instagram · @atelierminhkhue</span>
+          </a>
+          <a href="mailto:contact@atelierminhkhue.com" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="body-sm">contact@atelierminhkhue.com</span>
+          </a>
+        </div>
+
+        <div class="flex items-center justify-center md:justify-end gap-gutter-sm font-label text-label-sm uppercase" role="group" aria-label="Footer language switcher">
+          <button type="button" data-lang-btn="vi" class="text-on-surface border-b border-accent pb-0.5 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">VI</span>
+          </button>
+          <span class="text-on-surface-variant" aria-hidden="true">|</span>
+          <button type="button" data-lang-btn="en" class="text-on-surface-variant border-b border-transparent pb-0.5 hover:text-on-surface transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-sm">EN</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Large Framed Artwork Detail Modal (FLIP Origin-Aware Expand from Clicked Card) -->
+  <div id="artwork-modal" class="hidden fixed inset-0 z-50 bg-on-surface/45 flex items-center justify-center p-gutter-md md:p-gutter-xl gallery-modal-backdrop overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="artwork-modal-card" class="bg-surface border border-accent max-w-4xl w-full p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg relative gallery-modal-card my-auto">
+      <button id="close-artwork-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close artwork details" class="btn-atelier-icon absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 text-on-surface bg-surface/90 border border-outline-variant hover:border-accent cursor-pointer z-20">
+        <span class="material-symbols-outlined text-on-surface">close</span>
+      </button>
+
+      <!-- Top: Decorative Museum-Framed Artwork -->
+      <div class="modal-museum-frame border border-accent p-gutter-sm md:p-gutter-md bg-surface">
+        <div class="border border-outline-variant p-gutter-sm md:p-gutter-md bg-surface-container-low">
+          <div class="overflow-hidden aspect-[16/10] bg-surface-container">
+            <img id="modal-image" src="https://lh3.googleusercontent.com/aida/ALJJyrArP1SkVMKu3BbF4uN-l-ts6JhFH8RJtBRGxtTliceYFigmnJJHgofq-MBYob-1bTObNEMzaTKi4HbBknEdiLVj2xEfjMsDtk6FMiz2DX988bSRiylrVradOFj54HgYA_eg6dDrTDUBEqtajhd3qbOr4eXFqMq62GPVRF4vD-VDwdmmdx-hqQq_xyOeLy7otnX0eiR9eIZIeovqsK-Yx41f-HrizUClN9zhrr3RcGa245EjRMEC-sj8" alt class="w-full h-full object-cover block">
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom: Detailed Artwork Info, Provenance & Rights -->
+      <div id="modal-details-col" class="flex flex-col gap-gutter-lg gallery-modal-details">
+        <div class="flex flex-col gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span id="modal-status" class="font-label text-label-sm uppercase text-on-surface-variant">Tác phẩm gốc có sẵn</span>
+            <span id="modal-code" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">AMK-25-01</span>
+          </div>
+          <h3 id="modal-title" class="font-headline italic text-headline-lg-mobile md:text-headline-lg text-on-surface">Nắng Sớm Phố Cổ</h3>
+          <p id="modal-meta" class="font-body text-body-md text-on-surface-variant">2025 · Sơn dầu và bột khoáng trên vải lanh · 160 × 200 cm</p>
+          <div id="modal-award-row" class="hidden items-center gap-1.5 text-on-surface border-l-2 border-accent pl-2.5 py-0.5 mt-1">
+            <span class="material-symbols-outlined text-[16px] text-on-surface" aria-hidden="true">workspace_premium</span>
+            <span id="modal-award" class="font-body text-body-sm"></span>
+          </div>
+          <p id="modal-note" class="font-body text-body-md text-on-surface text-pretty pt-gutter-xs">Tác phẩm thuộc bộ sưu tập cá nhân mùa thu, khắc họa ánh nắng sớm xuyên qua hàng cây phố cổ.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Thông số &amp; Xuất xứ" data-en="Specifications &amp; Provenance">Thông số &amp; Xuất xứ</span>
+            <p id="modal-provenance" class="font-body text-body-sm text-on-surface text-pretty">Sáng tác tại Atelier Hà Nội. Mặt sau có chữ ký tay, năm sáng tác và dấu triện xác thực của xưởng vẽ.</p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs border-l-2 border-accent pl-3">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant" data-i18n data-vi="Quyền sở hữu &amp; Bản quyền" data-en="Ownership &amp; Copyright">Quyền sở hữu &amp; Bản quyền</span>
+            <p id="modal-rights" class="font-body text-body-sm text-on-surface text-pretty">Kèm Chứng nhận Bản gốc (COA). Bản quyền hình ảnh và quyền sao chép thuộc Atelier Minh Khuê; mọi nhu cầu trưng bày hoặc cấp phép liên hệ đại diện ủy quyền.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-md">
+          <a id="modal-inquire-link" href="../contact/ContactAtelier.html" class="btn-atelier-primary inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary border border-primary px-8 py-3.5 rounded-none uppercase font-label text-label-lg hover:border-accent">
+            <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg" data-i18n data-vi="Gửi yêu cầu sở hữu" data-en="Inquire to Acquire">Gửi yêu cầu sở hữu</span>
+          </a>
+          <a href="../contact/ContactAtelier.html" class="btn-atelier-link inline-flex items-center justify-center gap-gutter-sm text-on-surface font-label text-label-lg uppercase hover:text-on-surface-variant">
+            <span class="inline-block w-1.5 h-1.5 bg-accent rotate-45" aria-hidden="true"></span>
+            <span data-design-text-token="label-lg" data-i18n data-vi="Đặt lịch xem tranh" data-en="Book Private Viewing">Đặt lịch xem tranh</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="0c68765f337ffec6===../../images/hero_painting.jpg|||e36f93ead449cfa4===../../images/oil_milan_courtyard.jpg|||4dda35eaf7eb0eb5===../../images/oil_milan_navigli_cafe.jpg|||b4bb369d376abd7c===../../images/oil_vietnam_terraces.jpg|||8384a8fedd127f7d===../../images/oil_figurative_window.jpg|||f26151d89782ef3d===../../images/oil_hanoi_flowers.jpg|||7aef3149abbdb636===../../images/work_horizon_study.jpg|||fc7f73c0d959952c===../../images/work_milan_shadow.jpg|||a9c13b14e672bd1f===../../images/work_mist_river.jpg|||a3d42ec7c7d13057===../../images/work_still_life.jpg|||c1494b388f1071ef===../../images/oil_lombardy_field.jpg|||7dc04f754a59e36f===../../images/work_terracotta_impasto.jpg|||d59f4624523f7fa2===../../images/oil_hero_river_market.jpg|||a3601a76ac6b01a2===../../images/oil_hero_milan_evening.jpg|||29ad5603361442c9===../../images/oil_vietnam_fishermen.jpg|||2b81328c6a5ec84c===../../images/work_graphite_fragment.jpg|||1e66c930b746ced0===../../images/work_ochre_silence.jpg|||082171b6a344c3aa===../../images/work_slate_collage.jpg|||f9a7dbdfb69d198d===../../images/work_nocturne_indigo.jpg|||fad73c030a525411===../../images/work_quiet_bone.jpg|||a92e4eebf918cc2a===../../images/arc18_1.jpg">
+    (function () {
+      var currentLang = 'vi';
+
+      var catalog = {
+        'w-01': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrArP1SkVMKu3BbF4uN-l-ts6JhFH8RJtBRGxtTliceYFigmnJJHgofq-MBYob-1bTObNEMzaTKi4HbBknEdiLVj2xEfjMsDtk6FMiz2DX988bSRiylrVradOFj54HgYA_eg6dDrTDUBEqtajhd3qbOr4eXFqMq62GPVRF4vD-VDwdmmdx-hqQq_xyOeLy7otnX0eiR9eIZIeovqsK-Yx41f-HrizUClN9zhrr3RcGa245EjRMEC-sj8',
+          code: 'AMK-25-01',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Nắng Sớm Phố Cổ',
+            meta: '2025 · Sơn dầu và bột khoáng trên vải lanh · 160 × 200 cm',
+            note: 'Tác phẩm khổ lớn khắc họa khoảnh khắc bình minh chạm khẽ lên mái ngói và tán cây cổ thụ Hà Nội qua nhiều lớp sơn dầu trong mờ.',
+            provenance: 'Sáng tác tại Atelier Hà Nội. Kèm chữ ký tay, năm sáng tác ở mặt sau và hồ sơ bảo quản.',
+            rights: 'Chuyển giao quyền sở hữu vật lý kèm Chứng nhận Bản gốc (COA). Bản quyền hình ảnh, xuất bản và sao chép thuộc về Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Morning Light on Old Street',
+            meta: '2025 · Oil and mineral pigment on linen · 160 × 200 cm',
+            note: 'A large-scale canvas capturing early dawn settling across old Hanoi rooftops and canopy foliage through translucent oil glazes.',
+            provenance: 'Painted at the Hanoi Atelier. Hand-signed and dated verso with studio conservation record.',
+            rights: 'Physical ownership transfers with a signed Certificate of Authenticity. Image reproduction and licensing rights remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-02': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAEoZyC0sMwQ99K9CD3RkkhUaNTLD6RvTr9yIhEan_-2LqO9a3fl0zT8wPb1MTtwydMDtj6Qx9x7MfU99N4MIuby5nFIpsFQBLgSWwMK8itel5xE4f8PD1Q60Rt-MfP8PbFMeHnrkqXZcZFuRekrUz21WQ11YS2GgqyTkecLPrjkNO6gxmykwtVUzz5lUzLHOVbNYJXny2Y9ZE-1TMl9VneAiecvfyvcCgwPwX3v99gJWy9LE9MREZydY9rLrAQ',
+          code: 'AMK-25-02',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Sân Trong Brera Sau Mưa',
+            meta: '2025 · Sơn dầu trên vải lanh · 95 × 95 cm',
+            note: 'Khoảng sân đá cổ tại khu Brera, Milan dưới ánh sáng phương Bắc dịu mát sau cơn mưa, cân bằng giữa sắc xám đá và xanh lam trầm.',
+            provenance: 'Sáng tác tại xưởng Brera, Milan. Hiện trưng bày theo lịch hẹn tại Galleria di Brera Privata.',
+            rights: 'Kèm Chứng nhận Bản gốc (COA). Quyền mượn tranh triển lãm bảo tàng và cấp phép hình ảnh do đại diện ủy quyền Elena Conti điều phối.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Brera Courtyard After Rain',
+            meta: '2025 · Oil on linen · 95 × 95 cm',
+            note: 'A quiet Milanese stone courtyard in cool post-rain northern light with slate-blue and muted teal reflections.',
+            provenance: 'Created at the Brera studio, Milan. Available for private viewing at Galleria di Brera Privata.',
+            rights: 'Includes signed Certificate of Authenticity. Exhibition loan and image licensing inquiries are managed by representative Elena Conti.'
+          }
+        },
+        'w-03': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDmUbPEqtgPvHr12MY4qs9cjbk_q2ZwBgV9snwU7LxzjBXb-JvsNPRTIUxGL4Ia77oAql5gy0NlJpqJITGY1ftqPjrcdM6Eom5l4A2ZtuUIKT9ubEjIBJrhk6qjqMJ2MkPprgvO4oVtywcH-KaLIjTD3jrieS3_6qFFdOArAwYPNIVeB3mgjWFbHM6dDGhOl5_1NotS7vDA5JyczLoIQPmelbDokXV2GqOjvajaq3op-70C-sMfB1EIlAU953e5NIIU',
+          code: 'AMK-25-03',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Chiều Muộn Quán Cà Phê Navigli',
+            meta: '2025 · Sơn dầu trên toan khổ lớn · 180 × 115 cm',
+            note: 'Góc phố và quán cà phê ven kênh Navigli, Milan trong nắng chiều ấm với sắc đất nung, hồng phai và xanh ô-liu.',
+            provenance: 'Tác phẩm tiêu biểu mùa Thu 2025 tại Milan, căng trên khung gỗ thông Ý.',
+            rights: 'Kèm Chứng nhận Bản gốc (COA). Chủ sở hữu được quyền trưng bày cá nhân; mọi quyền in ấn thương mại thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Late Afternoon at Navigli Café',
+            meta: '2025 · Oil on large-format canvas · 180 × 115 cm',
+            note: 'A lively Milanese street corner and café terrace bathed in terracotta, faded rose plaster, cream, and olive green.',
+            provenance: 'Autumn 2025 Milan showcase work, stretched on Italian pine stretcher bars.',
+            rights: 'Includes Certificate of Authenticity. Collector holds private display rights; commercial reproduction rights remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-04': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDmlR8xSgvcPRkyK-pjJwey022LDbuvFIuLYYhUMS7wMR5yUDluCsVSzDomGduwD7uao-m5U_hkdRdiyVJ4uvtL6uxgemcOh_aUvRtN5TKkmkEeRvp_FerF5ti18UuUtYVESQG_qIf6nrVmOFbaNH_XDSqkKs8JkJFK6EUDnsdIN0vWjFn9ujeryE4T-4L-pJHfBL5AwHMPu3IM0-n_ZUbKfaWUkewzEaSKpFu4jaMjK6TR3HwWxrMewEnNsApomg',
+          code: 'AMK-24-04',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Mùa Vàng Mù Cang Chải',
+            meta: '2024 · Sơn dầu và bay vẽ trên toan · 100 × 135 cm',
+            note: 'Những thửa ruộng bậc thang vùng cao rực rỡ dưới nắng chiều hổ phách, vàng đất và xanh ngọc với kỹ thuật đắp bay dày.',
+            provenance: 'Hoàn thiện sau chuyến điền dã Tây Bắc 2024. Lưu giữ tại Atelier Hoàng Thành, Hà Nội.',
+            rights: 'Kèm Chứng nhận Bản gốc (COA). Mọi thỏa thuận mượn tranh triển lãm hoặc bản quyền xuất bản thực hiện qua Cô Hoàng Thanh.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Golden Terraces of Mù Cang Chải',
+            meta: '2024 · Palette-knife oil on canvas · 100 × 135 cm',
+            note: 'Sun-drenched highland rice terraces painted in thick impasto amber, ochre, burnt orange, and deep emerald.',
+            provenance: 'Completed after the 2024 Northwest field study. Housed at Atelier Hoàng Thành, Hanoi.',
+            rights: 'Includes Certificate of Authenticity. Exhibition loan and publication licensing are coordinated through Ms. Hoàng Thanh.'
+          }
+        },
+        'w-05': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCJpj0rzMPWo8Do8MP23zM0cpVW2OjBlE2vLuf0fAn0PKO53sxvkXxQUB6dhquV-OW-yI4Lasle5F4JG4l2PNZfmilxVp3Lk6VCsj_gBNnR9-GOdBq3nxLvsgNnR4Il0ctDf4OvoeYsarBiOmEWvUA0IOhRQJROiptncSGDBdYmVy33l-TzPMAF0i899RHOiO3itO_ZO9NkXur7VEegIl6J0Py1f3TGuBjT41CjfLM8khSZ-OetMWGp7Z5X0Fz9jw',
+          code: 'AMK-24-05',
+          vi: {
+            status: 'Đã có nhà sưu tập',
+            title: 'Bên Cửa Sổ Chiều',
+            meta: '2024 · Sơn dầu trên vải lanh · 80 × 105 cm',
+            note: 'Khoảnh khắc tĩnh lặng của người phụ nữ ngồi bên khung cửa gỗ, với sắc da ấm áp nổi bật trên nền vải thô.',
+            provenance: 'Thuộc bộ sưu tập tư nhân tại Zürich, Thụy Sĩ (chuyển giao năm 2024).',
+            rights: 'Tác phẩm đã có chủ sở hữu. Quyền mượn trưng bày hồi cố và bản quyền hình ảnh lưu trữ thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Private Collection',
+            title: 'Seated by the Window',
+            meta: '2024 · Oil on raw linen · 80 × 105 cm',
+            note: 'An intimate three-quarter back study of a seated woman in quiet afternoon light, balancing restrained linen neutrals with warm skin tones.',
+            provenance: 'Private collection, Zürich, Switzerland (acquired 2024).',
+            rights: 'Acquired work. Retrospective exhibition loan requests and archival image rights are managed by Atelier Minh Khuê.'
+          }
+        },
+        'w-06': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrChGye0_lpSerfd0sWvnUvbjYxNIQa-2FVPuobrCAptmvAYhHWkU2UhsmauuPvlFv9WaM3wnIan8Ost-jqyjLqcq3OTmG6Lji_NwRIf74olEKFChkk7MSWeyxYHaWR6u3kxvZM0c14E7PXxPQS_B_k61FgjA2qBH3AEvZHbUTzen5P20GILUrDTTL8vPYrmJxq8N_TF1FAVGj2ljW5tkUykhbeZGWiluvhoRfqVP60dL3pqDHzGSVn9MqWqDg',
+          code: 'AMK-25-06',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Gánh Hàng Hoa Hà Nội',
+            meta: '2025 · Sơn dầu trên toan · 70 × 95 cm',
+            note: 'Dáng người gánh hoa trên phố sớm Hà Nội với sắc xanh ngọc, đỏ thắm và nắng vàng ấm áp.',
+            provenance: 'Sáng tác tại Hà Nội đầu năm 2025. Kèm khung gỗ sồi tự nhiên chế tác thủ công.',
+            rights: 'Kèm Chứng nhận Bản gốc (COA). Bản quyền hình ảnh và ấn phẩm thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Hanoi Flower Vendor',
+            meta: '2025 · Oil on canvas · 70 × 95 cm',
+            note: 'Morning light catching bamboo flower baskets along a quiet Hanoi street in jade green, muted crimson, and ochre.',
+            provenance: 'Painted in Hanoi in early 2025. Framed in hand-finished natural oak.',
+            rights: 'Includes Certificate of Authenticity. Image copyright and editorial licensing remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-07': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDwvnz-CR8KLZY0ymYOnQNNjazgF4DKF14VFAMDxpy2xTqLEtEuTsrppvj7eTWfTHjuvE_h6pWeQZcTnUyC-6vUnte2V5F1suFTdlQcZoI4_tWfn51nNfE5mLalNGeZf7OgzZ1wqAo9FaVOtHJuOpNFqKtVZfTw2shuNArdIeK5pqenaaviQEx4oxOPQKAqVJQZ8BPbWv1rUxOBjOl-tSfxzYaWAubf-8ur8Hhjdm3gDRuzuCB6mIcerUztEvo',
+          code: 'AMK-23-07',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Nghiên Cứu Đường Chân Trời',
+            meta: '2023 · Than chì và màu nước trên giấy cotton · 42 × 58 cm',
+            note: 'Bản phác thảo trực họa nghiên cứu sự chuyển sắc của bầu trời và đường chân trời trước bình minh.',
+            provenance: 'Giấy cotton không axit 300gsm, có chữ ký chì và dấu nổi của họa sĩ ở góc phải.',
+            rights: 'Tác phẩm trên giấy độc bản kèm Chứng nhận Bản gốc. Quyền sao chép và xuất bản thuộc về Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Horizon Light Study',
+            meta: '2023 · Graphite & wash on cotton rag · 42 × 58 cm',
+            note: 'An observational plein-air study examining tonal shifts along the pre-dawn horizon.',
+            provenance: '300gsm acid-free cotton rag, pencil-signed with artist blind stamp lower right.',
+            rights: 'Unique work on paper with Certificate of Authenticity. Reproduction rights remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-08': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAtI8Ej_49xb2vX2JZKx4YyQiAA1eXz8OHyFY07wR9NmPXq2DQpRUoE1feHztF3gwA0XWdQ2LFQJPVxm3xGJYEH9HtsHbd_IlbpK4i9bvtPJNCXtMV0wut0bBMYcRbG7bkeHbRR7iO1ZbLddF0vkvoWS2AgDcaYPfVjnKy_AhQ7RJiD7rV31ADjOdUo6rMT-EtN09v5gtbjKxKmSAXROMz4gNRYE5PpI-uuF5DEibHJRK-Mz3OdZBdvuvXpGg',
+          code: 'AMK-24-08',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Bóng Đổ Khu Brera',
+            meta: '2024 · Bút sắt và mực nâu trên giấy Fabriano · 38 × 50 cm',
+            note: 'Nghiên cứu tỷ lệ vòm đá và bóng nắng buổi trưa trên mặt tiền cổ kính tại Milan.',
+            provenance: 'Sáng tác trực tiếp trên giấy Fabriano Rosaspina, đóng khung kính bảo tàng chống tia UV.',
+            rights: 'Độc bản kèm Chứng nhận Bản gốc. Mọi yêu cầu sử dụng hình ảnh báo chí liên hệ đại diện ủy quyền.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Brera Architectural Shadow',
+            meta: '2024 · Ink & sepia wash on Fabriano paper · 38 × 50 cm',
+            note: 'A tonal study of arched stone facades and noon shadows in Milan’s Brera district.',
+            provenance: 'Executed on Fabriano Rosaspina paper, housed in UV-filtering museum glass.',
+            rights: 'Unique original with Certificate of Authenticity. Editorial and press licensing coordinated via authorized representative.'
+          }
+        },
+        'w-09': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBIrJmOWG9QoCT1kjPE34eUYZxTqJbr8efxqvcHZlyCYwqS0o4b3phNZcZV0BoQyK3LuzbGbChJNmZUvuD9pUVVjeArVDh5l5d4ub96Eep5MojUQs5-zjvXnRBDJKwJDPrUnJUFQrRp_mMoEz1xN2ek37ui56fVo9KO2Qp277QrTejho3FC2ko-y3ngGcgtePVzba0L4LSYB6So9cucZ6PF7SfNQp4KWfLP_zA62n30iworWdWVWtlqAHE',
+          code: 'AMK-23-09',
+          vi: {
+            status: 'Đã có nhà sưu tập',
+            title: 'Sương Sớm Sông Hồng',
+            meta: '2023 · Sơn dầu mỏng trên giấy lanh · 45 × 60 cm',
+            note: 'Lớp sương bảng lảng trên mặt nước sông Hồng lúc tinh mơ, thể hiện bằng bút pháp tối giản.',
+            provenance: 'Thuộc bộ sưu tập tư nhân tại Hà Nội (2023).',
+            rights: 'Tác phẩm đã chuyển nhượng. Quyền lưu trữ tư liệu và tái bản sách chuyên khảo thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Private Collection',
+            title: 'Morning Mist on the Red River',
+            meta: '2023 · Thinned oil on linen paper · 45 × 60 cm',
+            note: 'Soft dawn mist drifting across the Red River rendered in restrained, translucent brushwork.',
+            provenance: 'Private collection, Hanoi (acquired 2023).',
+            rights: 'Acquired work. Archival documentation and monograph reproduction rights remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-10': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC7LVUmx75sl_TYP14Y80ymx2_I_LKPnWGe4NkQQpWv1-Ctjav47_jovNjGa_L3_YeC5l2tlaRSnoYA4Z6hHTxFie-3DTC0_oLYqboPNXU5FY67_HQIf8HTAVXbTZuSHd_VDvcyTVm71_4OzYiNJRMUEjfFiX5AfbNFy6jrpmtq6Et5eiB_CizmJwJe8dCByH27VEjN_VaT1VAlriIPleOOIQHCNoWgjiEwnV4iPhp2QjqrIPHd2CfAZTU',
+          code: 'AMK-ED-10',
+          vi: {
+            status: 'Ấn bản giới hạn (12/25)',
+            title: 'Tĩnh Vật Gốm & Vải Thô',
+            meta: '2024 · In nghệ thuật Giclée trên giấy Hahnemühle · 60 × 75 cm',
+            note: 'Ấn bản giới hạn 25 bản từ nguyên tác sơn dầu cùng tên, giữ trọn sắc độ ấm và độ sần bề mặt vải lanh.',
+            provenance: 'Đánh số thứ tự và ký tay trực tiếp bởi họa sĩ Trần Minh Khuê. Kèm dấu xác nhận ấn bản.',
+            rights: 'Kèm Chứng nhận Ấn bản Giới hạn. Không được phép tái bản hoặc sao chép dưới mọi hình thức.'
+          },
+          en: {
+            status: 'Limited Edition (12/25)',
+            title: 'Stoneware & Raw Linen Still Life',
+            meta: '2024 · Archival Giclée on Hahnemühle rag · 60 × 75 cm',
+            note: 'A strictly limited edition of 25 archival prints from the original oil canvas, preserving warm tonal depth.',
+            provenance: 'Hand-numbered and signed by Trần Minh Khuê with studio edition seal.',
+            rights: 'Includes Limited Edition Certificate. Further reproduction or commercial duplication is strictly prohibited.'
+          }
+        },
+        'w-11': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAy5trWD6-6mBxvG-W-9ZmG3JTH0-0BiXC9x_PnHL54IIBTa8cJNBHIa85INxRFTJGndEmF7muo65-ex1xUI9_n6R6pjXMj3SBQJMrfKCJP71E0sZUoT6B06v0BTnHqDaomST1fQ87vPzIuxX7NPhCRc_okW4otlZg9R3yEX337fw4o94x5GZTquxD2Tyhz6wW6zZHYdKHhg3IWyv4wOA2Zqd1Iy4Y-AeldK23O_Z3aoK9Ahvd6Te1s5OIGBOY',
+          code: 'AMK-ED-11',
+          vi: {
+            status: 'Ấn bản giới hạn (08/20)',
+            title: 'Hoàng Hôn Vùng Lombardy',
+            meta: '2024 · Ấn bản lưu trữ có chữ ký tay · 70 × 52 cm',
+            note: 'Ấn bản giới hạn 20 bản ghi lại khung cảnh cánh đồng vùng Lombardy lúc hoàng hôn với hàng bách sẫm.',
+            provenance: 'In pigment archival trên giấy cotton Đức, đóng khung gỗ óc chó hoặc giao ống bảo quản.',
+            rights: 'Kèm Chứng nhận Ấn bản Giới hạn. Mọi quyền xuất bản và cấp phép thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Limited Edition (08/20)',
+            title: 'Lombardy Cypress & Poppies',
+            meta: '2024 · Hand-signed archival edition · 70 × 52 cm',
+            note: 'An edition of 20 museum-grade pigment prints capturing Lombardy countryside at golden hour.',
+            provenance: 'Printed on German cotton rag; available framed in walnut or unframed in archival tube.',
+            rights: 'Includes Limited Edition Certificate. Publishing and licensing rights belong to Atelier Minh Khuê.'
+          }
+        },
+        'w-12': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrASeeWY1pSK-5iyGriYUkFGRUd4j0-7xtv85B0r0xdd-mCLW7sOYjCIb9YZKZRePKK_UdPgoYtV1rcZTph7jnV1E9R4mz_rajRGHcQ1jXD8yX_wLMZl4bLvC_Oz8_ofB0tdtdoZVB3J9BwZAljTV0vpI-wLiQEjq-9pmTvZRHt0qADlc7ZmKNDl75X9LIvtEqCNJ5Wtv74ssrtdbRljTq-srWd4UwriPKMKN2ETRzusF-y3cJruiPT_wFhjOjtqXtjWCQ',
+          code: 'AMK-AR-12',
+          vi: {
+            status: 'Lưu trữ phòng tranh',
+            title: 'Mái Ngói Hoàng Hôn Lombardy',
+            meta: '2022 · Ấn bản sưu tập bảo tàng · 50 × 65 cm',
+            note: 'Bức phong cảnh sơn dầu ghi lại những mái ngói đất nung và hàng bách vùng Lombardy trong ánh hoàng hôn ấm áp.',
+            provenance: 'Lưu trữ tại kho tư liệu Atelier Minh Khuê, phục vụ trưng bày chuyên đề.',
+            rights: 'Chỉ phục vụ nghiên cứu và mượn trưng bày triển lãm theo thỏa thuận với người đại diện ủy quyền.'
+          },
+          en: {
+            status: 'Gallery Archive',
+            title: 'Lombardy Terracotta Rooftops',
+            meta: '2022 · Museum archival print · 50 × 65 cm',
+            note: 'An impressionist landscape capturing Lombardy’s terracotta rooftops and cypress silhouettes at golden dusk.',
+            provenance: 'Held in the Atelier Minh Khuê permanent archive for curatorial reference.',
+            rights: 'Reserved for curatorial research and exhibition loans through the authorized representative.'
+          }
+        },
+        'w-13': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBkofN5K-d898CVEjaaUiMQ_W1fjvYhY-0Vji-vR1BHRUJiVRM_J_XfGXwBESSHVpMG_16YfrFDQ33NuzFacXZmD5kbMwHCkGv8R2sGV0qMRv2aDLi3skBFwxLNEBf9qH8i1w02XtjGFB60oRCBGx_MwhcKCiFxdo4VbZumunkrbF03l6AZS8nEUt3UcLmChfS_meGjljryMDZooTR3BhinYag9vn-WCvBH8pqwXzcx5vx7FH3rxeH-gkn74Hx-1m0',
+          code: 'AMK-21-13',
+          vi: {
+            status: 'Đã có nhà sưu tập',
+            title: 'Chợ Nổi Sáng Sớm',
+            meta: '2021 · Sơn dầu trên vải lanh · 140 × 180 cm',
+            award: 'Giải Xuất sắc Triển lãm Mùa Thu Hà Nội 2021',
+            note: 'Bức tranh khổ lớn ghi lại nhịp sống sông nước miền Tây trong làn sương sớm, hòa quyện sắc vàng nắng và nâu trầm.',
+            provenance: 'Sáng tác năm 2021, từng trưng bày tại Triển lãm Mùa Thu Hà Nội. Hiện thuộc bộ sưu tập tư nhân tại TP. Hồ Chí Minh.',
+            rights: 'Tác phẩm đã có nhà sưu tập. Quyền mượn trưng bày bảo tàng và bản quyền hình ảnh lưu trữ thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Private Collection',
+            title: 'Dawn River Market',
+            meta: '2021 · Oil on linen · 140 × 180 cm',
+            award: 'Excellence Prize · Hanoi Autumn Salon 2021',
+            note: 'A large-scale canvas capturing morning river life in the Mekong Delta through warm golden mist and earthy umber tones.',
+            provenance: 'Painted in 2021; exhibited at the Hanoi Autumn Salon. Private collection, Ho Chi Minh City.',
+            rights: 'Acquired work. Museum loan requests and archival image rights are managed by Atelier Minh Khuê.'
+          }
+        },
+        'w-14': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDSRvL9bZaFh_qNfe1o6N1PFFhxdY47wU63MGF7ZBWCSxnRXhJohcCRHVsU_hig0s0JUrAJiDweDq7xanb8-BDAGNczkyuukSuClZkXT0DbpLAVtkNICq_0hrArd_5eT2ZiFFO7yMfR0igIZjU7vOwPumlVQTZC7d7gKQYLPZ4EjbqvMDaLScbJegL9hp2UxD0CyJCKRVGoqXaklQyN8TkqBH7d4Q10Z079pCx9dJcLWfbHcl3-h1FEFpoaEjlgEWHp',
+          code: 'AMK-19-14',
+          vi: {
+            status: 'Đã có nhà sưu tập',
+            title: 'Hoàng Hôn Kênh Navigli',
+            meta: '2019 · Sơn dầu trên vải lanh · 130 × 165 cm',
+            award: 'Giải Nhì Salon de Mai Paris 2019',
+            note: 'Ánh chiều tà phản chiếu trên mặt nước kênh Navigli cổ kính, đánh dấu bước chuyển mình trong bút pháp ánh sáng của họa sĩ tại châu Âu.',
+            provenance: 'Sáng tác tại Milan năm 2019, trưng bày và đoạt giải tại Paris cùng năm. Thuộc bộ sưu tập tư nhân tại Lyon, Pháp.',
+            rights: 'Tác phẩm đã chuyển nhượng. Mọi quyền sao chép ấn phẩm chuyên khảo thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Private Collection',
+            title: 'Milan Evening Along Navigli',
+            meta: '2019 · Oil on linen · 130 × 165 cm',
+            award: '2nd Prize · Salon de Mai Paris 2019',
+            note: 'Late evening light shimmering across Milan’s historic Navigli canal, marking a turning point in the artist’s European luminosity.',
+            provenance: 'Painted in Milan in 2019; awarded in Paris. Private collection, Lyon, France.',
+            rights: 'Acquired work. Monograph reproduction and archival rights belong to Atelier Minh Khuê.'
+          }
+        },
+        'w-15': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCGsPqFJZzBFLzUV_GsdH27Uu1IRCjQfBAvA6TJrMLO_yflGiFWy0OPNDcWh2eH0GzNFE36lqeE6O1H_E2hFHBABtaGHzM5njUYRsbPkkGAY8ETHoykaE3VQhoDSzRMN16TscvzHbV9GXm_pieXJloM9Mz-dY8GtgBNvyHSJCUs0lxsGNVLMTJgX0shXWZAWnjsE3-PKwklOm7IT5Y7HcWhuEcDKOhFi2sT4yYpLKsIqFdagQczx9H2Zls0-GL4cmQ',
+          code: 'AMK-20-15',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Thuyền Đánh Cá Sớm',
+            meta: '2020 · Sơn dầu trên toan · 90 × 120 cm',
+            note: 'Những con thuyền trở về lúc bình minh vùng duyên hải miền Trung với bảng màu xanh lam dịu và đất đỏ.',
+            provenance: 'Hoàn thiện năm 2020 tại Atelier Hà Nội, mặt sau có chữ ký và dấu triện xưởng vẽ.',
+            rights: 'Kèm Chứng nhận Bản gốc (COA). Bản quyền hình ảnh và quyền cấp phép thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Early Morning Fishermen',
+            meta: '2020 · Oil on canvas · 90 × 120 cm',
+            note: 'Fishing boats returning at dawn along the central Vietnamese coast in muted cobalt and warm terracotta.',
+            provenance: 'Completed in 2020 at the Hanoi Atelier; signed and stamped verso.',
+            rights: 'Includes Certificate of Authenticity. Image copyright and licensing remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-16': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB44MMAM3OvrXLz-apFpE5WKpwDh9NeiTdM-xFcQGgMLKwAQMqwmURAVU297mdBrPGXqj_9xaH-p9006PPoU0IFbvALdRK363FaFlIAU66FiowV3Tda_rs7c12iFzqBZxeMZSmKnSa3Gs3_uGszVFlboOPkcMabjZa6dKLaACzE9soKjQzRKnTnAr-U4_Hh1l1VudESXpOb1cb-wkEkKxWiO1T2c2ujaitb8xIVLt79AiLcqacPcPdI433XNFl6xjMr',
+          code: 'AMK-20-16',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Ký Họa Hồ Gươm & Cây Đa',
+            meta: '2020 · Than chì và chì sáp trên giấy Arches · 35 × 48 cm',
+            award: 'Giải Nghệ thuật Trẻ Milan 2020',
+            note: 'Bản ký họa trực họa tán cây đa cổ thụ và mái đình ven hồ Hà Nội trên nền giấy cotton thô, được vinh danh tại Milan năm 2020.',
+            provenance: 'Giấy Arches 300gsm, đóng khung gỗ tần bì tối giản kèm kính bảo tàng.',
+            rights: 'Độc bản kèm Chứng nhận Bản gốc (COA). Bản quyền hình ảnh thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Hanoi Banyan & Lake Study',
+            meta: '2020 · Graphite & charcoal on Arches paper · 35 × 48 cm',
+            award: 'Milan Young Talent Award 2020',
+            note: 'A plein-air graphite and charcoal sketch of ancient banyan trees and lakeside temple roofs in Hanoi, honored in Milan in 2020.',
+            provenance: 'Arches 300gsm paper, framed in minimalist ash with museum glass.',
+            rights: 'Unique original with Certificate of Authenticity. Image rights remain with Atelier Minh Khuê.'
+          }
+        },
+        'w-17': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB6--u1nLSAt-rul3_dQB_wDpBlH-zfcRfSlgwI6p07HixLMwKWtoMopr6xGNNSPModPn71w1aYf5fxTLbPFoDwD314tL58hiAK225zR3PFHASSKCZux6luAETgW7Pj3ZeKtf0cfEeHIweu8NDXf-yBF6YiaMBrgfOChj4bLKIDLvsdImD7Bw0t9Ka_tHsayiEnS6s25h0KvJ9dCEhO2MMru9qQ7hMpE5jYMDgEy17BgTwjpckMYfrUcVrQjs8',
+          code: 'AMK-19-17',
+          vi: {
+            status: 'Tác phẩm gốc có sẵn',
+            title: 'Khúc Tĩnh Hoàng Thổ',
+            meta: '2019 · Bột khoáng và keo da trên giấy lanh · 40 × 52 cm',
+            note: 'Thử nghiệm chất liệu màu khoáng tự nhiên nghiền tay, tạo bề mặt mịn lì như tường vôi cổ.',
+            provenance: 'Sáng tác năm 2019 trong thời gian lưu trú tại vùng Lombardy.',
+            rights: 'Độc bản kèm Chứng nhận Bản gốc. Quyền sao chép và xuất bản thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Original Available',
+            title: 'Ochre Silence Study',
+            meta: '2019 · Mineral pigment & tempera on linen · 40 × 52 cm',
+            note: 'An experiment in hand-ground natural mineral pigments yielding a matte, fresco-like surface.',
+            provenance: 'Created in 2019 during the Lombardy residency.',
+            rights: 'Unique original with Certificate of Authenticity. Reproduction rights belong to Atelier Minh Khuê.'
+          }
+        },
+        'w-18': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCA9aYQiu8BkSOD4EZ5x_aOaNQI6zV4PnXfAagH0Cr6sAuK4I-gQAxk3J36mlCzGklGvR0t40QovnBVYSwhbP_CKIke6VEaEfDog_YrBts4tVyTWNhhTZVbbaogby_8C_XQPvVd4irN-4OyBaFci2QekB5ZBiZuh4DvUPdsXq2RQPyZQsbmrDKTKCmmWRpi0TNDWWm0iPFQNgEwfWTK-kOB64TJpLmJ9B_TCBXb63gzqHC0ZX1RDcb_nbgxgA',
+          code: 'AMK-18-18',
+          vi: {
+            status: 'Lưu trữ phòng tranh',
+            title: 'Ký Họa Núi Đá Ninh Bình',
+            meta: '2018 · Mực nho và màu nâu trên giấy dó · 32 × 44 cm',
+            note: 'Bản ký họa phong cảnh núi đá vôi Ninh Bình năm 2018, kết hợp giấy dó truyền thống Việt Nam với mực nho và màu nâu sepia.',
+            provenance: 'Lưu trữ tại Atelier Hoàng Thành, Hà Nội phục vụ trưng bày chuyên đề.',
+            rights: 'Tác phẩm lưu trữ; liên hệ đại diện ủy quyền cho nhu cầu nghiên cứu hoặc mượn triển lãm.'
+          },
+          en: {
+            status: 'Gallery Archive',
+            title: 'Ninh Bình Limestone Study',
+            meta: '2018 · Sumi ink & sepia wash on Dó paper · 32 × 44 cm',
+            note: 'An early 2018 landscape sketch of Ninh Bình limestone karsts uniting traditional Vietnamese Dó paper with sumi ink and sepia wash.',
+            provenance: 'Held in the Atelier Hoàng Thành archive, Hanoi, for curatorial exhibitions.',
+            rights: 'Archival work; contact the authorized representative for research or exhibition loans.'
+          }
+        },
+        'w-19': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBp5qGm_xat8PrLLTdHF3ttqBAlE0-C-jFm8XRWVIQWTo4-dbT18gasyZyRQuNCwmvTwm_Ju4Ecch3YdEvNIWd5Ft_kcw3NP3-1ReYA1A2vPMshHQZih_5NGFvtrC-Z1sa548pyYS8ja5IXUeTqPGjqEjKVIq9pJM2y5DVcdxr2pWFPxGuriGmI_BLy7N1VlWrHb0VgQTaA_DDS7dhSfFiOsbpjP27pkgjfjboCVZ4HuX0haAdi0XZxhE8fY9Ct0A',
+          code: 'AMK-ED-19',
+          vi: {
+            status: 'Ấn bản giới hạn (04/15)',
+            title: 'Dạ Khúc Xanh Chàm',
+            meta: '2018 · In khắc đá thạch bản trên giấy Somerset · 55 × 70 cm',
+            award: 'Giải Lưu trú Bảo tàng Brera 2018',
+            note: 'Ấn bản thạch bản thủ công thực hiện tại xưởng in Milan, ghi dấu ấn sắc chàm sâu thẳm.',
+            provenance: 'Đánh số và ký tay trực tiếp bởi họa sĩ Trần Minh Khuê (15 bản toàn cầu).',
+            rights: 'Kèm Chứng nhận Ấn bản Giới hạn. Nghiêm cấm sao chép hoặc tái bản dưới mọi hình thức.'
+          },
+          en: {
+            status: 'Limited Edition (04/15)',
+            title: 'Indigo Nocturne Edition',
+            meta: '2018 · Lithograph on Somerset rag · 55 × 70 cm',
+            award: 'Brera Residency Distinction 2018',
+            note: 'A hand-pulled stone lithograph produced in Milan, notable for its deep indigo tonal range.',
+            provenance: 'Hand-numbered and signed by Trần Minh Khuê (edition of 15 worldwide).',
+            rights: 'Includes Limited Edition Certificate. Any reproduction or commercial duplication is prohibited.'
+          }
+        },
+        'w-20': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBi32GW0W3ozzQliFzz55KKIRttpIiYDC-UOeRlwKQK6rY2xeLV6GWtazDjq36-TAyQrgtbs_ycBvv237Mg7mbR7tLuLZNWkY_p39xVFKihJmi8hap7ytnPzK6IBG1oSicDn7d09y9M2HZk1q8pvnVE06I6dTlGVktwWYBoQbgidKHuwCfUFng5PSbvNBezP6q6m8skcg3kRoXAubt1HioaH_UCEdfSesuGOE81iR1W_72F61VJi5OyLHo',
+          code: 'AMK-ED-20',
+          vi: {
+            status: 'Ấn bản giới hạn (09/20)',
+            title: 'Chân Dung Áo Dài Ngà',
+            meta: '2020 · In pigment lưu trữ từ nguyên tác chân dung · 50 × 65 cm',
+            note: 'Ấn bản lưu trữ từ bức chân dung sơn dầu trên vải lanh thô, khắc họa nét dịu dàng của tà áo dài lụa ngà bên ánh sáng cửa sổ sớm.',
+            provenance: 'In trên giấy cotton không axit, có dấu triện nổi của Atelier Minh Khuê.',
+            rights: 'Kèm Chứng nhận Ấn bản Giới hạn. Bản quyền hình ảnh thuộc Atelier Minh Khuê.'
+          },
+          en: {
+            status: 'Limited Edition (09/20)',
+            title: 'Portrait in Ivory Silk',
+            meta: '2020 · Archival pigment edition from oil portrait · 50 × 65 cm',
+            note: 'An archival edition from the figurative oil portrait on raw linen, capturing a Vietnamese woman in ivory silk áo dài by morning window light.',
+            provenance: 'Printed on acid-free cotton rag with Atelier Minh Khuê blind stamp.',
+            rights: 'Includes Limited Edition Certificate. Image rights belong to Atelier Minh Khuê.'
+          }
+        },
+        'w-21': {
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBWrcQnT9BJE3N5Qg4TEkt4Y3TdqiopXoYkgJykWgSKeozl5Jvk6zETTgmb5kw9bLOJJ2hFbtSGItREiILohtnTG5ESQj73J0QSuW5pXvXdlGMSjlUUPGHmCs0A0HMMHRJTeVr17surTPKpmG6dmtz6GIdn3CjmrgqV-ZF9Uc0G1EMU5HJvH7n0YovHlkMuSdDBcjfaEYAG-Db2L8HF846w6DFaxoA5nPLrJzUI6QxsHw',
+          code: 'AMK-AR-21',
+          vi: {
+            status: 'Lưu trữ phòng tranh',
+            title: 'Ký Ức Phố Cổ Hà Nội',
+            meta: '2021 · Bộ ấn bản chuyên khảo · 48 × 62 cm',
+            award: 'Giải Ấn phẩm Mỹ thuật Đông Dương 2021',
+            note: 'Ấn bản lưu trữ đặc biệt nằm trong bộ chuyên khảo đầu tiên về chuỗi tranh phố cổ Hà Nội.',
+            provenance: 'Lưu giữ tại thư viện tư liệu Atelier Minh Khuê và một số bảo tàng đối tác.',
+            rights: 'Phục vụ trưng bày và lưu trữ văn hóa; liên hệ đại diện ủy quyền để cấp phép sử dụng.'
+          },
+          en: {
+            status: 'Gallery Archive',
+            title: 'Hanoi Old Quarter Folio',
+            meta: '2021 · Monograph archival folio · 48 × 62 cm',
+            award: 'Indochina Fine Arts Folio Prize 2021',
+            note: 'A special archival plate from the artist’s inaugural monograph on Hanoi’s Old Quarter.',
+            provenance: 'Held in the Atelier Minh Khuê archive and partner museum libraries.',
+            rights: 'Reserved for cultural archiving and exhibitions; contact authorized representative for licensing.'
+          }
+        }
+      };
+
+      var PAGE_SIZE = 9;
+      var currentFilter = 'all';
+      var currentPage = 1;
+      var catTabs = document.querySelectorAll('[data-cat-filter]');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#works-grid > article[data-category]'));
+      var pagePrevBtn = document.getElementById('page-prev-btn');
+      var pageNextBtn = document.getElementById('page-next-btn');
+      var pageNumbersWrap = document.getElementById('page-numbers');
+      var paginationSummary = document.getElementById('pagination-summary');
+      var paginationBar = document.getElementById('pagination-bar');
+
+      function getFilteredCards() {
+        return cards.filter(function (card) {
+          return currentFilter === 'all' || card.getAttribute('data-category') === currentFilter;
+        });
+      }
+
+      function renderCatalogPage(shouldScroll) {
+        var filtered = getFilteredCards();
+        var total = filtered.length;
+        var totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        if (currentPage > totalPages) currentPage = totalPages;
+        if (currentPage < 1) currentPage = 1;
+
+        var startIdx = (currentPage - 1) * PAGE_SIZE;
+        var endIdx = Math.min(startIdx + PAGE_SIZE, total);
+
+        for (var i = 0; i < cards.length; i++) {
+          cards[i].classList.add('hidden');
+        }
+        for (var j = startIdx; j < endIdx; j++) {
+          filtered[j].classList.remove('hidden');
+        }
+
+        if (paginationSummary) {
+          if (currentLang === 'vi') {
+            paginationSummary.textContent = 'Hiển thị ' + (startIdx + 1) + '–' + endIdx + ' trong ' + total + ' tác phẩm';
+          } else {
+            paginationSummary.textContent = 'Showing ' + (startIdx + 1) + '–' + endIdx + ' of ' + total + ' works';
+          }
+        }
+
+        if (pagePrevBtn) pagePrevBtn.disabled = currentPage <= 1;
+        if (pageNextBtn) pageNextBtn.disabled = currentPage >= totalPages;
+
+        if (pageNumbersWrap) {
+          pageNumbersWrap.innerHTML = '';
+          for (var p = 1; p <= totalPages; p++) {
+            (function (pageNum) {
+              var btn = document.createElement('button');
+              btn.type = 'button';
+              btn.textContent = String(pageNum);
+              btn.setAttribute('aria-label', (currentLang === 'vi' ? 'Trang ' : 'Page ') + pageNum);
+              var isCur = pageNum === currentPage;
+              btn.className = 'cat-tab w-10 h-10 inline-flex items-center justify-center font-label text-label-sm border cursor-pointer ' +
+                (isCur
+                  ? 'is-active border-accent'
+                  : 'border-outline-variant bg-surface text-on-surface-variant hover:border-accent hover:text-on-surface');
+              btn.addEventListener('click', function () {
+                currentPage = pageNum;
+                renderCatalogPage(true);
+              });
+              pageNumbersWrap.appendChild(btn);
+            })(p);
+          }
+        }
+
+        if (paginationBar) {
+          paginationBar.classList.toggle('hidden', totalPages <= 1 && total <= PAGE_SIZE);
+        }
+
+        if (shouldScroll) {
+          var gridEl = document.getElementById('works-grid');
+          if (gridEl) {
+            gridEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      }
+
+      if (pagePrevBtn) {
+        pagePrevBtn.addEventListener('click', function () {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            renderCatalogPage(true);
+          }
+        });
+      }
+      if (pageNextBtn) {
+        pageNextBtn.addEventListener('click', function () {
+          var totalPages = Math.max(1, Math.ceil(getFilteredCards().length / PAGE_SIZE));
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            renderCatalogPage(true);
+          }
+        });
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var val = el.getAttribute('data-' + lang);
+          if (val !== null) {
+            el.textContent = val;
+          }
+        }
+        var buttons = document.querySelectorAll('[data-lang-btn]');
+        for (var j = 0; j < buttons.length; j++) {
+          var btn = buttons[j];
+          var isActive = btn.getAttribute('data-lang-btn') === lang;
+          if (isActive) {
+            btn.classList.remove('text-on-surface-variant', 'border-transparent');
+            btn.classList.add('text-on-surface', 'border-accent');
+          } else {
+            btn.classList.remove('text-on-surface', 'border-accent');
+            btn.classList.add('text-on-surface-variant', 'border-transparent');
+          }
+        }
+        renderCatalogPage(false);
+      }
+
+      var langButtons = document.querySelectorAll('[data-lang-btn]');
+      for (var i = 0; i < langButtons.length; i++) {
+        langButtons[i].addEventListener('click', function () {
+          applyLanguage(this.getAttribute('data-lang-btn'));
+        });
+      }
+
+            // Mobile menu toggle (animated editorial drawer & burger morph)
+      var mobileToggle = document.getElementById("mobile-menu-toggle");
+      var mobileMenu = document.getElementById("mobile-menu");
+      function setMobileMenuOpen(open) {
+        if (!mobileToggle || !mobileMenu) return;
+        mobileMenu.classList.toggle("is-open", open);
+        mobileToggle.classList.toggle("is-open", open);
+        mobileToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        document.body.style.overflow = open ? "hidden" : "";
+      }
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener("click", function () {
+          var willOpen = !mobileMenu.classList.contains("is-open");
+          setMobileMenuOpen(willOpen);
+        });
+        var mobileLinks = document.querySelectorAll(".mobile-nav-link");
+        for (var k = 0; k < mobileLinks.length; k++) {
+          mobileLinks[k].addEventListener("click", function () {
+            setMobileMenuOpen(false);
+          });
+        }
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && mobileMenu.classList.contains("is-open")) {
+            setMobileMenuOpen(false);
+          }
+        });
+      }
+
+      // Page Top button visibility & smooth scroll
+      var pageTopBtn = document.getElementById("page-top-btn");
+      if (pageTopBtn) {
+        function updatePageTopBtn() {
+          if (window.scrollY > 320) {
+            pageTopBtn.classList.add("is-visible");
+          } else {
+            pageTopBtn.classList.remove("is-visible");
+          }
+        }
+        window.addEventListener("scroll", updatePageTopBtn, { passive: true });
+        updatePageTopBtn();
+        var scrollAnimId = null;
+        function smoothScrollToTop() {
+          if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+          var startY = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          if (startY <= 0) return;
+          var rootEl = document.documentElement;
+          var prevBehavior = rootEl.style.scrollBehavior;
+          rootEl.style.scrollBehavior = "auto";
+          var duration = Math.min(900, Math.max(480, startY * 0.42));
+          var startTime = null;
+          function easeInOutCubic(t) {
+            return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          }
+          function cancelOnUserInput() {
+            if (scrollAnimId) {
+              cancelAnimationFrame(scrollAnimId);
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+            }
+            window.removeEventListener("wheel", cancelOnUserInput);
+            window.removeEventListener("touchstart", cancelOnUserInput);
+          }
+          window.addEventListener("wheel", cancelOnUserInput, { passive: true, once: true });
+          window.addEventListener("touchstart", cancelOnUserInput, { passive: true, once: true });
+          function step(timestamp) {
+            if (startTime === null) startTime = timestamp;
+            var elapsed = timestamp - startTime;
+            var progress = Math.min(1, elapsed / duration);
+            var nextY = Math.round(startY * (1 - easeInOutCubic(progress)));
+            window.scrollTo(0, nextY);
+            if (progress < 1) {
+              scrollAnimId = requestAnimationFrame(step);
+            } else {
+              scrollAnimId = null;
+              rootEl.style.scrollBehavior = prevBehavior;
+              window.removeEventListener("wheel", cancelOnUserInput);
+              window.removeEventListener("touchstart", cancelOnUserInput);
+            }
+          }
+          scrollAnimId = requestAnimationFrame(step);
+        }
+        pageTopBtn.addEventListener("click", smoothScrollToTop);
+      }
+
+      // Category Filter Tabs
+      for (var c = 0; c < catTabs.length; c++) {
+        catTabs[c].addEventListener('click', function () {
+          currentFilter = this.getAttribute('data-cat-filter');
+          currentPage = 1;
+          for (var t = 0; t < catTabs.length; t++) {
+            var isCur = catTabs[t] === this;
+            catTabs[t].setAttribute('aria-selected', isCur ? 'true' : 'false');
+            if (isCur) {
+              catTabs[t].classList.remove('border-outline-variant', 'bg-surface', 'text-on-surface-variant');
+              catTabs[t].classList.add('is-active', 'border-accent');
+            } else {
+              catTabs[t].classList.remove('is-active', 'border-accent');
+              catTabs[t].classList.add('border-outline-variant', 'bg-surface', 'text-on-surface-variant');
+            }
+          }
+          renderCatalogPage(false);
+        });
+      }
+
+      renderCatalogPage(false);
+
+      // Artwork detail modal (smooth FLIP expand from clicked card image & return on close)
+      var artworkModal = document.getElementById('artwork-modal');
+      var artworkModalCard = document.getElementById('artwork-modal-card');
+      var closeArtworkModal = document.getElementById('close-artwork-modal');
+      var modalImage = document.getElementById('modal-image');
+      var modalStatus = document.getElementById('modal-status');
+      var modalCode = document.getElementById('modal-code');
+      var modalTitle = document.getElementById('modal-title');
+      var modalMeta = document.getElementById('modal-meta');
+      var modalAwardRow = document.getElementById('modal-award-row');
+      var modalAward = document.getElementById('modal-award');
+      var modalNote = document.getElementById('modal-note');
+      var modalProvenance = document.getElementById('modal-provenance');
+      var modalRights = document.getElementById('modal-rights');
+      var lastTriggerImg = null;
+      var artworkCloseTimer = null;
+
+      function openArtwork(id, triggerEl) {
+        var data = catalog[id];
+        if (!data || !artworkModal || !artworkModalCard) return;
+        if (artworkCloseTimer) {
+          clearTimeout(artworkCloseTimer);
+          artworkCloseTimer = null;
+        }
+        lastTriggerImg = triggerEl && triggerEl.querySelector ? triggerEl.querySelector('img') : null;
+
+        var copy = data[currentLang];
+        modalImage.src = data.image;
+        modalImage.alt = copy.title;
+        modalCode.textContent = data.code;
+        modalStatus.textContent = copy.status;
+        modalTitle.textContent = copy.title;
+        modalMeta.textContent = copy.meta;
+        if (modalAwardRow && modalAward) {
+          if (copy.award) {
+            modalAward.textContent = copy.award;
+            modalAwardRow.classList.remove('hidden');
+            modalAwardRow.classList.add('inline-flex');
+          } else {
+            modalAwardRow.classList.add('hidden');
+            modalAwardRow.classList.remove('inline-flex');
+          }
+        }
+        modalNote.textContent = copy.note;
+        modalProvenance.textContent = copy.provenance;
+        modalRights.textContent = copy.rights;
+
+        artworkModalCard.classList.remove('is-animating');
+        artworkModal.classList.remove('is-open');
+        artworkModal.classList.remove('hidden');
+
+        var lastRect = artworkModalCard.getBoundingClientRect();
+        if (lastTriggerImg) {
+          var firstRect = lastTriggerImg.getBoundingClientRect();
+          var dx = (firstRect.left + firstRect.width / 2) - (lastRect.left + lastRect.width / 2);
+          var dy = (firstRect.top + firstRect.height / 2) - (lastRect.top + lastRect.height / 2);
+          var scale = Math.max(0.18, Math.min(firstRect.width / lastRect.width, firstRect.height / lastRect.height));
+          artworkModalCard.style.transform = 'translate3d(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px, 0) scale(' + scale.toFixed(3) + ')';
+          artworkModalCard.style.opacity = '0.15';
+          artworkModalCard.style.filter = 'blur(3px)';
+        } else {
+          artworkModalCard.style.transform = 'translate3d(0, 14px, 0) scale(0.95)';
+          artworkModalCard.style.opacity = '0';
+          artworkModalCard.style.filter = 'blur(2px)';
+        }
+
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            artworkModalCard.classList.add('is-animating');
+            artworkModal.classList.add('is-open');
+            artworkModalCard.style.transform = 'translate3d(0, 0, 0) scale(1)';
+            artworkModalCard.style.opacity = '1';
+            artworkModalCard.style.filter = 'blur(0px)';
+          });
+        });
+      }
+
+      function closeArtwork() {
+        if (!artworkModal || !artworkModalCard || artworkModal.classList.contains('hidden')) return;
+        artworkModal.classList.remove('is-open');
+        artworkModalCard.classList.add('is-animating');
+
+        if (lastTriggerImg && document.body.contains(lastTriggerImg)) {
+          var targetRect = lastTriggerImg.getBoundingClientRect();
+          var currentRect = artworkModalCard.getBoundingClientRect();
+          var dx = (targetRect.left + targetRect.width / 2) - (currentRect.left + currentRect.width / 2);
+          var dy = (targetRect.top + targetRect.height / 2) - (currentRect.top + currentRect.height / 2);
+          var scale = Math.max(0.18, Math.min(targetRect.width / currentRect.width, targetRect.height / currentRect.height));
+          artworkModalCard.style.transform = 'translate3d(' + dx.toFixed(1) + 'px, ' + dy.toFixed(1) + 'px, 0) scale(' + scale.toFixed(3) + ')';
+          artworkModalCard.style.opacity = '0';
+          artworkModalCard.style.filter = 'blur(3px)';
+        } else {
+          artworkModalCard.style.transform = 'translate3d(0, 12px, 0) scale(0.95)';
+          artworkModalCard.style.opacity = '0';
+          artworkModalCard.style.filter = 'blur(2px)';
+        }
+
+        artworkCloseTimer = setTimeout(function () {
+          artworkModal.classList.add('hidden');
+          artworkModalCard.classList.remove('is-animating');
+          artworkModalCard.style.transform = '';
+          artworkModalCard.style.opacity = '';
+          artworkModalCard.style.filter = '';
+          artworkCloseTimer = null;
+        }, 560);
+      }
+
+      var triggers = document.querySelectorAll('[data-open-artwork]');
+      for (var m = 0; m < triggers.length; m++) {
+        triggers[m].addEventListener('click', function () {
+          openArtwork(this.getAttribute('data-open-artwork'), this);
+        });
+        triggers[m].addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openArtwork(this.getAttribute('data-open-artwork'), this);
+          }
+        });
+      }
+
+      if (closeArtworkModal && artworkModal) {
+        closeArtworkModal.addEventListener('click', closeArtwork);
+        artworkModal.addEventListener('click', function (e) {
+          if (e.target === artworkModal) closeArtwork();
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeArtwork();
+      });
+
+      // Counter-clockwise border draw on hover & smooth counter-clockwise return on leave
+      function initCounterClockwiseBorders() {
+        var btns = document.querySelectorAll('.btn-atelier-link');
+        var ns = 'http://www.w3.org/2000/svg';
+        function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+        function easeInOutCubic(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+
+        for (var i = 0; i < btns.length; i++) {
+          (function (btn) {
+            var svg = document.createElementNS(ns, 'svg');
+            svg.setAttribute('class', 'btn-border-svg');
+            svg.setAttribute('aria-hidden', 'true');
+            var path = document.createElementNS(ns, 'path');
+            path.setAttribute('class', 'btn-border-path');
+            svg.appendChild(path);
+            btn.appendChild(svg);
+
+            var w = 0, h = 0, P = 0;
+            var curStart = 0, curEnd = 0;
+            var rafId = null;
+
+            function renderStroke() {
+              if (!P) return;
+              var len = Math.max(0, curEnd - curStart);
+              path.style.strokeDasharray = len.toFixed(2) + ' ' + (2 * P).toFixed(2);
+              path.style.strokeDashoffset = (-curStart).toFixed(2);
+            }
+
+            function measure(resetToRest) {
+              var rect = btn.getBoundingClientRect();
+              if (!rect.width || !rect.height) return;
+              w = Math.max(2, rect.width - 1);
+              h = Math.max(2, rect.height - 1);
+              P = 2 * (w + h);
+              svg.setAttribute('viewBox', '0 0 ' + rect.width.toFixed(1) + ' ' + rect.height.toFixed(1));
+              var x0 = '0.5', y0 = '0.5';
+              var x1 = (rect.width - 0.5).toFixed(1);
+              var y1 = (rect.height - 0.5).toFixed(1);
+              var lap = ' L ' + x1 + ' ' + y1 + ' L ' + x1 + ' ' + y0 + ' L ' + x0 + ' ' + y0 + ' L ' + x0 + ' ' + y1;
+              path.setAttribute('d', 'M ' + x0 + ' ' + y1 + lap + lap);
+              if (resetToRest) {
+                curStart = 0;
+                curEnd = w;
+                renderStroke();
+              }
+            }
+
+            function animateTo(targetStart, targetEnd, duration, easeFn, normalizeAfter) {
+              if (rafId) {
+                cancelAnimationFrame(rafId);
+                rafId = null;
+              }
+              var fromStart = curStart;
+              var fromEnd = curEnd;
+              var t0 = performance.now();
+              function step(now) {
+                var raw = Math.min(1, (now - t0) / duration);
+                var p = easeFn(raw);
+                curStart = fromStart + (targetStart - fromStart) * p;
+                curEnd = fromEnd + (targetEnd - fromEnd) * p;
+                renderStroke();
+                if (raw < 1) {
+                  rafId = requestAnimationFrame(step);
+                } else {
+                  rafId = null;
+                  if (normalizeAfter) {
+                    curStart = 0;
+                    curEnd = w;
+                    renderStroke();
+                  }
+                }
+              }
+              rafId = requestAnimationFrame(step);
+            }
+
+            measure(true);
+            if (window.ResizeObserver) {
+              new ResizeObserver(function () { measure(!rafId && curStart === 0 && curEnd <= w + 1); }).observe(btn);
+            }
+
+            btn.addEventListener('mouseenter', function () {
+              measure(false);
+              if (curStart >= P) {
+                curStart -= P;
+                curEnd -= P;
+              }
+              if (curStart > 0) {
+                animateTo(0, P, 520, easeOutCubic, false);
+              } else {
+                animateTo(0, P, 540, easeOutCubic, false);
+              }
+            });
+
+            btn.addEventListener('mouseleave', function () {
+              if (!P) return;
+              animateTo(P, P + w, 620, easeInOutCubic, true);
+            });
+          })(btns[i]);
+        }
+      }
+      initCounterClockwiseBorders();
+    })();
+  </script>
+
+  <!-- Floating Architectural Page Top Button -->
+  <button id="page-top-btn" type="button" aria-label="Lên đầu trang / Back to top" class="btn-page-top fixed bottom-6 right-6 md:bottom-8 md:right-8 z-30 w-11 h-11 bg-surface/95 border border-accent text-on-surface inline-flex flex-col items-center justify-center cursor-pointer shadow-sm">
+    <span class="material-symbols-outlined page-top-arrow text-[20px] text-on-surface" aria-hidden="true">north</span>
+  </button>
+
+
+</body></html>
