@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { X } from "lucide-react";
+import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import {
   EXHIBITION_CAROUSEL_SLIDES,
@@ -26,9 +26,11 @@ export default function ExhibitionsPage() {
 
   // Coverflow carousel state
   const [activeCarouselIdx, setActiveCarouselIdx] = useState(0);
+  const activeCarouselIdxRef = useRef(0);
   const [wrappingSet, setWrappingSet] = useState<Set<number>>(new Set());
   const prevPositionsRef = useRef<number[]>([0, 1, 2, -2, -1]);
   const carouselTimerRef = useRef<number | null>(null);
+  const isCarouselPausedRef = useRef(false);
   const wrapTimersRef = useRef<number[]>([]);
 
   // Featured dynamic exhibition date range
@@ -90,6 +92,7 @@ export default function ExhibitionsPage() {
     }
 
     prevPositionsRef.current = newPositions;
+    activeCarouselIdxRef.current = normalized;
 
     if (nextWrapping.length > 0) {
       setWrappingSet((prev) => {
@@ -103,49 +106,11 @@ export default function ExhibitionsPage() {
           nextWrapping.forEach((idx) => updated.delete(idx));
           return updated;
         });
-      }, 1300);
+      }, 1100);
       wrapTimersRef.current.push(timerId);
     }
 
     setActiveCarouselIdx(normalized);
-  }, []);
-
-  const startAutoRotate = useCallback(() => {
-    if (carouselTimerRef.current !== null) return;
-    carouselTimerRef.current = window.setInterval(() => {
-      setActiveCarouselIdx((prev) => {
-        const count = EXHIBITION_CAROUSEL_SLIDES.length;
-        const next = (prev + 1) % count;
-        const newPositions: number[] = [];
-        const nextWrapping: number[] = [];
-        for (let i = 0; i < count; i++) {
-          const prevPos = prevPositionsRef.current[i] ?? 0;
-          const rawDiff = (i - next + count) % count;
-          const newPos = rawDiff <= 2 ? rawDiff : rawDiff - count;
-          newPositions[i] = newPos;
-          if (Math.abs(newPos - prevPos) > 2) {
-            nextWrapping.push(i);
-          }
-        }
-        prevPositionsRef.current = newPositions;
-        if (nextWrapping.length > 0) {
-          setWrappingSet((wPrev) => {
-            const merged = new Set(wPrev);
-            nextWrapping.forEach((idx) => merged.add(idx));
-            return merged;
-          });
-          const timerId = window.setTimeout(() => {
-            setWrappingSet((wPrev) => {
-              const updated = new Set(wPrev);
-              nextWrapping.forEach((idx) => updated.delete(idx));
-              return updated;
-            });
-          }, 1300);
-          wrapTimersRef.current.push(timerId);
-        }
-        return next;
-      });
-    }, 4800);
   }, []);
 
   const stopAutoRotate = useCallback(() => {
@@ -154,6 +119,19 @@ export default function ExhibitionsPage() {
       carouselTimerRef.current = null;
     }
   }, []);
+
+  const startAutoRotate = useCallback(() => {
+    stopAutoRotate();
+    carouselTimerRef.current = window.setInterval(() => {
+      if (isCarouselPausedRef.current) return;
+      rotateCarousel(activeCarouselIdxRef.current + 1);
+    }, 4500);
+  }, [rotateCarousel, stopAutoRotate]);
+
+  const handleSelectCarouselSlide = (nextRawIdx: number) => {
+    rotateCarousel(nextRawIdx);
+    startAutoRotate();
+  };
 
   useEffect(() => {
     startAutoRotate();
@@ -252,10 +230,16 @@ export default function ExhibitionsPage() {
 
         {/* Featured Current Exhibition */}
         <article className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center border-b border-outline-variant pb-section">
-          <div className="lg:col-span-7">
+          <div
+            className="lg:col-span-7 flex flex-col gap-gutter-md"
+            onMouseEnter={() => {
+              isCarouselPausedRef.current = true;
+            }}
+            onMouseLeave={() => {
+              isCarouselPausedRef.current = false;
+            }}
+          >
             <div
-              onMouseEnter={stopAutoRotate}
-              onMouseLeave={startAutoRotate}
               className="exhibition-carousel-stage"
               aria-label={t(
                 "Thư viện ảnh triển lãm nổi bật",
@@ -269,15 +253,28 @@ export default function ExhibitionsPage() {
                 return (
                   <div
                     key={slide.src}
+                    role={pos === 0 ? undefined : "button"}
+                    tabIndex={pos === 0 ? -1 : 0}
+                    aria-label={
+                      pos === 0
+                        ? undefined
+                        : lang === "vi"
+                          ? `Xem ảnh: ${slide.altVi}`
+                          : `View slide: ${slide.altEn}`
+                    }
                     data-pos={String(pos)}
                     onClick={() => {
                       if (pos !== 0) {
-                        stopAutoRotate();
-                        rotateCarousel(idx);
-                        startAutoRotate();
+                        handleSelectCarouselSlide(idx);
                       }
                     }}
-                    className={`exhibition-carousel-slide border border-accent p-gutter-xs bg-surface ${
+                    onKeyDown={(e) => {
+                      if (pos !== 0 && (e.key === "Enter" || e.key === " ")) {
+                        e.preventDefault();
+                        handleSelectCarouselSlide(idx);
+                      }
+                    }}
+                    className={`exhibition-carousel-slide border border-accent p-gutter-xs bg-surface select-none ${
                       isWrapping ? "is-wrapping" : ""
                     }`}
                   >
@@ -285,11 +282,65 @@ export default function ExhibitionsPage() {
                       src={slide.src}
                       alt={lang === "vi" ? slide.altVi : slide.altEn}
                       loading="eager"
-                      className="w-full h-full object-cover block"
+                      className="w-full h-full object-cover block pointer-events-none select-none"
                     />
                   </div>
                 );
               })}
+            </div>
+
+            {/* Carousel Controls */}
+            <div className="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+              <div className="flex items-center gap-gutter-sm">
+                <button
+                  type="button"
+                  onClick={() =>
+                    handleSelectCarouselSlide(activeCarouselIdx - 1)
+                  }
+                  aria-label={t("Ảnh triển lãm trước", "Previous exhibition view")}
+                  className="btn-atelier-icon inline-flex items-center justify-center w-9 h-9 border border-outline-variant text-on-surface hover:border-accent cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4 text-on-surface" aria-hidden="true" />
+                </button>
+                <span className="font-label text-label-sm uppercase tabular-nums text-on-surface-variant px-1">
+                  0{activeCarouselIdx + 1} / 0{count}
+                </span>
+                <button
+                  type="button"
+                  onClick={() =>
+                    handleSelectCarouselSlide(activeCarouselIdx + 1)
+                  }
+                  aria-label={t("Ảnh triển lãm tiếp theo", "Next exhibition view")}
+                  className="btn-atelier-icon inline-flex items-center justify-center w-9 h-9 border border-outline-variant text-on-surface hover:border-accent cursor-pointer"
+                >
+                  <ArrowRight className="w-4 h-4 text-on-surface" aria-hidden="true" />
+                </button>
+              </div>
+
+              <div
+                className="flex items-center gap-2"
+                role="tablist"
+                aria-label={t("Chọn ảnh triển lãm", "Select exhibition image")}
+              >
+                {EXHIBITION_CAROUSEL_SLIDES.map((slide, idx) => {
+                  const isCurrent = idx === activeCarouselIdx;
+                  return (
+                    <button
+                      key={slide.src}
+                      type="button"
+                      role="tab"
+                      aria-selected={isCurrent}
+                      aria-label={lang === "vi" ? slide.altVi : slide.altEn}
+                      onClick={() => handleSelectCarouselSlide(idx)}
+                      className={`h-1.5 transition-all duration-300 cursor-pointer ${
+                        isCurrent
+                          ? "w-7 bg-primary"
+                          : "w-3 bg-outline-variant hover:bg-accent"
+                      }`}
+                    />
+                  );
+                })}
+              </div>
             </div>
           </div>
 

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import {
@@ -74,13 +74,10 @@ export default function HomePage() {
 
   // Hero cross-dissolve state
   const [slideIdx, setSlideIdx] = useState(0);
-  const [activeLayer, setActiveLayer] = useState<"a" | "b">("a");
-  const [layerASlideIdx, setLayerASlideIdx] = useState(0);
-  const [layerBSlideIdx, setLayerBSlideIdx] = useState(0);
-  const [captionSlideIdx, setCaptionSlideIdx] = useState(0);
-  const [captionFading, setCaptionFading] = useState(false);
+  const slideIdxRef = useRef(0);
   const [glazing, setGlazing] = useState(false);
-  const isSlidingRef = useRef(false);
+  const heroAutoTimerRef = useRef<number | null>(null);
+  const isHeroPausedRef = useRef(false);
   const slideTimersRef = useRef<number[]>([]);
 
   // Modals state
@@ -97,51 +94,56 @@ export default function HomePage() {
     ref.current = [];
   };
 
-  useEffect(() => {
-    const slideTimers = slideTimersRef;
-    const modalTimers = modalTimersRef;
-    return () => {
-      clearTimers(slideTimers);
-      clearTimers(modalTimers);
-    };
-  }, []);
-
-  const goToSlide = (nextRawIdx: number) => {
-    if (isSlidingRef.current) return;
-    isSlidingRef.current = true;
-
+  const goToSlide = useCallback((nextRawIdx: number) => {
     const total = HERO_SLIDE_IDS.length;
     const targetIdx = ((nextRawIdx % total) + total) % total;
-    const incomingLayer = activeLayer === "a" ? "b" : "a";
 
-    if (incomingLayer === "a") {
-      setLayerASlideIdx(targetIdx);
-    } else {
-      setLayerBSlideIdx(targetIdx);
-    }
-
+    clearTimers(slideTimersRef);
+    slideIdxRef.current = targetIdx;
     setSlideIdx(targetIdx);
     setGlazing(true);
-    setCaptionFading(true);
 
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        setActiveLayer(incomingLayer);
-      });
-    });
-
-    const midTimer = window.setTimeout(() => {
-      setCaptionSlideIdx(targetIdx);
-      setCaptionFading(false);
+    const glazeTimer = window.setTimeout(() => {
       setGlazing(false);
     }, 550);
 
-    const endTimer = window.setTimeout(() => {
-      isSlidingRef.current = false;
-    }, 1250);
+    slideTimersRef.current.push(glazeTimer);
+  }, []);
 
-    slideTimersRef.current.push(midTimer, endTimer);
+  const stopHeroAuto = useCallback(() => {
+    if (heroAutoTimerRef.current !== null) {
+      window.clearInterval(heroAutoTimerRef.current);
+      heroAutoTimerRef.current = null;
+    }
+  }, []);
+
+  const startHeroAuto = useCallback(() => {
+    stopHeroAuto();
+    heroAutoTimerRef.current = window.setInterval(() => {
+      if (isHeroPausedRef.current) return;
+      goToSlide(slideIdxRef.current + 1);
+    }, 5000);
+  }, [goToSlide, stopHeroAuto]);
+
+  const handleManualSlide = (nextRawIdx: number) => {
+    goToSlide(nextRawIdx);
+    startHeroAuto();
   };
+
+  useEffect(() => {
+    isHeroPausedRef.current = Boolean(activeArtwork || inquiryOpen);
+  }, [activeArtwork, inquiryOpen]);
+
+  useEffect(() => {
+    startHeroAuto();
+    const slideTimers = slideTimersRef;
+    const modalTimers = modalTimersRef;
+    return () => {
+      stopHeroAuto();
+      clearTimers(slideTimers);
+      clearTimers(modalTimers);
+    };
+  }, [startHeroAuto, stopHeroAuto]);
 
   const openArtworkModal = (artworkId: string) => {
     const item = HOMEPAGE_ARTWORKS[artworkId];
@@ -195,38 +197,44 @@ export default function HomePage() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [activeArtwork, inquiryOpen]);
 
-  const currentHeroId = HERO_SLIDE_IDS[captionSlideIdx];
+  const currentHeroId = HERO_SLIDE_IDS[slideIdx];
   const currentHeroItem = HOMEPAGE_ARTWORKS[currentHeroId];
   const currentHeroCopy = currentHeroItem[lang];
-
-  const layerAItem = HOMEPAGE_ARTWORKS[HERO_SLIDE_IDS[layerASlideIdx]];
-  const layerBItem = HOMEPAGE_ARTWORKS[HERO_SLIDE_IDS[layerBSlideIdx]];
 
   return (
     <>
       {/* 2. Full-Bleed Hero Featured Slide with Slow Painterly Oil-Glaze Cross-Dissolve */}
       <section className="pt-gutter-lg md:pt-gutter-xl pb-section md:pb-section-lg px-gutter-lg md:px-page-margin max-w-7xl mx-auto">
-        <figure className="flex flex-col gap-gutter-lg">
+        <figure
+          className="flex flex-col gap-gutter-lg"
+          onMouseEnter={() => {
+            isHeroPausedRef.current = true;
+          }}
+          onMouseLeave={() => {
+            if (!activeArtwork && !inquiryOpen) {
+              isHeroPausedRef.current = false;
+            }
+          }}
+        >
           <div className="relative overflow-hidden border border-accent p-gutter-xs bg-surface">
             <div className="relative overflow-hidden aspect-[16/9] bg-surface-container-low">
-              <img
-                src={layerAItem.image}
-                alt={layerAItem[lang].title}
-                aria-hidden={activeLayer !== "a"}
-                style={{ zIndex: activeLayer === "a" ? 2 : 1 }}
-                className={`absolute inset-0 w-full h-full object-cover block painterly-slide-img ${
-                  activeLayer === "a" ? "is-active" : "is-entering"
-                }`}
-              />
-              <img
-                src={layerBItem.image}
-                alt={layerBItem[lang].title}
-                aria-hidden={activeLayer !== "b"}
-                style={{ zIndex: activeLayer === "b" ? 2 : 1 }}
-                className={`absolute inset-0 w-full h-full object-cover block painterly-slide-img ${
-                  activeLayer === "b" ? "is-active" : "is-entering"
-                }`}
-              />
+              {HERO_SLIDE_IDS.map((heroId, idx) => {
+                const slideItem = HOMEPAGE_ARTWORKS[heroId];
+                const isActive = idx === slideIdx;
+                return (
+                  <img
+                    key={heroId}
+                    src={slideItem.image}
+                    alt={slideItem[lang].title}
+                    loading="eager"
+                    aria-hidden={!isActive}
+                    style={{ zIndex: isActive ? 2 : 1 }}
+                    className={`absolute inset-0 w-full h-full object-cover block painterly-slide-img pointer-events-none select-none ${
+                      isActive ? "is-active" : "is-entering"
+                    }`}
+                  />
+                );
+              })}
               <div
                 className={`painterly-glaze-veil pointer-events-none absolute inset-0 z-10 ${
                   glazing ? "is-glowing" : ""
@@ -236,24 +244,12 @@ export default function HomePage() {
             </div>
           </div>
 
-          <figcaption className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pt-gutter-xs">
+          <figcaption className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pt-gutter-xs relative z-20">
             <div className="flex flex-col gap-gutter-xs">
-              <h1
-                style={{
-                  transition: "opacity 500ms ease-in-out",
-                  opacity: captionFading ? 0.25 : 1,
-                }}
-                className="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance title-painterly-accent"
-              >
+              <h1 className="font-display italic text-display-lg-mobile md:text-display-lg text-on-surface text-balance title-painterly-accent">
                 {currentHeroCopy.title}
               </h1>
-              <p
-                style={{
-                  transition: "opacity 500ms ease-in-out",
-                  opacity: captionFading ? 0.25 : 1,
-                }}
-                className="font-body text-body-md text-on-surface-variant"
-              >
+              <p className="font-body text-body-md text-on-surface-variant">
                 {currentHeroCopy.meta}
               </p>
             </div>
@@ -266,7 +262,7 @@ export default function HomePage() {
               >
                 <button
                   type="button"
-                  onClick={() => goToSlide(slideIdx - 1)}
+                  onClick={() => handleManualSlide(slideIdx - 1)}
                   aria-label={t(
                     "Tác phẩm tiêu biểu trước",
                     "Previous featured artwork"
@@ -280,7 +276,7 @@ export default function HomePage() {
                 </span>
                 <button
                   type="button"
-                  onClick={() => goToSlide(slideIdx + 1)}
+                  onClick={() => handleManualSlide(slideIdx + 1)}
                   aria-label={t(
                     "Tác phẩm tiêu biểu tiếp theo",
                     "Next featured artwork"
