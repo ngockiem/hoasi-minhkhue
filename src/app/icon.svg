@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Warm Gallery Ivory Ground -->
+  <rect width="512" height="512" fill="#FDFBF7"/>
+  <!-- Outer Bronze Hairline Frame -->
+  <rect x="28" y="28" width="456" height="456" fill="none" stroke="#B8A28C" stroke-width="10"/>
+  <!-- Inner Subtle Frame -->
+  <rect x="44" y="44" width="424" height="424" fill="none" stroke="#E2D7C7" stroke-width="3"/>
+  <!-- Top Terracotta-Bronze Diamond Accent -->
+  <polygon points="256,80 274,98 256,116 238,98" fill="#8F4124"/>
+  <!-- Bespoke Serif Monogram "MK" -->
+  <g fill="#2B2623" font-family="Georgia, 'Times New Roman', serif" font-weight="400" text-anchor="middle">
+    <text x="256" y="330" font-size="224" letter-spacing="-8">MK</text>
+  </g>
+  <!-- Bottom Bronze Hairline -->
+  <line x1="168" y1="378" x2="344" y2="378" stroke="#B8A28C" stroke-width="6"/>
+</svg>

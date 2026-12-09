@@ -34,6 +34,7 @@ const beVietnam = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hoasi-minhkhue.nklamweb.com"),
   title: "Atelier Minh Khuê — Phòng Tranh Cá Nhân / Private Gallery",
   description:
     "Private fine-art gallery and exhibition catalog for painter Trần Minh Khuê across Hanoi and Milan.",
@@ -41,6 +42,7 @@ export const metadata: Metadata = {
     title: "Atelier Minh Khuê — Phòng Tranh Cá Nhân / Private Gallery",
     description:
       "Private fine-art gallery and exhibition catalog for painter Trần Minh Khuê across Hanoi and Milan.",
+    url: "https://hoasi-minhkhue.nklamweb.com",
   },
 };
 
